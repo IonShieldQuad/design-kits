@@ -8,6 +8,27 @@
    ========================================================================== */
 
 *, *::before, *::after { box-sizing: border-box; }
+
+/* SPACING SCALE — shell-owned, 4px steps at a 16px root. Kits must not redeclare these: a kit that
+   overrides --sp moves every neighbour and every kit that shares the lab, and the geometry baseline
+   (docs/geometry-baseline.json) would fail for reasons that have nothing to do with the kit.
+   Declared here rather than in tokens.css because no kit owns page rhythm; a kit owns colour,
+   radius, type and weight. The values below are what the lab already used, snapped to the nearest
+   step — the largest move is 1.6px on a single edge. */
+:root {
+  --sp-1: .25rem;  /*  4px */
+  --sp-2: .5rem;   /*  8px */
+  --sp-3: .75rem;  /* 12px */
+  --sp-4: 1rem;    /* 16px */
+  --sp-5: 1.25rem; /* 20px */
+  --sp-6: 1.5rem;  /* 24px */
+  --sp-7: 1.75rem; /* 28px */
+  --sp-8: 2rem;    /* 32px */
+  --sp-9: 2.25rem; /* 36px */
+  --sp-10: 2.5rem; /* 40px */
+  --sp-11: 3rem;   /* 48px */
+}
+
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
@@ -29,14 +50,14 @@ img, svg { max-width: 100%; display: block; }
 .wrap { width: min(1040px, calc(100% - 2.5rem)); margin: 0 auto; }
 section.block { padding: 2.25rem 0; border-top: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.12)); }
 section.block:first-of-type { border-top: 0; }
-.block-head { display: flex; align-items: baseline; gap: .75rem; margin-bottom: 1.1rem; flex-wrap: wrap; }
+.block-head { display: flex; align-items: baseline; gap: .75rem; margin-bottom: var(--sp-4); flex-wrap: wrap; }
 .block-head h2 {
   font-family: var(--font-display, inherit);
   font-size: 1.05rem; font-weight: 600; margin: 0;
   letter-spacing: var(--tracking-caps, .02em);
 }
 .block-head .note { font-size: .8rem; color: var(--text-dim, rgba(233,237,245,.5)); }
-.row { display: flex; gap: .65rem; flex-wrap: wrap; align-items: center; }
+.row { display: flex; gap: var(--sp-3); flex-wrap: wrap; align-items: center; }
 .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
 .stack { display: grid; gap: .75rem; }
 
@@ -55,11 +76,11 @@ section.block:first-of-type { border-top: 0; }
 }
 .masthead .eyebrow {
   font-family: var(--font-mono, monospace); font-size: .75rem; letter-spacing: .16em;
-  text-transform: uppercase; color: var(--accent-ink, var(--accent, #6aa2ff)); margin: 0 0 .6rem;
+  text-transform: uppercase; color: var(--accent-ink, var(--accent, #6aa2ff)); margin: 0 0 var(--sp-2);
 }
 .masthead h1 {
   font-family: var(--font-display, inherit);
-  font-size: clamp(1.9rem, 4.4vw, 2.9rem); line-height: 1.08; margin: 0 0 .55rem;
+  font-size: clamp(1.9rem, 4.4vw, 2.9rem); line-height: 1.08; margin: 0 0 var(--sp-2);
   font-weight: 700; letter-spacing: var(--tracking-display, -0.015em);
 }
 .masthead p { margin: 0; color: var(--text-muted, rgba(233,237,245,.72)); max-width: 62ch; }
@@ -69,7 +90,7 @@ section.block:first-of-type { border-top: 0; }
 .swatches { display: flex; flex-wrap: wrap; align-content: flex-start; gap: .5rem; margin-top: 1.25rem; }
 .swatch { width: 92px; font-family: var(--font-mono, monospace); font-size: .75rem; line-height: 1.4; color: var(--text-dim, rgba(233,237,245,.5)); }
 .swatch i {
-  position: relative; display: block; height: 40px; margin-bottom: .3rem;
+  position: relative; display: block; height: 40px; margin-bottom: var(--sp-1);
   border-radius: var(--radius-sm, 4px); overflow: hidden;
   border: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.14));
   /* checkerboard under EVERY swatch: an opaque value paints over it, a translucent one needs it,
@@ -116,8 +137,11 @@ section.block:first-of-type { border-top: 0; }
   --_bg: var(--surface-2, rgba(255,255,255,.06));
   --_fg: var(--text, #e9edf5);
   --_bd: var(--border-strong, var(--border, rgba(255,255,255,.16)));
-  display: inline-flex; align-items: center; justify-content: center; gap: .45rem;
-  padding: .58rem 1rem; font: inherit; font-size: .875rem; font-weight: 550;
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--sp-2);
+  /* vertical padding is a FITTED value, not a scale step: .58rem (9.28px) with the 15px label and
+     the 1px edge lands the button on its 42px band, which the density hook and the geometry baseline
+     both key on. Snapping it to --sp-2 shortens every button by 2.5px, so it stays off-scale here. */
+  padding: .58rem var(--sp-4); font: inherit; font-size: .875rem; font-weight: 550;
   color: var(--_fg); background: var(--_bg); border: var(--border-w, 1px) solid var(--_bd);
   border-radius: var(--radius-md, 8px); cursor: pointer;
   box-shadow: var(--btn-shadow, none);   /* every variant, not just primary (which sets --glow) */
@@ -177,8 +201,10 @@ section.block:first-of-type { border-top: 0; }
   --_bd: var(--border, rgba(255,255,255,.12));
   opacity: 1; cursor: not-allowed; transform: none; box-shadow: none;
 }
-.btn-sm { padding: .35rem .7rem; font-size: .78rem; border-radius: var(--radius-sm, 4px); }
-.btn-lg { padding: .78rem 1.35rem; font-size: .95rem; }
+/* small buttons keep a fitted vertical padding too — .35rem (5.6px) holds the 33px chip that sits
+   beside the 40px swatch; --sp-1 would take 3px off every badge-height control */
+.btn-sm { padding: .35rem var(--sp-3); font-size: .78rem; border-radius: var(--radius-sm, 4px); }
+.btn-lg { padding: var(--sp-3) var(--sp-5); font-size: .95rem; }
 .btn-block { width: 100%; }
 .btn-icon { padding: .5rem; width: 2.25rem; }
 /* a real link affordance: the lab was demonstrating a "Link button" that was visually a
@@ -186,15 +212,15 @@ section.block:first-of-type { border-top: 0; }
 .btn.btn-link {
   --_bg: transparent; --_bd: transparent;
   --_fg: var(--accent-ink, var(--accent, #6aa2ff));
-  padding-left: .3rem; padding-right: .3rem;
+  padding-left: var(--sp-1); padding-right: var(--sp-1);
   text-decoration: underline; text-underline-offset: 3px;
   text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); box-shadow: none; }
 .btn.btn-link:hover { --_bg: transparent; text-decoration-color: currentColor; filter: brightness(1.12); }
 
 /* ------------------------------------------------------------------- badges */
 .badge {
-  display: inline-flex; align-items: center; gap: .35rem;
-  padding: .2rem .55rem; font-size: .75rem; font-weight: 600;
+  display: inline-flex; align-items: center; gap: var(--sp-1);
+  padding: var(--sp-1) var(--sp-2); font-size: .75rem; font-weight: 600;
   font-family: var(--font-mono, monospace); letter-spacing: .04em; text-transform: uppercase;
   border-radius: var(--radius-pill, 999px); border: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.14));
   background: var(--surface-2, rgba(255,255,255,.05));
@@ -214,7 +240,7 @@ section.block:first-of-type { border-top: 0; }
   background: var(--surface, rgba(255,255,255,.04));
   border: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.12));
   border-radius: var(--radius-lg, 14px);
-  padding: 1.15rem; box-shadow: var(--shadow-1, none);
+  padding: var(--sp-5); box-shadow: var(--shadow-1, none);
   backdrop-filter: var(--blur, none);
   -webkit-backdrop-filter: var(--blur, none);
   /* opt-in chamfer — a kit sets --clip; clip-path also cuts the border along the diagonal,
@@ -228,9 +254,9 @@ section.block:first-of-type { border-top: 0; }
 .card-elevated { background: var(--surface-2, var(--surface)); box-shadow: var(--shadow-2, none); }
 .card-elevated .card-title { color: var(--text-on-surface-2, var(--text-on-surface, var(--text))); }
 .card-elevated .card-body { color: var(--text-on-surface-2-muted, var(--text-on-surface-muted, var(--text-muted))); }
-.card-title { font-family: var(--font-display, inherit); font-size: 1.02rem; font-weight: 650; margin: .55rem 0 .35rem; color: var(--text-on-surface, var(--text)); }
+.card-title { font-family: var(--font-display, inherit); font-size: 1.02rem; font-weight: 650; margin: var(--sp-2) 0 var(--sp-1); color: var(--text-on-surface, var(--text)); }
 .card-body { color: var(--text-on-surface-muted, var(--text-muted, rgba(233,237,245,.72))); font-size: .875rem; margin: 0; }
-.card-foot { display: flex; gap: .5rem; align-items: center; justify-content: space-between; margin-top: .95rem; padding-top: .85rem; border-top: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.1)); }
+.card-foot { display: flex; gap: .5rem; align-items: center; justify-content: space-between; margin-top: var(--sp-4); padding-top: var(--sp-3); border-top: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.1)); }
 .card-media {
   height: 96px; border-radius: var(--radius-md, 8px);
   background: var(--media-bg, linear-gradient(135deg, var(--accent, #6aa2ff) 0%, var(--accent-2, var(--accent, #6aa2ff)) 100%));
@@ -240,11 +266,11 @@ section.block:first-of-type { border-top: 0; }
 .divider { height: 1px; background: var(--border, rgba(255,255,255,.12)); border: 0; margin: 0; }
 
 /* --------------------------------------------------------------------- forms */
-.field { display: grid; gap: .35rem; }
+.field { display: grid; gap: var(--sp-1); }
 .field > label { font-size: .8rem; font-weight: 600; color: var(--text-muted, rgba(233,237,245,.72)); }
 .field .hint { font-size: .75rem; color: var(--text-dim, rgba(233,237,245,.5)); }
 .input, .select, .textarea {
-  width: 100%; padding: .6rem .72rem; font: inherit; font-size: .875rem;
+  width: 100%; padding: var(--sp-2) var(--sp-3); font: inherit; font-size: .875rem;
   color: var(--text-on-surface-2, var(--text, #e9edf5)); background: var(--surface-2, rgba(255,255,255,.05));
   border: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.14));
   border-radius: var(--radius-md, 8px); outline: none;
@@ -279,7 +305,7 @@ section.block:first-of-type { border-top: 0; }
   border: var(--check-border, none);
 }
 .check input:checked { background-color: var(--check-checked, revert); }
-.toggle { display: inline-flex; align-items: center; gap: .55rem; font-size: .875rem; color: var(--text-muted, rgba(233,237,245,.72)); }
+.toggle { display: inline-flex; align-items: center; gap: var(--sp-2); font-size: .875rem; color: var(--text-muted, rgba(233,237,245,.72)); }
 .toggle input { appearance: none;
                 box-shadow: var(--toggle-shadow, none); width: 2.4rem; height: 1.3rem; border-radius: var(--radius-pill, 999px);
                 background: var(--surface-2, rgba(255,255,255,.12)); border: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.18));
@@ -295,13 +321,13 @@ section.block:first-of-type { border-top: 0; }
 /* ----------------------------------------------------------------------- nav */
 .nav {
   display: flex; flex-wrap: wrap;
-                box-shadow: var(--bar-shadow, none); gap: .25rem; align-items: center; padding: .4rem;
+                box-shadow: var(--bar-shadow, none); gap: .25rem; align-items: center; padding: var(--sp-2);
   background: var(--surface, rgba(255,255,255,.04));
   border: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.12));
   border-radius: var(--radius-md, 8px);
   clip-path: var(--clip, none);
 }
-.nav a { padding: .4rem .75rem; border-radius: var(--radius-sm, 4px); font-size: .85rem;
+.nav a { padding: var(--sp-2) .75rem; border-radius: var(--radius-sm, 4px); font-size: .85rem;
          color: var(--text-muted, rgba(233,237,245,.72)); }
 .nav a:hover { background: var(--surface-2, rgba(255,255,255,.06)); color: var(--text, #e9edf5); text-decoration: none; box-shadow: var(--bar-item-shadow, none); }
 .nav a[aria-current="page"] { background: var(--accent-soft, rgba(106,162,255,.16)); color: var(--accent-ink, var(--accent, #6aa2ff)); font-weight: 600; box-shadow: var(--bar-item-shadow, none); }
@@ -325,15 +351,15 @@ section.block:first-of-type { border-top: 0; }
   text-align: left; font-family: var(--font-mono, monospace); font-size: .75rem;
   text-transform: uppercase; letter-spacing: .08em; font-weight: 600;
   color: var(--text-dim, rgba(233,237,245,.5));
-  padding: .55rem .7rem; border-bottom: var(--border-w, 1px) solid var(--border-strong, var(--border, rgba(255,255,255,.16)));
+  padding: var(--sp-2) var(--sp-3); border-bottom: var(--border-w, 1px) solid var(--border-strong, var(--border, rgba(255,255,255,.16)));
 }
-.table td { padding: .6rem .7rem; border-bottom: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.1)); color: var(--text-muted, rgba(233,237,245,.8)); }
+.table td { padding: var(--sp-2) var(--sp-3); border-bottom: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.1)); color: var(--text-muted, rgba(233,237,245,.8)); }
 .table tr:hover td { background: var(--surface-2, rgba(255,255,255,.04)); color: var(--text, #e9edf5); }
 .table code { font-family: var(--font-mono, monospace); color: var(--accent-ink, var(--accent, #6aa2ff)); }
 
 /* ---------------------------------------------------------------------- type */
 .type-row { display: grid; grid-template-columns: 150px 1fr; gap: 1.25rem; align-items: baseline;
-            padding: .7rem 0; border-bottom: 1px dashed var(--border, rgba(255,255,255,.1)); }
+            padding: var(--sp-3) 0; border-bottom: 1px dashed var(--border, rgba(255,255,255,.1)); }
 .type-row .tag { font-family: var(--font-mono, monospace); font-size: .75rem; color: var(--text-dim, rgba(233,237,245,.5)); }
 .t-display { font-family: var(--font-display, inherit); font-size: clamp(2rem, 4vw, 2.6rem); font-weight: 700; line-height: 1.05; letter-spacing: var(--tracking-display, -.02em); margin: 0; }
 .t-h1 { font-family: var(--font-display, inherit); font-size: 1.7rem; font-weight: 700; line-height: 1.15; margin: 0; }
@@ -345,7 +371,7 @@ section.block:first-of-type { border-top: 0; }
 
 /* ------------------------------------------------------------------ code/alert */
 pre.code, code.code {
-  display: block; margin: 0; padding: .85rem 1rem; overflow-x: auto;
+  display: block; margin: 0; padding: var(--sp-3) 1rem; overflow-x: auto;
   font-family: var(--font-mono, monospace); font-size: .8rem; line-height: 1.6;
   color: var(--text-on-surface-2, var(--text, #e9edf5)); background: var(--surface-2, rgba(0,0,0,.3));
   border: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.12)); border-radius: var(--radius-md, 8px);
@@ -355,7 +381,7 @@ code.inline { font-family: var(--font-mono, monospace); font-size: .84em; paddin
               background: var(--accent-soft, rgba(255,255,255,.08)); color: var(--accent-ink, var(--accent, #6aa2ff));
               border-radius: var(--radius-sm, 4px); }
 .alert {
-  display: flex; gap: .7rem; align-items: flex-start; padding: .8rem .95rem;
+  display: flex; gap: var(--sp-3); align-items: flex-start; padding: var(--sp-3) var(--sp-4);
   border-radius: var(--radius-md, 8px); font-size: .85rem;
   background: var(--surface-2, rgba(255,255,255,.05));
   border: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.12)); border-left-width: 3px;
@@ -385,10 +411,10 @@ code.inline { font-family: var(--font-mono, monospace); font-size: .84em; paddin
 /* ------------------------------------------------------------------- tiles */
 /* "Signature" — renders the kit's own slug-prefixed extra tokens. Without this, a kit's
    bespoke gradients/patterns exist in tokens.css but appear nowhere in the lab. */
-.tiles { display: flex; flex-wrap: wrap; gap: .9rem; }
+.tiles { display: flex; flex-wrap: wrap; gap: var(--sp-4); }
 .tile { margin: 0; width: 168px; }
 .tile .chip {
-  display: block; height: 72px; margin-bottom: .4rem;
+  display: block; height: 72px; margin-bottom: var(--sp-2);
   border: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.16));
   border-radius: var(--radius-md, 8px); overflow: hidden;
   /* base is the kit's own inset surface, NOT a checkerboard: tiles often hold faint overlays
@@ -433,5 +459,5 @@ code.inline { font-family: var(--font-mono, monospace); font-size: .84em; paddin
 /* The lab had no media query at all. Nothing here changes a desktop pixel; it only stops a phone
    from laying out a 150px label column at 390px and a 4-column table from widening the document. */
 @media (max-width: 640px) {
-  .type-row { grid-template-columns: 1fr; gap: .15rem; }
+  .type-row { grid-template-columns: 1fr; gap: var(--sp-1); }
 }

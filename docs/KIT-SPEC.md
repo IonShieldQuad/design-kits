@@ -71,6 +71,22 @@ renders (fallbacks) but is considered incomplete and `build.py` will warn.
 Extras are allowed and ignored by the lab (e.g. `--neon-cyan`, `--hologlow`). Prefix them
 with the kit slug if they could collide.
 
+## Rhythm is shell-owned — do not declare `--sp-*`
+
+The lab's spacing comes from an 11-step scale declared once in `templates/lab.css`
+(`--sp-1` .25rem … `--sp-11` 3rem, 4px steps at a 16px root). Every padding, margin and gap in the
+shared lab is one of those steps, so a kit that changes type size, radius or density still sits on
+the same rhythm as its neighbours in the gallery.
+
+**A kit must not redeclare `--sp-*`.** Spacing is not part of a kit's identity — it is the page's.
+Overriding it moves every neighbour, breaks the gallery's aligned rows, and turns
+`docs/geometry-baseline.json` red for a reason that has nothing to do with the kit's own design.
+What a kit owns is colour, radius, type, weight, depth and motion.
+
+Two values in the lab are deliberately off-scale because they are *fitted*, not spaced:
+`.btn`'s vertical padding (`.58rem`, which lands every button on its 42px band) and `.swatch i`'s
+40px height (the gate grades even cells). Both are documented where they are declared.
+
 ## Optional capabilities (declare to enable)
 
 These are not required, but the shared lab honours them when present:
