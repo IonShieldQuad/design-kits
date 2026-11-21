@@ -91,6 +91,10 @@
   --font-mono:     "VT323", ui-monospace, "Cascadia Mono", Consolas, monospace;
   --tracking-caps:    .06em;
   --tracking-display: -.01em;
+  /* Silkscreen is a wide bitmap face: at the shell's default hero size the tagline took FIVE lines
+     against a two- or three-line norm, which pushed this lab's first screen 100px past every other
+     kit. The masthead reads var(--mast-h1) before its own length band, so one kit can narrow it. */
+  --mast-h1:       1.8rem;
 
   /* -- depth — HARD INSET BEVELS. Two tones, 1px and 2px, no blur ---------- */
   /* Raised (button up / window face): white on the top-left, near-black on the

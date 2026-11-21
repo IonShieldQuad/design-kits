@@ -67,12 +67,23 @@ section.block:first-of-type { border-top: 0; }
    material the kit was proudest of. (Also: `linear-gradient(180deg, A, var(--bg))` is invalid
    when --bg is itself a gradient — a gradient cannot be a colour stop.) */
 .masthead {
-  padding: 2.5rem 0 1.75rem;
+  padding: var(--sp-10) 0 var(--sp-7);
   background: var(
     --wash,
     radial-gradient(120% 140% at 12% 0%, var(--accent-soft, transparent) 0%, transparent 62%)
   );
   border-bottom: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.12));
+}
+/* The opening is the page's one designed moment, so it gets two columns: copy on the left at a
+   readable measure, the kit's own colours on the right as a specimen rail. Stacked, the rail was
+   just a row of chips under a paragraph and the eye had no reason to travel. Below 880px the
+   columns collapse and the order is copy-then-rail, which is what a phone can show anyway. */
+.masthead .mast { display: grid; gap: var(--sp-6); align-items: start; }
+@media (min-width: 880px) {
+  .masthead .mast {
+    grid-template-columns: minmax(0, 1.12fr) minmax(260px, .88fr);
+    gap: var(--sp-10);
+  }
 }
 .masthead .eyebrow {
   font-family: var(--font-mono, monospace); font-size: .75rem; letter-spacing: .16em;
@@ -80,25 +91,55 @@ section.block:first-of-type { border-top: 0; }
 }
 .masthead h1 {
   font-family: var(--font-display, inherit);
-  font-size: clamp(1.9rem, 4.4vw, 2.9rem); line-height: 1.08; margin: 0 0 var(--sp-2);
+  /* --mast-h1 is the kit's own override; --mast-h1-band is the build's length band. A kit-wide
+     tokens.css cannot beat the build's later <style> block, hence two names. */
+  font-size: clamp(1.5rem, 3.4vw, var(--mast-h1, var(--mast-h1-band, 2.35rem)));
+  line-height: 1.12; margin: 0 0 var(--sp-3);
   font-weight: 700; letter-spacing: var(--tracking-display, -0.015em);
+  /* A tagline is 3-20 words and used to be laid out to whatever the column allowed, which left nine
+     kits ending on a two-word line (glass finished on "quiet"). Balance evens the lines. The measure
+     is the grid column, NOT a `ch` cap: `ch` is the width of the element's own "0", so a condensed
+     display face turned 24ch into 270px (space-program: six lines) while a wide one let the same
+     rule run to 789px. Two columns already give the copy a 560px measure at desktop width. */
+  text-wrap: balance;
 }
 .masthead p { margin: 0; color: var(--text-muted, rgba(233,237,245,.72)); max-width: 62ch; }
-.masthead .meta { margin-top: 1rem; font-family: var(--font-mono, monospace); font-size: .75rem; color: var(--text-dim, rgba(233,237,245,.5)); }
+.masthead .meta { margin-top: var(--sp-4); font-family: var(--font-mono, monospace); font-size: .75rem; color: var(--text-dim, rgba(233,237,245,.5)); }
+/* The right column is the specimen: the kit's own colours, nothing else, top-aligned with the
+   eyebrow. `start`, not `end` — a three-row rail bottom-aligned against a five-line headline left
+   its top floating. The metadata stays with the copy: at 300px it wrapped to four ragged lines
+   ('kit glass · Plus / Jakarta Sans · / radius 10px / / 14px / 20px'). */
+.mast-specimen { display: grid; align-content: start; }
 
 /* ------------------------------------------------------------------ swatches */
-.swatches { display: flex; flex-wrap: wrap; align-content: flex-start; gap: .5rem; margin-top: 1.25rem; }
-.swatch { width: 92px; font-family: var(--font-mono, monospace); font-size: .75rem; line-height: 1.4; color: var(--text-dim, rgba(233,237,245,.5)); }
+/* The rail is a LEGEND, not a palette grid: a swatch and its token name on one line, so the eye
+   reads value-then-name without travelling. Laid out as chips in a row it left a hole in the last
+   row whenever a kit had 8 or 10 tokens (eight tokens in three columns is two full rows and a gap),
+   and the name sat far from the colour it described. */
+.swatches { display: grid; gap: var(--sp-1); align-content: start; }
+.swatch {
+  display: grid; grid-template-columns: 26px minmax(0, 1fr); align-items: center; gap: var(--sp-2);
+  font-family: var(--font-mono, monospace); font-size: .75rem; line-height: 1.4;
+  color: var(--text-dim, rgba(233,237,245,.5));
+}
 .swatch i {
-  position: relative; display: block; height: 40px; margin-bottom: var(--sp-1);
+  position: relative; display: block; height: 26px; width: 26px;
   border-radius: var(--radius-sm, 4px); overflow: hidden;
   border: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.14));
+  /* A token that equals the surface it is printed on ('bg' on carbon, 'bg' on paper) would otherwise
+     vanish into the header: the chip needs an edge that does not come from the kit's own palette. */
+  box-shadow: 0 0 0 1px color-mix(in srgb, currentColor 55%, transparent);
   /* checkerboard under EVERY swatch: an opaque value paints over it, a translucent one needs it,
      and a gradient's own alpha shows through where it is meant to (the @supports-free trick). */
   background-image: repeating-conic-gradient(#8b93a3 0% 25%, #eef1f6 0% 50%);
-  background-size: 11px 11px;
+  background-size: 9px 9px;
 }
 .swatch i b { display: block; width: 100%; height: 100%; }
+/* Stacked under the copy, the legend was eight rows — about 200px of palette before any content,
+   taller than the copy block it belongs to. Two columns halve it below the two-column break. */
+@media (max-width: 879px) {
+  .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-1) var(--sp-5); }
+}
 .swatch span { display: block; overflow-wrap: anywhere; word-break: keep-all; }
 
 /* ------------------------------------------------------------------ frame ring

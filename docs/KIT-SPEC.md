@@ -84,8 +84,24 @@ Overriding it moves every neighbour, breaks the gallery's aligned rows, and turn
 What a kit owns is colour, radius, type, weight, depth and motion.
 
 Two values in the lab are deliberately off-scale because they are *fitted*, not spaced:
-`.btn`'s vertical padding (`.58rem`, which lands every button on its 42px band) and `.swatch i`'s
-40px height (the gate grades even cells). Both are documented where they are declared.
+`.btn`'s vertical padding (`.58rem`, which lands every button on its 42px band) and `.btn-sm`'s
+(`.35rem`, which holds the 33px chip beside the 40px swatch). Both are documented where they are
+declared.
+
+## The hero sizes itself — `--mast-h1`
+
+The masthead headline is sized by a band chosen from the tagline's length, emitted by the build as
+`--mast-h1-band` (2.35rem up to 74 characters, then 2.05, 1.8, 1.6). One size for every kit gave
+short taglines two lines and `win98`'s wide bitmap face five, so the first screen swung 220px across
+the library.
+
+The CSS reads `var(--mast-h1, var(--mast-h1-band))`. Declare `--mast-h1` in your `tokens.css` when
+your display face is unusually wide or narrow; `win98` does (Silkscreen at 1.8rem, five lines down
+to three). The two names exist because the build's `<style>` block comes *after* `tokens.css`: a bare
+`--mast-h1` from the build would silently beat yours.
+
+The measure is the grid column, not a `ch` cap — `ch` is the width of the element's own "0", so a
+condensed face turned `24ch` into 270px and a wide one into 789px.
 
 ## Optional capabilities (declare to enable)
 

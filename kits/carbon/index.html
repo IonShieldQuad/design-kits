@@ -12,17 +12,21 @@
 <link rel="stylesheet" href="../../templates/lab.css">
 <link rel="stylesheet" href="tokens.css">
 
-<style>:root{--fw:var(--border-w, 1px);--btn-stack:0 0 14px rgba(0, 229, 255, .35);--btn-focus-stack:0 0 14px rgba(0, 229, 255, .35), inset 0 0 0 var(--focus-inset, 0) var(--focus-ring, transparent);--frame-ring:polygon(evenodd,var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut), calc(var(--cut) + calc(var(--fw) * 0.41421)) var(--fw), calc(100% - var(--fw)) var(--fw), calc(100% - var(--fw)) calc(100% - var(--cut) - calc(var(--fw) * 0.41421)), calc(100% - var(--cut) - calc(var(--fw) * 0.41421)) calc(100% - var(--fw)), var(--fw) calc(100% - var(--fw)), var(--fw) calc(var(--cut) + calc(var(--fw) * 0.41421)));--frame-ring-sm:polygon(evenodd,var(--cut-sm) 0, 100% 0, 100% calc(100% - var(--cut-sm)), calc(100% - var(--cut-sm)) 100%, 0 100%, 0 var(--cut-sm), calc(var(--cut-sm) + calc(var(--fw) * 0.41421)) var(--fw), calc(100% - var(--fw)) var(--fw), calc(100% - var(--fw)) calc(100% - var(--cut-sm) - calc(var(--fw) * 0.41421)), calc(100% - var(--cut-sm) - calc(var(--fw) * 0.41421)) calc(100% - var(--fw)), var(--fw) calc(100% - var(--fw)), var(--fw) calc(var(--cut-sm) + calc(var(--fw) * 0.41421)));}.card,.nav,.alert,pre.code,code.code{border-color:transparent}.btn,.badge,.ctrl,.ctrl>.input,.ctrl>.select,.ctrl>.textarea{border-color:transparent}</style>
+<style>:root{--fw:var(--border-w, 1px);--btn-stack:0 0 14px rgba(0, 229, 255, .35);--btn-focus-stack:0 0 14px rgba(0, 229, 255, .35), inset 0 0 0 var(--focus-inset, 0) var(--focus-ring, transparent);--mast-h1-band:2.35rem;--frame-ring:polygon(evenodd,var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut), calc(var(--cut) + calc(var(--fw) * 0.41421)) var(--fw), calc(100% - var(--fw)) var(--fw), calc(100% - var(--fw)) calc(100% - var(--cut) - calc(var(--fw) * 0.41421)), calc(100% - var(--cut) - calc(var(--fw) * 0.41421)) calc(100% - var(--fw)), var(--fw) calc(100% - var(--fw)), var(--fw) calc(var(--cut) + calc(var(--fw) * 0.41421)));--frame-ring-sm:polygon(evenodd,var(--cut-sm) 0, 100% 0, 100% calc(100% - var(--cut-sm)), calc(100% - var(--cut-sm)) 100%, 0 100%, 0 var(--cut-sm), calc(var(--cut-sm) + calc(var(--fw) * 0.41421)) var(--fw), calc(100% - var(--fw)) var(--fw), calc(100% - var(--fw)) calc(100% - var(--cut-sm) - calc(var(--fw) * 0.41421)), calc(100% - var(--cut-sm) - calc(var(--fw) * 0.41421)) calc(100% - var(--fw)), var(--fw) calc(100% - var(--fw)), var(--fw) calc(var(--cut-sm) + calc(var(--fw) * 0.41421)));}.card,.nav,.alert,pre.code,code.code{border-color:transparent}.btn,.badge,.ctrl,.ctrl>.input,.ctrl>.select,.ctrl>.textarea{border-color:transparent}</style>
 </head>
 <body>
 
 <header class="masthead">
-  <div class="wrap">
-    <p class="eyebrow">01 · Carbon</p>
-    <h1>Neon on carbon black, nothing round, everything cut</h1>
-    <p>Deep-space technical UI — neon cyan on carbon black, cut corners, mono labels.</p>
-    <div class="meta">kit <code>carbon</code> · Space Grotesk · Orbitron · Inter · radius 0px / 0px / 0px</div>
-    <div class="swatches"><div class="swatch" title="#0b0c10"><i><b style="background:#0b0c10"></b></i><span>#0b0c10</span><span>bg</span></div><div class="swatch" title="#13151c"><i><b style="background:#13151c"></b></i><span>#13151c</span><span>surface</span></div><div class="swatch" title="#2a2f3a"><i><b style="background:#2a2f3a"></b></i><span>#2a2f3a</span><span>border</span></div><div class="swatch" title="#00e5ff"><i><b style="background:#00e5ff"></b></i><span>#00e5ff</span><span>accent</span></div><div class="swatch" title="#7c4dff"><i><b style="background:#7c4dff"></b></i><span>#7c4dff</span><span>accent 2</span></div><div class="swatch" title="#3ddc97"><i><b style="background:#3ddc97"></b></i><span>#3ddc97</span><span>ok</span></div><div class="swatch" title="#ffc46b"><i><b style="background:#ffc46b"></b></i><span>#ffc46b</span><span>warn</span></div><div class="swatch" title="#ff3d5e"><i><b style="background:#ff3d5e"></b></i><span>#ff3d5e</span><span>danger</span></div></div>
+  <div class="wrap mast">
+    <div class="mast-copy">
+      <p class="eyebrow">01 · Carbon</p>
+      <h1>Neon on carbon black, nothing round, everything cut</h1>
+      <p class="lede">Deep-space technical UI — neon cyan on carbon black, cut corners, mono labels.</p>
+      <div class="meta">kit <code>carbon</code> · Space Grotesk · Orbitron · Inter · radius 0px / 0px / 0px</div>
+    </div>
+    <div class="mast-specimen">
+      <div class="swatches"><div class="swatch" title="bg: #0b0c10"><i><b style="background:#0b0c10"></b></i><span>bg</span></div><div class="swatch" title="surface: #13151c"><i><b style="background:#13151c"></b></i><span>surface</span></div><div class="swatch" title="border: #2a2f3a"><i><b style="background:#2a2f3a"></b></i><span>border</span></div><div class="swatch" title="accent: #00e5ff"><i><b style="background:#00e5ff"></b></i><span>accent</span></div><div class="swatch" title="accent 2: #7c4dff"><i><b style="background:#7c4dff"></b></i><span>accent 2</span></div><div class="swatch" title="ok: #3ddc97"><i><b style="background:#3ddc97"></b></i><span>ok</span></div><div class="swatch" title="warn: #ffc46b"><i><b style="background:#ffc46b"></b></i><span>warn</span></div><div class="swatch" title="danger: #ff3d5e"><i><b style="background:#ff3d5e"></b></i><span>danger</span></div></div>
+    </div>
   </div>
 </header>
 

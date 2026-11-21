@@ -331,6 +331,9 @@ def frame_ring(clip_value: str, cut_value: str | None = None, fw_value: str | No
 
 VAR_REF_RE = re.compile(r"var\(\s*(--[a-zA-Z0-9-]+)\s*(?:,([^)]*))?\)")
 
+COMMENT_RE = re.compile(r"/\*.*?\*/", re.S)
+VAR_RE = re.compile(r"(--[a-zA-Z0-9_-]+)\s*:\s*")
+
 
 def is_opaque_colour(value: str) -> bool:
     """True only for a value that certainly hides what is painted behind it.
@@ -365,31 +368,6 @@ def resolve_vars(value: str, table: dict[str, str], depth: int = 5) -> str:
             break
         value = new
     return value
-
-
-def swatch_label(v: str) -> str:
-    """Caption with a break opportunity after each comma.
-
-    'rgba(255,255,255,.58)' in an 82px mono cell has no space to wrap at, so the browser
-    would either overflow or (with overflow-wrap:anywhere) split the number mid-digit.
-    <wbr> gives it a legal break point instead.
-    """
-    s = short_value(v)
-    # A `var(--name)` caption is an identifier, not a number: give it a legal break AFTER the
-    # `var(--` so it can wrap across lines instead of overflowing a 92px cell at 12px.
-    if s.startswith("var(--"):
-        return "var(--<wbr>" + html.escape(s[6:])
-    if "," not in s:
-        return html.escape(s)
-    return "<wbr>,".join(html.escape(p) for p in s.split(","))
-
-
-
-
-
-# ------------------------------------------------------------------ css parsing
-COMMENT_RE = re.compile(r"/\*.*?\*/", re.S)
-VAR_RE = re.compile(r"(--[a-zA-Z0-9_-]+)\s*:\s*")
 
 
 def _read_value(body: str, start: int) -> tuple[str, int]:
@@ -643,10 +621,13 @@ class Kit:
 
     def lab_html(self) -> str:
         tpl = read(TPL / "lab.html")
+        # One label line per swatch: the token name. The raw value used to be printed above it, which
+        # wrapped to three lines on any rgba() or hsl() token and made the rail's rows uneven (glass:
+        # 'rgba(255,255,255,.58)' in a 92px mono cell). The value is still in the tooltip and in
+        # DESIGN.md; the rail is a legend, so it reads at a glance instead of at a squint.
         swatches = "".join(
-            f'<div class="swatch" title="{html.escape(v, quote=True)}">'
+            f'<div class="swatch" title="{html.escape(l, quote=True)}: {html.escape(v, quote=True)}">'
             f'<i><b style="background:{html.escape(normalize_gradient(v), quote=True)}"></b></i>'
-            f'<span>{swatch_label(v)}</span>'
             f'<span>{html.escape(l)}</span></div>'
             for l, v in self.swatch_pairs
         )
@@ -706,7 +687,18 @@ class Kit:
         ring_sm = frame_ring(self.vars.get("--clip-sm", ""), self.vars.get("--cut-sm"),
                              self.vars.get("--border-w"))
         rest, focus = self.shadow_stack()
-        root = ["--fw:var(--border-w, 1px)", "--btn-stack:" + rest, "--btn-focus-stack:" + focus]
+        # The hero headline scales with its own length. One size for every kit gave win98 five lines
+        # of bitmap type (Silkscreen is wide) and short taglines two, so the masthead's height swung
+        # by 220px across the library and the whole grid below it jumped with it. Bands, not a
+        # formula: the display faces have different average advance widths, so this is tuned by
+        # measurement (docs/notes on the masthead) rather than computed from character count alone.
+        # Emitted as a *band*, not as --mast-h1: this <style> comes after tokens.css, so a bare
+        # --mast-h1 here would silently beat any value a kit sets. The CSS reads
+        # var(--mast-h1, var(--mast-h1-band)), so a kit with a wide display face can narrow it.
+        n = len(self.tagline)
+        mast = "2.35rem" if n <= 74 else "2.05rem" if n <= 100 else "1.8rem" if n <= 128 else "1.6rem"
+        root = ["--fw:var(--border-w, 1px)", "--btn-stack:" + rest, "--btn-focus-stack:" + focus,
+                "--mast-h1-band:" + mast]
         css = []
         if ring:
             root.append("--frame-ring:" + ring)
