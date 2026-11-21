@@ -337,6 +337,33 @@ async function main() {
           entry.errors.push("desktop: the frame ring is not applied to .card::before");
         }
 
+        // 2c. BORDER WEIGHT AND TAB RAIL.
+        //     A kit declares one --border-w; every edged component has to honour it. The .btn used
+        //     to hardcode 1px, so on a 2px kit the button sat on a thinner edge than the card next
+        //     to it, and on race-motion thinner than its own frame ring. The active tab drop-shadowed
+        //     a 2px underline over a 1px rail, so it hung below the rail it was supposed to merge
+        //     with. Both are invisible in a full-page screenshot and obvious at 1:1.
+        const bd = await page.evaluate(() => {
+          const px = (s) => parseFloat(s);
+          const g = (s) => document.querySelector(s);
+          const cs = getComputedStyle(document.documentElement);
+          const tabs = g(".tabs"), cur = g('.tabs a[aria-current="page"]') || g(".tabs a");
+          return {
+            borderW: px(cs.getPropertyValue("--border-w")) || 1,
+            btn: g(".btn") ? px(getComputedStyle(g(".btn")).borderTopWidth) : null,
+            input: g(".input") ? px(getComputedStyle(g(".input")).borderTopWidth) : null,
+            railDelta: tabs && cur
+              ? Math.round((cur.getBoundingClientRect().bottom - tabs.getBoundingClientRect().bottom) * 10) / 10
+              : null,
+          };
+        }).catch(() => null);
+        if (bd) {
+          if (bd.btn !== null && bd.btn !== bd.borderW)
+            entry.errors.push(`desktop: .btn border ${bd.btn}px vs --border-w ${bd.borderW}px`);
+          if (bd.railDelta !== null && Math.abs(bd.railDelta) > 0.5)
+            entry.errors.push(`desktop: active tab sits ${bd.railDelta}px off its rail`);
+        }
+
         // 3. did the declared web fonts actually load?
         //    NOTE: fonts.check('16px "X"') answers for ONE weight — Google serves a face per
         //    weight, so a 400 probe returns false while the 700 face is loaded. Ask per face
@@ -383,6 +410,27 @@ async function main() {
         }
       }
 
+      // 4. MOBILE. Until now the mobile viewport only produced a screenshot, so 41 kits could push
+      //    the document 75-79px wider than a 390px phone and the gate still said PASS. A table with
+      //    no scroll container is the usual culprit; name the offenders so the fix is obvious.
+      if (vp.name === "mobile") {
+        const mob = await page.evaluate(() => {
+          const over = [];
+          document.querySelectorAll("body *").forEach((e) => {
+            const r = e.getBoundingClientRect();
+            if (r.width && r.right > window.innerWidth + 1)
+              over.push((e.className || e.tagName).toString().split(" ")[0]);
+          });
+          return { scrollW: document.documentElement.scrollWidth, innerW: window.innerWidth,
+                   offenders: [...new Set(over)].filter(Boolean).slice(0, 5) };
+        }).catch(() => null);
+        if (mob) {
+          entry.mobileOverflow = mob.scrollW - mob.innerW;
+          if (mob.scrollW > mob.innerW + 1)
+            entry.errors.push(`mobile: horizontal overflow +${mob.scrollW - mob.innerW}px — ${mob.offenders.join(", ") || "unknown element"}`);
+        }
+      }
+
       const shot = path.join(OUT, `${slug}-${vp.name}.png`);
       await page.screenshot({ path: shot, fullPage: vp.name === "desktop" });
       entry.shots.push(path.relative(ROOT, shot).replace(/\\/g, "/"));
@@ -409,6 +457,33 @@ async function main() {
       (entry.warnings.length ? `\n      warn: ${entry.warnings.join("\n      warn: ")}` : "") +
       (entry.errors.length ? `\n      ${entry.errors.join("\n      ")}` : ""));
   }
+
+  // 5. GALLERY TYPE FLOOR. The library asserts a 12px floor on its own UI chrome, then shipped a
+  //    gallery whose tag chips (10.6px), eyebrows and card numbers (11.5px) sat under it. Sweep every
+  //    text leaf rather than a fixed selector list: a new class must not be able to slip under it.
+  const galCtx = await browser.newContext({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
+  const galPage = await galCtx.newPage();
+  try {
+    await galPage.goto("file:///" + path.join(ROOT, "index.html").replace(/\\/g, "/"), {
+      waitUntil: "domcontentloaded", timeout: 30000,
+    });
+    await galPage.waitForTimeout(400);
+    report.galleryTypeFloor = await galPage.evaluate(() => {
+      const out = [];
+      document.querySelectorAll("body *").forEach((e) => {
+        if (!e.offsetParent || !e.textContent.trim() || e.children.length) return;
+        const px = Math.round(parseFloat(getComputedStyle(e).fontSize) * 10) / 10;
+        if (px < 12) out.push(`.${(e.className || e.tagName).toString().split(" ")[0]} ${px}px`);
+      });
+      return [...new Set(out)].slice(0, 8);
+    });
+  } catch (e) {
+    report.galleryTypeFloor = [`gallery not readable: ${e.message}`];
+  } finally {
+    await galCtx.close();
+  }
+  if (report.galleryTypeFloor.length)
+    console.log(`\n! gallery chrome below the 12px floor: ${report.galleryTypeFloor.join(", ")}`);
 
   await browser.close();
   const verdictPath = path.join(OUT, "verdict.json");

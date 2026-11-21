@@ -103,6 +103,66 @@ def sha(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()[:12]
 
 
+def css_balance_problem(text: str) -> tuple[int, str] | None:
+    """First brace imbalance in a stylesheet, as (line, reason). None when balanced.
+
+    Browsers recover from a stray '}' by discarding it, so the page still renders and a screenshot
+    still looks right — but every rule after it can be dropped, and a real CSS parser will refuse
+    the file. Comments and quoted strings are skipped so a brace inside either cannot unbalance.
+    """
+    depth = 0
+    line = 1
+    i, n = 0, len(text)
+    while i < n:
+        ch = text[i]
+        if ch == "\n":
+            line += 1
+            i += 1
+            continue
+        if ch == "/" and i + 1 < n and text[i + 1] == "*":
+            end = text.find("*/", i + 2)
+            if end == -1:
+                return (line, "unterminated comment")
+            line += text.count("\n", i, end)
+            i = end + 2
+            continue
+        if ch in "\"'":
+            quote, j = ch, i + 1
+            while j < n:
+                if text[j] == "\\":
+                    j += 2
+                    continue
+                if text[j] == quote:
+                    break
+                if text[j] == "\n":
+                    line += 1
+                j += 1
+            i = j + 1
+            continue
+        if ch == "{":
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+            if depth < 0:
+                return (line, "stray '}'")
+        i += 1
+    if depth > 0:
+        return (line, str(depth) + " unclosed '{'")
+    return None
+
+
+def lint_css(paths: list[Path]) -> int:
+    """Report unbalanced stylesheets. Returns the number of bad files."""
+    bad = 0
+    for p in paths:
+        problem = css_balance_problem(read(p))
+        if problem:
+            line, why = problem
+            print(f"  {ERR} {p.relative_to(ROOT).as_posix()}:{line}: {why}")
+            bad += 1
+    return bad
+
+
 def short_value(v: str) -> str:
     """Swatch caption. A raw gradient string wraps into a 200px-tall cell and wrecks the row."""
     v = " ".join(v.split())
@@ -872,6 +932,14 @@ def main() -> int:
             return 2
     todo = [k for k in kits if not args.only or k.slug in args.only]
 
+    # Stylesheets first: a stray brace renders "fine" in a browser (it is discarded) and breaks a
+    # real parser, so it cannot be caught by looking at the page.
+    sheets = sorted(TPL.glob("*.css")) + sorted(KITS_DIR.glob("*/tokens.css"))
+    print(f"\n▸ stylesheets ({len(sheets)})")
+    css_errors = lint_css(sheets)
+    if not css_errors:
+        print(f"  {OK} {len(sheets)} stylesheets balanced")
+
     stale: list[str] = []
     lint_errors = 0
 
@@ -917,7 +985,7 @@ def main() -> int:
     if args.only:
         print(f"\n{OK} built {len(todo)} kit(s) only — the shared gallery, manifest and picker "
               f"tables are left to the aggregating run")
-        return 1 if lint_errors else 0
+        return 1 if (lint_errors or css_errors) else 0
 
     # ---------------------------------------------------------------- gallery
     font_links = "\n".join(
@@ -995,6 +1063,9 @@ def main() -> int:
     print(f"\nmanifest digest {sha(manifest_text)} · kits {len(kits)}")
     if args.check and stale:
         print(f"{ERR} stale generated files: {', '.join(stale)} — run: python tools/build.py")
+        return 1
+    if css_errors:
+        print(f"{ERR} {css_errors} unbalanced stylesheet(s) — a real parser will refuse them")
         return 1
     if lint_errors:
         print(f"{ERR} {lint_errors} lint error(s) — fix before shipping")
