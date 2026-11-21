@@ -482,8 +482,10 @@ async function main() {
   } finally {
     await galCtx.close();
   }
-  if (report.galleryTypeFloor.length)
-    console.log(`\n! gallery chrome below the 12px floor: ${report.galleryTypeFloor.join(", ")}`);
+  if (report.galleryTypeFloor.length) {
+    console.log(`\n✗ gallery chrome below the 12px floor: ${report.galleryTypeFloor.join(", ")}`);
+    report.verdict = "fail";
+  }
 
   await browser.close();
   const verdictPath = path.join(OUT, "verdict.json");

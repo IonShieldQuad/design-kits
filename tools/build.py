@@ -652,11 +652,28 @@ class Kit:
             tpl = tpl.replace(k, v)
         return tpl
 
-    def frame_style(self) -> str:
-        """The generated <style> that keeps a chamfered kit's frame on its diagonals.
+    def shadow_stack(self) -> tuple[str, str]:
+        """(resting, focused) box-shadow stacks for the primary button.
 
-        Derived from the kit's own --clip, so it cannot live in the authored tokens.css; empty for
-        the 25 kits with no clip, where the lab rule's zero-area fallback keeps it completely inert.
+        Joined here rather than in CSS because `--glow: none` is a legal declaration (quiet ships
+        exactly that) and `a, none` is an INVALID box-shadow — the browser drops the whole
+        declaration, so the button would lose its shadow AND its focus ring. Filtering the `none`s
+        on this side is the only place it can be done without `if()` in CSS.
+        """
+        layers = []
+        for name in ("--btn-shadow", "--glow"):
+            v = (self.vars.get(name) or "").strip()
+            if v and v.lower() != "none":
+                layers.append(v)
+        rest = ", ".join(layers) or "none"
+        focus = ", ".join(layers + ["inset 0 0 0 var(--focus-inset, 0) var(--focus-ring, transparent)"])
+        return rest, focus
+
+    def frame_style(self) -> str:
+        """The generated <style>: the frame ring for chamfered kits, plus the button shadow stacks.
+
+        The ring is derived from the kit's own --clip, so it cannot live in the authored tokens.css;
+        it is inert for the kits with no clip, where the zero-area fallback in lab.css applies.
 
         The ring IS the frame for a clipped kit, so the component's own border is made transparent:
         a translucent border stacked under the ring rendered the straight edges darker than the
@@ -665,12 +682,8 @@ class Kit:
         ring = frame_ring(self.vars.get("--clip", ""), self.vars.get("--cut"), self.vars.get("--border-w"))
         ring_sm = frame_ring(self.vars.get("--clip-sm", ""), self.vars.get("--cut-sm"),
                              self.vars.get("--border-w"))
-        if not ring and not ring_sm:
-            return ""
-        # The border is made transparent ONLY on the components that actually got a ring: a kit may
-        # chamfer its panels and leave its chips square, and blanking every border would have left
-        # those chips frameless with nothing drawn in its place.
-        root = ["--fw:var(--border-w, 1px)"]
+        rest, focus = self.shadow_stack()
+        root = ["--fw:var(--border-w, 1px)", "--btn-stack:" + rest, "--btn-focus-stack:" + focus]
         css = []
         if ring:
             root.append("--frame-ring:" + ring)

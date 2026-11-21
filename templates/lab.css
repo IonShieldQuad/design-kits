@@ -118,7 +118,7 @@ section.block:first-of-type { border-top: 0; }
   --_bd: var(--border-strong, var(--border, rgba(255,255,255,.16)));
   display: inline-flex; align-items: center; justify-content: center; gap: .45rem;
   padding: .58rem 1rem; font: inherit; font-size: .875rem; font-weight: 550;
-  color: var(--_fg); background: var(--_bg); border: 1px solid var(--_bd);
+  color: var(--_fg); background: var(--_bg); border: var(--border-w, 1px) solid var(--_bd);
   border-radius: var(--radius-md, 8px); cursor: pointer;
   box-shadow: var(--btn-shadow, none);   /* every variant, not just primary (which sets --glow) */
   clip-path: var(--clip-sm, var(--clip, none));
@@ -137,10 +137,13 @@ section.block:first-of-type { border-top: 0; }
 .btn:focus-visible { outline: 2px solid var(--focus-ring, var(--accent, #6aa2ff)); outline-offset: 2px; }
 /* A clip-path eats `outline` (and box-shadow) along the diagonal, so a chamfered control loses its
    keyboard focus indicator entirely. An INSET ring paints inside the silhouette, where the chamfer
-   cannot reach it. Opt-in: the default 0 width leaves every other kit untouched. */
+   cannot reach it. Opt-in: the default 0 width leaves every other kit untouched.
+
+   The stack is joined in build.py, not here: `--glow: none` is a legal declaration (quiet ships
+   exactly that) and `a, none` is an INVALID box-shadow, which drops the whole declaration — taking
+   the focus ring with it. build.py filters the `none`s and emits --btn-focus-stack. */
 .btn:focus-visible {
-  box-shadow: var(--btn-shadow, none),
-              inset 0 0 0 var(--focus-inset, 0) var(--focus-ring, transparent);
+  box-shadow: var(--btn-focus-stack, inset 0 0 0 var(--focus-inset, 0) var(--focus-ring, transparent));
 }
 /* The contract names a display font FAMILY but never its STYLE — so a kit whose register leans
    forward (broadcast, racing, editorial) had to ship a kit.css just to say `italic`. */
@@ -150,7 +153,11 @@ section.block:first-of-type { border-top: 0; }
 }
 
 .btn-primary { --_bg: var(--accent, #5b7cfa); --_fg: var(--text-invert, #fff); --_bd: transparent;
-               box-shadow: var(--glow, none); }
+               /* --btn-stack = --btn-shadow + --glow, joined in build.py (see the focus rule above).
+                  A kit that declares a physical --btn-shadow used to lose it here: this rule has the
+                  same specificity as .btn and comes later, so the primary — the one control a
+                  hardware kit's bevel exists for — rendered with a glow instead of its own edge. */
+               box-shadow: var(--btn-stack, var(--glow, none)); }
 .btn-primary:hover { --_bg: var(--accent-hover, var(--accent, #5b7cfa)); }
 .btn-secondary { --_bg: transparent; --_fg: var(--accent-ink, var(--accent, #6aa2ff));
                  --_bd: color-mix(in srgb, var(--accent, #6aa2ff) 45%, transparent); }
@@ -182,7 +189,6 @@ section.block:first-of-type { border-top: 0; }
   padding-left: .3rem; padding-right: .3rem;
   text-decoration: underline; text-underline-offset: 3px;
   text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); box-shadow: none; }
-}
 .btn.btn-link:hover { --_bg: transparent; text-decoration-color: currentColor; filter: brightness(1.12); }
 
 /* ------------------------------------------------------------------- badges */
@@ -284,7 +290,7 @@ section.block:first-of-type { border-top: 0; }
 
 /* ----------------------------------------------------------------------- nav */
 .nav {
-  display: flex;
+  display: flex; flex-wrap: wrap;
                 box-shadow: var(--bar-shadow, none); gap: .25rem; align-items: center; padding: .4rem;
   background: var(--surface, rgba(255,255,255,.04));
   border: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.12));
@@ -296,12 +302,20 @@ section.block:first-of-type { border-top: 0; }
 .nav a:hover { background: var(--surface-2, rgba(255,255,255,.06)); color: var(--text, #e9edf5); text-decoration: none; box-shadow: var(--bar-item-shadow, none); }
 .nav a[aria-current="page"] { background: var(--accent-soft, rgba(106,162,255,.16)); color: var(--accent-ink, var(--accent, #6aa2ff)); font-weight: 600; box-shadow: var(--bar-item-shadow, none); }
 .tabs { display: flex; gap: 1.25rem; border-bottom: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.12)); box-shadow: var(--bar-shadow, none); }
+/* The active tab's underline IS the rail, for the width of the label: it has to match the rail's
+   thickness and sit exactly on it. Hardcoded 2px/-1px meant a 2px-border kit dropped the underline
+   1px below its own rail (and a 3px kit left a 1px sliver of rail colour under an accent bar). */
 .tabs a { padding: .5rem var(--bar-item-pad, 0); font-size: .875rem; color: var(--text-muted, rgba(233,237,245,.72));
-          border-bottom: 2px solid transparent; margin-bottom: -1px; }
+          border-bottom: max(2px, var(--border-w, 1px)) solid transparent;
+          margin-bottom: calc(-1 * var(--border-w, 1px)); }
 .tabs a:hover { text-decoration: none; color: var(--text, #e9edf5); }
 .tabs a[aria-current="page"] { color: var(--accent-ink, var(--accent, #6aa2ff)); border-bottom-color: var(--accent, #6aa2ff); font-weight: 600; box-shadow: var(--bar-item-shadow, none); }
 
 /* --------------------------------------------------------------------- table */
+/* A 4-column table cannot shrink below its content, so at 390px it pushed the whole document
+   sideways (measured +50 to +111px on all 41 kits) instead of scrolling. The wrapper is what
+   scrolls; the table keeps its natural width inside it. */
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .table { width: 100%; border-collapse: collapse; font-size: .85rem; }
 .table th {
   text-align: left; font-family: var(--font-mono, monospace); font-size: .75rem;
@@ -410,3 +424,10 @@ code.inline { font-family: var(--font-mono, monospace); font-size: .84em; paddin
 .center { text-align: center; }
 .mt-1 { margin-top: .5rem; } .mt-2 { margin-top: 1rem; } .mt-3 { margin-top: 1.75rem; }
 .w-100 { width: 100%; }
+
+/* ------------------------------------------------------------------- narrow */
+/* The lab had no media query at all. Nothing here changes a desktop pixel; it only stops a phone
+   from laying out a 150px label column at 390px and a 4-column table from widening the document. */
+@media (max-width: 640px) {
+  .type-row { grid-template-columns: 1fr; gap: .15rem; }
+}
