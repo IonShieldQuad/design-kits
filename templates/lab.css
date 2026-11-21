@@ -220,6 +220,10 @@ section.block:first-of-type { border-top: 0; }
   /* opt-in chamfer — a kit sets --clip; clip-path also cuts the border along the diagonal,
      so a chamfered edge is borderless by design (documented, not a bug) */
   clip-path: var(--clip, none);
+  /* NOTE: no filter:drop-shadow fallback for the shadow here. Chromium applies clip-path to the
+     element's own filter output too (measured: an 18px drop-shadow next to a clipped box renders
+     0/255), so the shadow of a chamfered card cannot be painted from this element at all — it needs
+     a wrapper that casts it or a clip moved onto an inner layer. See docs/KIT-SPEC.md. */
 }
 .card-elevated { background: var(--surface-2, var(--surface)); box-shadow: var(--shadow-2, none); }
 .card-elevated .card-title { color: var(--text-on-surface-2, var(--text-on-surface, var(--text))); }

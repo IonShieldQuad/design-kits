@@ -332,6 +332,23 @@ def frame_ring(clip_value: str, cut_value: str | None = None, fw_value: str | No
 VAR_REF_RE = re.compile(r"var\(\s*(--[a-zA-Z0-9-]+)\s*(?:,([^)]*))?\)")
 
 
+def is_opaque_colour(value: str) -> bool:
+    """True only for a value that certainly hides what is painted behind it.
+
+    Deliberately conservative: gradients, named colours and anything unparseable return False, so
+    the audit can only under-report. A false positive here would nag a kit for a blur it really has.
+    """
+    v = (value or "").strip().lower()
+    m = re.fullmatch(r"#([0-9a-f]{3,8})", v)
+    if m:
+        return len(m.group(1)) in (3, 6)
+    m = re.fullmatch(r"rgba?\(([^)]*)\)", v)
+    if m:
+        parts = [p for p in re.split(r"[,\s/]+", m.group(1)) if p]
+        return len(parts) < 4 or float(parts[3]) >= 1
+    return False
+
+
 def resolve_vars(value: str, table: dict[str, str], depth: int = 5) -> str:
     """Substitute `var(--token)` from a kit's own tokens.
 
@@ -585,6 +602,12 @@ class Kit:
         if missing:
             self.warnings.append("token contract gaps: " + ", ".join(missing))
         self.optional_used = [t for t in OPTIONAL_TOKENS if t in self.vars]
+        blur = (self.vars.get("--blur") or "").strip()
+        if blur and blur.lower() != "none" and is_opaque_colour(resolve_vars(self.vars.get("--surface", ""), self.vars)):
+            self.warnings.append(
+                f"--blur {blur} paints nothing: backdrop-filter needs something to show through, "
+                f"and --surface is opaque here — the kit advertises glass it does not have"
+            )
 
     # -- generated output ----------------------------------------------------
     def signature_section(self) -> str:

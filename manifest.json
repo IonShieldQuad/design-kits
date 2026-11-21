@@ -79,7 +79,9 @@
         "lab": "kits/carbon/index.html",
         "readme": "kits/carbon/README.md"
       },
-      "warnings": []
+      "warnings": [
+        "--blur blur(16px) saturate(1.35) paints nothing: backdrop-filter needs something to show through, and --surface is opaque here — the kit advertises glass it does not have"
+      ]
     },
     {
       "slug": "signal",
@@ -119,7 +121,9 @@
         "lab": "kits/signal/index.html",
         "readme": "kits/signal/README.md"
       },
-      "warnings": []
+      "warnings": [
+        "--blur blur(10px) paints nothing: backdrop-filter needs something to show through, and --surface is opaque here — the kit advertises glass it does not have"
+      ]
     },
     {
       "slug": "quiet",
@@ -378,7 +382,9 @@
         "lab": "kits/cyber-angel/index.html",
         "readme": "kits/cyber-angel/README.md"
       },
-      "warnings": []
+      "warnings": [
+        "--blur blur(2px) paints nothing: backdrop-filter needs something to show through, and --surface is opaque here — the kit advertises glass it does not have"
+      ]
     },
     {
       "slug": "geometric-dimensions",
