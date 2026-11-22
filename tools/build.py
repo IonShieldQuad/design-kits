@@ -241,6 +241,7 @@ def frame_ring(clip_value: str, cut_value: str | None = None, fw_value: str | No
         # by fw*(sqrt(2)-1) ALONG the edge (not by the full fw, and not by fw in both axes — that
         # overshot the diagonal by 41% and sloped the inner edge, which showed up as a step and a
         # thin grey diagonal where the straight edges stayed solid).
+        # 0.41421 = sqrt(2) - 1: the exact vertex shift for a uniform inward offset of --fw.
         k = "calc(var(--fw) * 0.41421)"
         # Any custom property counts, not just --cut: a kit with a second, smaller chamfer for its
         # controls writes --clip-sm in terms of --cut-sm, and a ring that only understood --cut
@@ -283,7 +284,20 @@ def frame_ring(clip_value: str, cut_value: str | None = None, fw_value: str | No
         x, y = xy
         inner.append(f"{inset_coord(x, 'x')} {inset_coord(y, 'y')}")
         outer.append(f"{x} {y}")
-    ring = "polygon(evenodd," + ", ".join(outer) + ", " + ", ".join(inner) + ")"
+    # The list is ONE polygon, and an evenodd ring only works if the two sub-paths are joined by a
+    # seam that encloses nothing. `polygon()` has no way to declare two sub-paths, so the inner
+    # vertices are simply appended — and the closing edge then runs from the last inner vertex back
+    # to the FIRST OUTER vertex, straight across the top-left chamfer. Those two seam edges cross,
+    # the region between them is enclosed twice, evenodd cancels it, and the diagonal is left at ~0%
+    # coverage along its middle while its ends stay solid: a frame that thins out exactly where the
+    # chamfer is. Repeating the first inner vertex helped but left a wedge at the join, because the
+    # entry edge (last outer -> first inner) and the exit edge (first inner -> first outer) are two
+    # different segments with a triangle between them.
+    #
+    # Walk it as: out to the inner path and back along the SAME segment, then around the outside.
+    # The seam is then one segment traversed both ways — zero area — and both loops are complete.
+    seq = [outer[0], inner[0]] + inner[1:] + [inner[0], outer[0]] + outer[1:]
+    ring = "polygon(evenodd," + ", ".join(seq) + ")"
     # Self-check the geometry the ring claims. Pairing each OUTER edge with the INNER edge of the same
     # index makes the test orientation-agnostic: the inner polygon has the same vertices in the same
     # order, so a correct miter offset gives a constant thickness on every edge — including both
@@ -322,6 +336,37 @@ def frame_ring(clip_value: str, cut_value: str | None = None, fw_value: str | No
             bad = [t for t in thick if abs(t - fw_n) > 0.02]
             if bad:
                 raise ValueError(f"frame ring is not uniform: {['%.2f' % t for t in thick]} vs fw={fw_n}")
+
+            # Thickness is not enough. The vertices above are geometrically correct even when the
+            # seam cancels the band (that is exactly what shipped and read as a chamfer that thins
+            # out in the middle), because the bug lives in the FILL, not in the offsets. So walk the
+            # ring as it will be filled and require the middle of every band segment to be painted:
+            # an edge whose midpoint is not enclosed means the seam cut that edge open.
+            all_pts = pts_of(seq)
+
+            def enclosed(px: float, py: float, poly: list[tuple[float, float]]) -> bool:
+                hit, n = False, len(poly)
+                for j in range(n):
+                    (ax, ay), (bx, by) = poly[j], poly[(j + 1) % n]
+                    if (ay > py) != (by > py):
+                        if ax + (py - ay) * (bx - ax) / (by - ay) > px:
+                            hit = not hit
+                return hit
+
+            # Middle of each EDGE, not of each vertex pair: the cancelled region of a bad seam lies
+            # between two vertices, so a mid-vertex probe misses it. Step from the outer edge's
+            # midpoint toward the matching inner edge — half the ring thickness in.
+            mids = []
+            for j in range(len(o)):
+                k2 = (j + 1) % len(o)
+                ox, oy = (o[j][0] + o[k2][0]) / 2, (o[j][1] + o[k2][1]) / 2
+                ix, iy = (i2[j][0] + i2[k2][0]) / 2, (i2[j][1] + i2[k2][1]) / 2
+                dx, dy = ix - ox, iy - oy
+                d = (dx * dx + dy * dy) ** 0.5 or 1.0
+                mids.append((ox + dx / d * fw_n / 2, oy + dy / d * fw_n / 2))
+            open_edges = [j for j, m in enumerate(mids) if not enclosed(m[0], m[1], all_pts)]
+            if open_edges:
+                raise ValueError(f"frame ring cancels on edge(s) {open_edges}: the seam eats the band")
     except ValueError:
         raise
     except Exception:
