@@ -156,7 +156,16 @@ section.block:first-of-type { border-top: 0; }
 .btn, .badge, .card, .nav, pre.code, code.code, .alert, .ctrl { position: relative; }
 .btn::before, .badge::before, .card::before, .nav::before, pre.code::before, code.code::before,
 .alert::before, .ctrl::before {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
+  content: ""; position: absolute; pointer-events: none;
+  /* The plate must cover the BORDER box, not the padding box. `inset: 0` resolves against the
+     padding edge, so a component with a 1px border (every one of these has one) drew its ring 1px
+     small — and worse, the ring's polygon is expressed in percentages of that smaller box, so the
+     chamfer's vertices landed a pixel inside the clip's own. The straight edges then began inside
+     where the diagonal began and the frame read as three separate strokes with a notch at each
+     join. Offsetting by the ring's own thickness puts the plate exactly on the box the clip is
+     measured against, so the outer edge coincides with the clip and the band is --fw everywhere. */
+  top: calc(-1 * var(--fw, 1px)); right: calc(-1 * var(--fw, 1px));
+  bottom: calc(-1 * var(--fw, 1px)); left: calc(-1 * var(--fw, 1px));
   background: var(--_bd, var(--border, currentColor));
   clip-path: var(--frame-ring, inset(50%));
 }
