@@ -609,13 +609,62 @@ class Kit:
             extras = sorted((k, v) for k, v in self.vars.items() if k.startswith(prefix))
         extras = extras[:8]
         if not extras:
-            return ""
+            # Three kits have no bespoke material at all. The plan called for a type specimen here,
+            # but the lab already has a Typography section, so a second type block would be the same
+            # content with a different heading. Their shape is what is left to show: radius steps,
+            # border weight and elevation, at real size and in the kit's own surfaces.
+            self.warnings.append("no signature tokens — rendering the Geometry specimen instead")
+            return self.geometry_section()
         tiles = "".join(sig_tile(k, v) for k, v in extras)
         return (
             '  <section class="block">\n'
             '    <div class="block-head"><h2>Signature</h2>'
             '<span class="note">this kit\'s own extra tokens, rendered</span></div>\n'
             f'    <div class="tiles">{tiles}</div>\n'
+            '  </section>\n'
+        )
+
+    def geometry_section(self) -> str:
+        """The stand-in for a kit with no `--<slug>-*` material: its shape, at real size.
+
+        Every caption carries the literal value as well as the name — an outline of rounded
+        rectangles says nothing on its own ('radius lg' could be 12px or 28px), and these three
+        kits are exactly the ones whose identity is measure rather than material.
+        """
+        v = self.vars
+
+        def fig(inner: str, label: str, value: str) -> str:
+            return (f'<figure class="geo-box">{inner}'
+                    f'<figcaption title="{html.escape(value, quote=True)}">'
+                    f'{html.escape(label)} <span class="geo-v">{html.escape(value)}</span>'
+                    f'</figcaption></figure>')
+
+        radius = "".join(
+            fig(f'<i style="border-radius:var(--radius-{r}, 4px)"></i>', f"radius {r}",
+                v.get(f"--radius-{r}", "—"))
+            for r in ("sm", "md", "lg")
+        )
+        shadow = v.get("--shadow-1", "none")
+        depth, layers = 0, 1
+        for ch in shadow:
+            if ch == "(":
+                depth += 1
+            elif ch == ")":
+                depth -= 1
+            elif ch == "," and depth == 0:
+                layers += 1
+        boxes = radius + (
+            fig('<i class="geo-pill"></i>', "pill", v.get("--radius-pill", "—"))
+            + fig('<i class="geo-edge"></i>', "border", v.get("--border-w", "1px"))
+            # the shadow's own value is 60+ characters and wraps to four lines under a 148px cell;
+            # its layer count is the readable fact, the full stack is in the tooltip
+            + fig('<i class="geo-lift"></i>', "elevation", f"{layers} layer" + ("s" if layers > 1 else ""))
+        )
+        return (
+            '  <section class="block">\n'
+            '    <div class="block-head"><h2>Geometry</h2>'
+            '<span class="note">no bespoke material — the kit\'s shape, at real size</span></div>\n'
+            f'    <div class="geo">{boxes}</div>\n'
             '  </section>\n'
         )
 

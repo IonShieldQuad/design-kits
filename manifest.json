@@ -122,7 +122,8 @@
         "readme": "kits/signal/README.md"
       },
       "warnings": [
-        "--blur blur(10px) paints nothing: backdrop-filter needs something to show through, and --surface is opaque here — the kit advertises glass it does not have"
+        "--blur blur(10px) paints nothing: backdrop-filter needs something to show through, and --surface is opaque here — the kit advertises glass it does not have",
+        "no signature tokens — rendering the Geometry specimen instead"
       ]
     },
     {
@@ -426,7 +427,9 @@
         "lab": "kits/geometric-dimensions/index.html",
         "readme": "kits/geometric-dimensions/README.md"
       },
-      "warnings": []
+      "warnings": [
+        "no signature tokens — rendering the Geometry specimen instead"
+      ]
     },
     {
       "slug": "glass",
@@ -524,7 +527,9 @@
         "lab": "kits/dark-glass/index.html",
         "readme": "kits/dark-glass/README.md"
       },
-      "warnings": []
+      "warnings": [
+        "no signature tokens — rendering the Geometry specimen instead"
+      ]
     },
     {
       "slug": "inside-the-machine",

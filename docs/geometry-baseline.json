@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-21T22:06:14.962Z",
+  "generated": "2026-11-22T01:02:48.520Z",
   "kits": {
     "azure-technologies": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3390,
+        "docH": 3582,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -19,12 +19,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5029,
+        "docH": 5013,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -39,14 +39,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "carbon": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3340,
+        "docH": 3436,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -61,12 +61,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4603,
+        "docH": 4699,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -81,14 +81,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "cassette": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3534,
+        "docH": 3742,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 1040,
@@ -103,12 +103,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5528,
+        "docH": 5287,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 350,
@@ -123,14 +123,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "chrome": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3510,
+        "docH": 3719,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 1040,
@@ -145,12 +145,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5505,
+        "docH": 5264,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 350,
@@ -165,14 +165,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "city-pop": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3340,
+        "docH": 3548,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -187,12 +187,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4828,
+        "docH": 4811,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -207,14 +207,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "crimson-labyrinth": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3381,
+        "docH": 3589,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -229,12 +229,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5060,
+        "docH": 5044,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -249,14 +249,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "cyber-angel": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3485,
+        "docH": 3661,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -271,12 +271,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5467,
+        "docH": 5227,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -291,14 +291,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "cyberpunk": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3340,
+        "docH": 3548,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -313,12 +313,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4762,
+        "docH": 4858,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -333,14 +333,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "dark-glass": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3129,
+        "docH": 3340,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -360,7 +360,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4439,
+        "docH": 4906,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -382,7 +382,7 @@
     "frutiger-aero": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3385,
+        "docH": 3593,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -397,12 +397,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4978,
+        "docH": 4962,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -417,14 +417,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "geometric-dimensions": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3252,
+        "docH": 3465,
         "overflow": 0,
         "borderW": 3,
         "wrapW": 1040,
@@ -444,7 +444,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4573,
+        "docH": 5043,
         "overflow": 0,
         "borderW": 3,
         "wrapW": 350,
@@ -466,7 +466,7 @@
     "glass": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3452,
+        "docH": 3661,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -481,12 +481,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5300,
+        "docH": 5059,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -501,14 +501,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "glorious-morning": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3519,
+        "docH": 3598,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -523,12 +523,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5254,
+        "docH": 5109,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -543,14 +543,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "gothic": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3347,
+        "docH": 3555,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -565,12 +565,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4986,
+        "docH": 4970,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -585,14 +585,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "holographic": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3367,
+        "docH": 3575,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -607,8 +607,680 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 4958,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "inside-the-machine": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3561,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 4929,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "kaleidoscope": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3605,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 5044,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "kawaii": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3612,
+        "overflow": 0,
+        "borderW": 2,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 2,
+        "btnH": 44.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 48.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 4978,
+        "overflow": 0,
+        "borderW": 2,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 2,
+        "btnH": 44.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 48.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "mainframe-access": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3586,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 4904,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "mecha-pilot": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3603,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 4939,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "moon-rover": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3596,
+        "overflow": 0,
+        "borderW": 2,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 2,
+        "btnH": 44.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 48.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 4924,
+        "overflow": 0,
+        "borderW": 2,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 2,
+        "btnH": 44.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 48.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "outer-space": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3661,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 5171,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "pastel-district": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3582,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 4997,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "photonic": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3566,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 4935,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "pixel-dmg": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3595,
+        "overflow": 0,
+        "borderW": 2,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 2,
+        "btnH": 44.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 48.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 4874,
+        "overflow": 0,
+        "borderW": 2,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 2,
+        "btnH": 44.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 48.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "psychedelic": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3613,
+        "overflow": 0,
+        "borderW": 2,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 2,
+        "btnH": 44.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 48.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 4954,
+        "overflow": 0,
+        "borderW": 2,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 2,
+        "btnH": 44.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 48.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "quiet": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3436,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 4681,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "race-motion": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3596,
+        "overflow": 0,
+        "borderW": 2,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 2,
+        "btnH": 44.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 48.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 4931,
+        "overflow": 0,
+        "borderW": 2,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 2,
+        "btnH": 44.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 48.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "radioactive": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3548,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 4888,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "retro-anime": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3630,
+        "overflow": 0,
+        "borderW": 2,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 2,
+        "btnH": 44.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 48.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
+      },
+      "mobile": {
+        "viewport": 390,
+        "docH": 5067,
+        "overflow": 0,
+        "borderW": 2,
+        "wrapW": 350,
+        "cardW": 350,
+        "cardPad": 20,
+        "cardBorder": 2,
+        "btnH": 44.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 48.6,
+        "tabRailDelta": 0,
+        "swatchW": 165,
+        "swatchCellH": 26,
+        "tileW": 350,
+        "tileChipH": 168
+      }
+    },
+    "sakura": {
+      "desktop": {
+        "viewport": 1280,
+        "docH": 3575,
+        "overflow": 0,
+        "borderW": 1,
+        "wrapW": 1040,
+        "cardW": 336,
+        "cardPad": 20,
+        "cardBorder": 1,
+        "btnH": 42.2,
+        "btnPadY": 9.3,
+        "btnFont": 14,
+        "sectionPad": 36,
+        "tableRowH": 45.6,
+        "tabRailDelta": 0,
+        "swatchW": 440,
+        "swatchCellH": 26,
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
@@ -627,686 +1299,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "inside-the-machine": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3369,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 4977,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "kaleidoscope": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3397,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 5060,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "kawaii": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3404,
-        "overflow": 0,
-        "borderW": 2,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 2,
-        "btnH": 44.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 48.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 4994,
-        "overflow": 0,
-        "borderW": 2,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 2,
-        "btnH": 44.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 48.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "mainframe-access": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3378,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 4921,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "mecha-pilot": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3395,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 4955,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "moon-rover": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3388,
-        "overflow": 0,
-        "borderW": 2,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 2,
-        "btnH": 44.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 48.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 4940,
-        "overflow": 0,
-        "borderW": 2,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 2,
-        "btnH": 44.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 48.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "outer-space": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3452,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 5412,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "pastel-district": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3374,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 5013,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "photonic": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3357,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 4951,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "pixel-dmg": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3386,
-        "overflow": 0,
-        "borderW": 2,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 2,
-        "btnH": 44.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 48.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 4890,
-        "overflow": 0,
-        "borderW": 2,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 2,
-        "btnH": 44.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 48.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "psychedelic": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3404,
-        "overflow": 0,
-        "borderW": 2,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 2,
-        "btnH": 44.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 48.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 4971,
-        "overflow": 0,
-        "borderW": 2,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 2,
-        "btnH": 44.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 48.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "quiet": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3340,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 4585,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "race-motion": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3388,
-        "overflow": 0,
-        "borderW": 2,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 2,
-        "btnH": 44.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 48.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 4947,
-        "overflow": 0,
-        "borderW": 2,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 2,
-        "btnH": 44.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 48.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "radioactive": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3340,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 4905,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "retro-anime": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3422,
-        "overflow": 0,
-        "borderW": 2,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 2,
-        "btnH": 44.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 48.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 5083,
-        "overflow": 0,
-        "borderW": 2,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 2,
-        "btnH": 44.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 48.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      }
-    },
-    "sakura": {
-      "desktop": {
-        "viewport": 1280,
-        "docH": 3367,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 1040,
-        "cardW": 336,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 440,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
-      },
-      "mobile": {
-        "viewport": 390,
-        "docH": 4990,
-        "overflow": 0,
-        "borderW": 1,
-        "wrapW": 350,
-        "cardW": 350,
-        "cardPad": 20,
-        "cardBorder": 1,
-        "btnH": 42.2,
-        "btnPadY": 9.3,
-        "btnFont": 14,
-        "sectionPad": 36,
-        "tableRowH": 45.6,
-        "tabRailDelta": 0,
-        "swatchW": 165,
-        "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "signal": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3129,
+        "docH": 3340,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1326,7 +1326,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4392,
+        "docH": 4859,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1348,7 +1348,7 @@
     "space-noir": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3353,
+        "docH": 3561,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1363,12 +1363,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4905,
+        "docH": 4888,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1383,14 +1383,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "space-program": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3420,
+        "docH": 3612,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1405,12 +1405,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5036,
+        "docH": 5020,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1425,14 +1425,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "summer-sunset": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3534,
+        "docH": 3742,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 1040,
@@ -1447,12 +1447,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5416,
+        "docH": 5175,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 350,
@@ -1467,14 +1467,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "sunset-boulevard": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3357,
+        "docH": 3566,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1489,12 +1489,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5149,
+        "docH": 5020,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1509,14 +1509,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "synthwave": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3340,
+        "docH": 3548,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1531,12 +1531,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4994,
+        "docH": 4977,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1551,14 +1551,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "tropical-breeze": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3348,
+        "docH": 3557,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1573,12 +1573,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4855,
+        "docH": 4838,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1593,14 +1593,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "viridian-fields": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3374,
+        "docH": 3582,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1615,12 +1615,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5036,
+        "docH": 5020,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1635,14 +1635,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "win98": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3340,
+        "docH": 3548,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1657,12 +1657,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4990,
+        "docH": 4974,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1677,14 +1677,14 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     },
     "zen-garden": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3502,
+        "docH": 3598,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1699,12 +1699,12 @@
         "tabRailDelta": 0,
         "swatchW": 440,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 1040,
+        "tileChipH": 168
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5238,
+        "docH": 5109,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1719,8 +1719,8 @@
         "tabRailDelta": 0,
         "swatchW": 165,
         "swatchCellH": 26,
-        "tileW": 168,
-        "tileChipH": 72
+        "tileW": 350,
+        "tileChipH": 168
       }
     }
   }

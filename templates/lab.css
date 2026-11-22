@@ -451,24 +451,39 @@ code.inline { font-family: var(--font-mono, monospace); font-size: .84em; paddin
 
 /* ------------------------------------------------------------------- tiles */
 /* "Signature" — renders the kit's own slug-prefixed extra tokens. Without this, a kit's
-   bespoke gradients/patterns exist in tokens.css but appear nowhere in the lab. */
-.tiles { display: flex; flex-wrap: wrap; gap: var(--sp-4); }
-.tile { margin: 0; width: 168px; }
+   bespoke gradients/patterns exist in tokens.css but appear nowhere in the lab.
+
+   The first tile is a full-width band: a row of 168x72 chips made every kit's material read as
+   'a few small swatches', the same weight as the palette legend above it. One 1040x168 panel of
+   the proudest token, then the rest at chip size, gives the section a focal point. */
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: var(--sp-4); }
+/* On a phone the auto-fill grid collapses to ONE column, which turns every 72px tile into a
+   350x72 strip and washes out a detailed pattern. Two columns keep the tiles squarish. */
+@media (max-width: 640px) {
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .geo { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.tile { margin: 0; min-width: 0; }
+.tile:first-child { grid-column: 1 / -1; }
 .tile .chip {
-  display: block; height: 72px; margin-bottom: var(--sp-2);
+  display: grid; place-items: center;
+  height: 72px; margin-bottom: var(--sp-2);
   border: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.16));
   border-radius: var(--radius-md, 8px); overflow: hidden;
   /* base is the kit's own inset surface, NOT a checkerboard: tiles often hold faint overlays
      (a sheen, a grid) which a transparency grid would swamp and make look broken */
   background: var(--surface-2, rgba(0,0,0,.4));
 }
+.tile:first-child .chip { height: 168px; --fx: 104px; }
 .tile .chip b {
   display: block; width: 100%; height: 100%;
   image-rendering: var(--pixel-render, auto);
 }
 .tile .chip b.fx {
-  /* a non-background token (a halo shadow, a filter) is demonstrated by APPLYING it */
-  width: 46px; height: 46px; margin: 13px auto;
+  /* a non-background token (a halo shadow, a filter) is demonstrated by APPLYING it. Centred by
+     the grid, so the size is one number instead of a width plus a margin that had to equal
+     (72 - 46) / 2 — the band's version of that sum would have been 62px. */
+  width: var(--fx, 46px); height: var(--fx, 46px);
   background: var(--surface, rgba(255,255,255,.06));
   border: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.14));
   border-radius: var(--radius-sm, 4px);
@@ -477,6 +492,36 @@ code.inline { font-family: var(--font-mono, monospace); font-size: .84em; paddin
   font-family: var(--font-mono, monospace); font-size: .75rem; line-height: 1.35;
   color: var(--text-dim, rgba(233,237,245,.5)); overflow-wrap: anywhere;
 }
+
+/* ------------------------------------------------------------------ geometry */
+/* The stand-in for the three kits with no bespoke material: shape at real size. Same cell metrics
+   as .tiles so the section has the same rhythm whichever of the two a kit gets.
+
+   Filled with --surface, not --surface-2: the inset tone is often the page colour itself in a dark
+   kit, which made six outlined rectangles read as six empty frames (dark-glass). Each caption also
+   prints the literal value — 'radius lg' alone could be 12px or 28px. */
+.geo { display: grid; grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: var(--sp-4); }
+/* 148px, not 168: the section always has exactly six boxes, and six 148px cells plus five gaps come
+   to 968px, so they sit in one row at desktop width instead of five-then-one. */
+.geo-box { margin: 0; min-width: 0; }
+.geo-box i {
+  display: block; height: 72px; margin-bottom: var(--sp-2);
+  /* Tinted toward the kit's own text colour rather than taken from --surface: on dark-glass the
+     surface tone is a hair away from the page, so six plates read as six empty frames. 6% of the
+     text colour guarantees a visible plate on a dark kit and a visible one on a light kit too. */
+  background: color-mix(in srgb, var(--surface, transparent) 94%, var(--text, #fff) 6%);
+  border: var(--border-w, 1px) solid color-mix(in srgb, var(--text, #fff) 26%, transparent);
+}
+.geo-box .geo-pill { border-radius: var(--radius-pill, 999px); }
+.geo-box .geo-edge { border-width: max(2px, var(--border-w, 1px)); }
+.geo-box .geo-lift {
+  border-radius: var(--radius-md, 8px); box-shadow: var(--shadow-1, none);
+}
+.geo-box figcaption {
+  font-family: var(--font-mono, monospace); font-size: .75rem; line-height: 1.35;
+  color: var(--text-dim, rgba(233,237,245,.5));
+}
+.geo-box .geo-v { color: var(--text-muted, rgba(233,237,245,.72)); }
 
 /* -------------------------------------------------------------------- footer */
 .footnote {

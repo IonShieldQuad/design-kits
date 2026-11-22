@@ -103,6 +103,18 @@ to three). The two names exist because the build's `<style>` block comes *after*
 The measure is the grid column, not a `ch` cap — `ch` is the width of the element's own "0", so a
 condensed face turned `24ch` into 270px and a wide one into 789px.
 
+## The Signature band — and the Geometry fallback
+
+Any token whose name begins with `--<slug>-` is treated as the kit's own material and rendered: the
+first one as a full-width 168px band, the rest as chips below it. `kit.json`'s `signature` list can
+name tokens descriptively instead (`--nebula-1`).
+
+A kit with none of those gets a **Geometry** row instead — radius sm/md/lg, pill, border weight and
+elevation at real size, each captioned with its literal value. That is not a failure state: three
+kits identify by measure rather than material, and the build says so
+(`no signature tokens — rendering the Geometry specimen instead`). The fallback is shape rather than
+type because the lab already has a Typography section.
+
 ## Optional capabilities (declare to enable)
 
 These are not required, but the shared lab honours them when present:
