@@ -115,6 +115,17 @@ kits identify by measure rather than material, and the build says so
 (`no signature tokens — rendering the Geometry specimen instead`). The fallback is shape rather than
 type because the lab already has a Typography section.
 
+## Composition — the page fragment
+
+The lab ends with one page fragment: a hero, three feature cards and a footer, built only from the
+classes the sections above already exercise. It exists so a kit can be judged as a screen rather than
+a component sheet — every part demoed above, assembled once. It adds no kit-specific markup and no
+new tokens, so a kit that styles `.card`, `.btn` and `.badge` correctly gets it for free; if a kit's
+fragment looks wrong, the fault is in its component tokens, not in this section.
+
+It is a fragment, not a second masthead: the headline is an `h3` at page scale, and nothing in it is
+sticky, animated or wider than the 1040px measure.
+
 ## Optional capabilities (declare to enable)
 
 These are not required, but the shared lab honours them when present:

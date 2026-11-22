@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-22T01:02:48.520Z",
+  "generated": "2026-11-22T18:57:35.201Z",
   "kits": {
     "azure-technologies": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3582,
+        "docH": 4306,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -24,7 +24,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5013,
+        "docH": 6448,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -46,7 +46,7 @@
     "carbon": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3436,
+        "docH": 4160,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -66,7 +66,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4699,
+        "docH": 6134,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -88,7 +88,7 @@
     "cassette": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3742,
+        "docH": 4480,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 1040,
@@ -108,7 +108,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5287,
+        "docH": 6746,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 350,
@@ -130,7 +130,7 @@
     "chrome": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3719,
+        "docH": 4457,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 1040,
@@ -150,7 +150,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5264,
+        "docH": 6723,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 350,
@@ -172,7 +172,7 @@
     "city-pop": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3548,
+        "docH": 4273,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -192,7 +192,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4811,
+        "docH": 6246,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -214,7 +214,7 @@
     "crimson-labyrinth": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3589,
+        "docH": 4313,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -234,7 +234,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5044,
+        "docH": 6478,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -256,7 +256,7 @@
     "cyber-angel": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3661,
+        "docH": 4385,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -276,7 +276,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5227,
+        "docH": 6662,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -298,7 +298,7 @@
     "cyberpunk": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3548,
+        "docH": 4273,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -318,7 +318,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4858,
+        "docH": 6293,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -340,7 +340,7 @@
     "dark-glass": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3340,
+        "docH": 4064,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -360,7 +360,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4906,
+        "docH": 6341,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -382,7 +382,7 @@
     "frutiger-aero": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3593,
+        "docH": 4317,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -402,7 +402,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4962,
+        "docH": 6397,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -424,7 +424,7 @@
     "geometric-dimensions": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3465,
+        "docH": 4217,
         "overflow": 0,
         "borderW": 3,
         "wrapW": 1040,
@@ -444,7 +444,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5043,
+        "docH": 6526,
         "overflow": 0,
         "borderW": 3,
         "wrapW": 350,
@@ -466,7 +466,7 @@
     "glass": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3661,
+        "docH": 4385,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -486,7 +486,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5059,
+        "docH": 6462,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -508,7 +508,7 @@
     "glorious-morning": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3598,
+        "docH": 4322,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -528,7 +528,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5109,
+        "docH": 6544,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -550,7 +550,7 @@
     "gothic": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3555,
+        "docH": 4279,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -570,7 +570,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4970,
+        "docH": 6437,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -592,7 +592,7 @@
     "holographic": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3575,
+        "docH": 4299,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -612,7 +612,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4958,
+        "docH": 6393,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -634,7 +634,7 @@
     "inside-the-machine": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3561,
+        "docH": 4285,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -654,7 +654,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4929,
+        "docH": 6364,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -676,7 +676,7 @@
     "kaleidoscope": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3605,
+        "docH": 4329,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -696,7 +696,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5044,
+        "docH": 6478,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -718,7 +718,7 @@
     "kawaii": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3612,
+        "docH": 4350,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 1040,
@@ -738,7 +738,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4978,
+        "docH": 6437,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 350,
@@ -760,7 +760,7 @@
     "mainframe-access": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3586,
+        "docH": 4310,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -780,7 +780,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4904,
+        "docH": 6339,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -802,7 +802,7 @@
     "mecha-pilot": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3603,
+        "docH": 4327,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -822,7 +822,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4939,
+        "docH": 6373,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -844,7 +844,7 @@
     "moon-rover": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3596,
+        "docH": 4335,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 1040,
@@ -864,7 +864,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4924,
+        "docH": 6383,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 350,
@@ -886,7 +886,7 @@
     "outer-space": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3661,
+        "docH": 4385,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -906,7 +906,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5171,
+        "docH": 6606,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -928,7 +928,7 @@
     "pastel-district": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3582,
+        "docH": 4306,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -948,7 +948,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4997,
+        "docH": 6432,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -970,7 +970,7 @@
     "photonic": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3566,
+        "docH": 4290,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -990,7 +990,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4935,
+        "docH": 6370,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1012,7 +1012,7 @@
     "pixel-dmg": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3595,
+        "docH": 4333,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 1040,
@@ -1032,7 +1032,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4874,
+        "docH": 6333,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 350,
@@ -1054,7 +1054,7 @@
     "psychedelic": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3613,
+        "docH": 4351,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 1040,
@@ -1074,7 +1074,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4954,
+        "docH": 6445,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 350,
@@ -1096,7 +1096,7 @@
     "quiet": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3436,
+        "docH": 4160,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1116,7 +1116,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4681,
+        "docH": 6084,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1138,7 +1138,7 @@
     "race-motion": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3596,
+        "docH": 4335,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 1040,
@@ -1158,7 +1158,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4931,
+        "docH": 6390,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 350,
@@ -1180,7 +1180,7 @@
     "radioactive": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3548,
+        "docH": 4273,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1200,7 +1200,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4888,
+        "docH": 6323,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1222,7 +1222,7 @@
     "retro-anime": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3630,
+        "docH": 4368,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 1040,
@@ -1242,7 +1242,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5067,
+        "docH": 6526,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 350,
@@ -1264,7 +1264,7 @@
     "sakura": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3575,
+        "docH": 4299,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1284,7 +1284,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4974,
+        "docH": 6409,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1306,7 +1306,7 @@
     "signal": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3340,
+        "docH": 4064,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1326,7 +1326,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4859,
+        "docH": 6294,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1348,7 +1348,7 @@
     "space-noir": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3561,
+        "docH": 4285,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1368,7 +1368,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4888,
+        "docH": 6323,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1390,7 +1390,7 @@
     "space-program": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3612,
+        "docH": 4336,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1410,7 +1410,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5020,
+        "docH": 6455,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1432,7 +1432,7 @@
     "summer-sunset": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3742,
+        "docH": 4480,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 1040,
@@ -1452,7 +1452,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5175,
+        "docH": 6634,
         "overflow": 0,
         "borderW": 2,
         "wrapW": 350,
@@ -1474,7 +1474,7 @@
     "sunset-boulevard": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3566,
+        "docH": 4290,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1494,7 +1494,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5020,
+        "docH": 6455,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1516,7 +1516,7 @@
     "synthwave": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3548,
+        "docH": 4273,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1536,7 +1536,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4977,
+        "docH": 6412,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1558,7 +1558,7 @@
     "tropical-breeze": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3557,
+        "docH": 4281,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1578,7 +1578,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4838,
+        "docH": 6273,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1600,7 +1600,7 @@
     "viridian-fields": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3582,
+        "docH": 4306,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1620,7 +1620,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5020,
+        "docH": 6455,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1642,7 +1642,7 @@
     "win98": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3548,
+        "docH": 4273,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1662,7 +1662,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 4974,
+        "docH": 6409,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,
@@ -1684,7 +1684,7 @@
     "zen-garden": {
       "desktop": {
         "viewport": 1280,
-        "docH": 3598,
+        "docH": 4322,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 1040,
@@ -1704,7 +1704,7 @@
       },
       "mobile": {
         "viewport": 390,
-        "docH": 5109,
+        "docH": 6544,
         "overflow": 0,
         "borderW": 1,
         "wrapW": 350,

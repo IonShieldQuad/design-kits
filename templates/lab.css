@@ -523,6 +523,50 @@ code.inline { font-family: var(--font-mono, monospace); font-size: .84em; paddin
 }
 .geo-box .geo-v { color: var(--text-muted, rgba(233,237,245,.72)); }
 
+/* --------------------------------------------------------------- composition */
+/* The lab listed parts and never a page. A kit could look complete in every section and still give
+   no answer to "what does a screen of this feel like?", which is the question a theme is actually
+   hired for. This is one page fragment — hero, three features, footer — built ONLY from the classes
+   above, with neutral copy, so whatever shows is the kit's own chrome and not new styling.
+
+   It is a fragment, not a second masthead: the headline is an h3 at page scale, the copy says what
+   the section is, and the frame is the lab's own border. Nothing here is sticky, animated or wider
+   than the 1040px measure. */
+.page {
+  border: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.12));
+  border-radius: var(--radius-lg, 14px);
+  background: var(--bg, transparent);
+  overflow: hidden;              /* the frame owns the corners; children do not bleed or cast out */
+}
+.page-hero { display: grid; gap: var(--sp-6); padding: var(--sp-7) var(--sp-6);
+             border-bottom: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.12)); }
+@media (min-width: 820px) {
+  /* centre, not start: the aside card runs ~330px against ~250px of copy, so aligning at the top
+     left a dead band under the CTAs and made the hero look half-finished */
+  .page-hero { grid-template-columns: minmax(0, 1.2fr) minmax(260px, .8fr);
+               gap: var(--sp-8); align-items: center; }
+}
+.page-title {
+  font-family: var(--font-display, inherit);
+  font-size: clamp(1.35rem, 2.6vw, 1.8rem); line-height: 1.15; font-weight: 700;
+  letter-spacing: var(--tracking-display, -.01em); text-wrap: balance;
+  margin: var(--sp-2) 0 var(--sp-3);
+}
+.page-lede { margin: 0 0 var(--sp-4); max-width: 46ch;
+             color: var(--text-muted, rgba(233,237,245,.72)); }
+.page-aside { align-self: start; }
+.page-features { display: grid; gap: var(--sp-4); padding: var(--sp-6);
+                 grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 760px) { .page-features { grid-template-columns: 1fr; } }
+.page-foot {
+  display: flex; flex-wrap: wrap; gap: var(--sp-3); align-items: center; justify-content: space-between;
+  padding: var(--sp-4) var(--sp-6);
+  border-top: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.12));
+  font-size: .8rem; color: var(--text-dim, rgba(233,237,245,.5));
+}
+.page-foot a { color: var(--accent-ink, var(--accent, #6aa2ff)); text-decoration: none; }
+.page-foot a:hover { text-decoration: underline; }
+
 /* -------------------------------------------------------------------- footer */
 .footnote {
   padding: 1.75rem 0 3rem; margin-top: .5rem; border-top: var(--border-w, 1px) solid var(--border, rgba(255,255,255,.12));
