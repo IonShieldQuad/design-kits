@@ -11,6 +11,16 @@
   "fonts_label": "Baloo 2 · Nunito · DM Mono",
   "mode": "light",
   "source": "original",
-  "tags": ["light", "warm", "tropical", "playful", "coastal", "rounded"],
+  "tags": {
+    "mood": [
+      "playful",
+      "warm",
+      "soft"
+    ],
+    "use": [
+      "marketing",
+      "app"
+    ]
+  },
   "use_when": "holiday and travel pages, lifestyle, food and family products, kids' and summer software — anything that should feel like a warm afternoon on the coast"
 }

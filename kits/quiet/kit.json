@@ -7,10 +7,15 @@
   "fonts_label": "Inter",
   "mode": "dark",
   "source": "derived from simple-website-test",
-  "tags": [
-    "dark",
-    "app",
-    "minimal",
-    "soft"
-  ]
+  "tags": {
+    "mood": [
+      "calm",
+      "precise",
+      "soft"
+    ],
+    "use": [
+      "app",
+      "docs"
+    ]
+  }
 }

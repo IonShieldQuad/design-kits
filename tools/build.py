@@ -54,6 +54,12 @@ SWATCH_TOKENS = [
     ("--warn", "warn"), ("--danger", "danger"),
 ]
 
+# Facets: the four axes a kit is filed under, in the order the gallery shows them. `tone` comes from
+# kit.json's `mode`; the other three from `tags`. Closed vocabulary, defined in docs/KIT-SPEC.md —
+# free-form tags were 118 distinct values over 41 kits, which is a thesaurus, not a filter.
+FACETS = ("tone", "era", "mood", "use")
+FACET_LABELS = {"tone": "Tone", "era": "Era", "mood": "Mood", "use": "Use"}
+
 # Optional capabilities: a kit may declare these and the lab will honour them. Never a "gap".
 #   --clip                  opt-in chamfer (clip-path); also cuts the border along the diagonal
 #   --text-on-surface*      text inside .card (when --surface contrasts with --bg)
@@ -582,11 +588,39 @@ class Kit:
         return (self.meta.get("mode") or "dark").lower()
 
     @property
+    def facets(self) -> dict[str, list[str]]:
+        """The facets a kit can be filtered by: tone, era, mood, use.
+
+        `tone` is not stored in kit.json — it IS the top-level `mode` field, and duplicating it
+        invites the two drifting apart. An older flat `tags` list is still accepted (everything
+        but the mode lands in `mood`) so the gallery cannot be broken by a half-migrated tree.
+        """
+        raw = self.meta.get("tags")
+        if isinstance(raw, dict):
+            era = raw.get("era")
+            return {
+                "tone": [self.mode],
+                "era": [era] if era else [],
+                "mood": list(raw.get("mood") or []),
+                "use": list(raw.get("use") or []),
+            }
+        return {
+            "tone": [self.mode],
+            "era": [],
+            "mood": [t for t in (raw or []) if t != self.mode],
+            "use": [],
+        }
+
+    @property
     def tags(self) -> list[str]:
-        tags = list(self.meta.get("tags") or [])
-        if self.mode not in tags:
-            tags.insert(0, self.mode)
-        return tags
+        """Flat, in facet order — tone, era, mood, use: the order they are read in."""
+        return [t for facet in FACETS for t in self.facets[facet]]
+
+    def card_tags(self) -> list[str]:
+        """Chips on a card: when it is from and what it is for. Not the tone (the ground shows it)
+        and not the mood (the tagline already says that in better words)."""
+        facets = self.facets
+        return (facets["era"] + facets["use"])[:3]
 
     @property
     def fonts_url(self) -> str:
@@ -900,8 +934,7 @@ class Kit:
             for c in self.specimen_chips()
         )
         tag_chips = "".join(
-            f'<span class="g-tag{" mode-" + self.mode if t == self.mode else ""}">{html.escape(t)}</span>'
-            for t in self.tags[:4]
+            f'<span class="g-tag">{html.escape(t)}</span>' for t in self.card_tags()
         )
         # The preview must show the kit's OWN ground: for many kits the background IS the identity
         # (a sunset, a facet field, a grain) and a row of colour chips cannot carry it.
@@ -927,7 +960,11 @@ class Kit:
         # One specimen per tile, same words for every kit: a display line at 18px, a body line at 12px,
         # the sample control in the kit's own shape language, and three colours. The tile has to answer
         # "what would this look like as a screen" in a 118px strip, not "which hue is this".
-        return f"""    <article class="g-card" data-tags="{html.escape(' '.join(self.tags))}">
+        return f"""    <article class="g-card" data-tags="{html.escape(' '.join(self.tags))}"
+      data-tone="{html.escape(' '.join(self.facets['tone']), quote=True)}"
+      data-era="{html.escape(' '.join(self.facets['era']), quote=True)}"
+      data-mood="{html.escape(' '.join(self.facets['mood']), quote=True)}"
+      data-use="{html.escape(' '.join(self.facets['use']), quote=True)}">
       <div class="g-preview" style="{preview_bg}color:{html.escape(fg, quote=True)}">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -967,6 +1004,7 @@ class Kit:
             "order": self.order,
             "mode": self.mode,
             "tags": self.tags,
+            "facets": self.facets,
             "fonts": self.fonts_label,
             "source": self.meta.get("source", ""),
             "colors": {k: v for k, v in (fm_block(self.fm, "colors")).items()},
@@ -1014,7 +1052,8 @@ def picker_table(kits: list) -> str:
         "|---|---|---|",
     ]
     for k in kits:
-        tone = " · ".join(k.tags)
+        # Tone column: what it looks like (tone, era, mood). What it is FOR is the next column.
+        tone = " · ".join(k.facets["tone"] + k.facets["era"] + k.facets["mood"])
         use = " ".join((k.meta.get("use_when") or k.tagline).split())
         rows.append(f"| [`{k.slug}`](kits/{k.slug}/DESIGN.md) | {tone} | {use} |")
     return "\n".join(rows)
@@ -1201,23 +1240,45 @@ def main() -> int:
         '    <p class="g-tagline">No kits yet. Add <code>kits/&lt;slug&gt;/</code> '
         "with DESIGN.md + tokens.css and re-run <code>python tools/build.py</code>.</p>"
     )
-    # filter chips are derived from the tags actually in use — a hardcoded list silently rots
+    # Filter chips are derived from the facets actually in use — a hardcoded list silently rots
     # as kits are added (it did: the first chip set only covered the first seven kits).
-    # A tag used by a single kit is noise once the library grows, so require >= 2, and cap the row.
-    tag_counts: dict[str, int] = {}
+    #
+    # They used to be one flat row over 118 free-form tags, most of which appeared exactly once: a
+    # thesaurus, not a filter. Four closed vocabularies replace it, one row each, and each row filters
+    # independently — "1980s + marketing" is a question the flat row could not ask. Every value is
+    # shown however rare: the vocabulary is closed, so nothing here can rot, and hiding a value would
+    # leave the kits carrying it unfindable by the one word that describes them.
+    facet_counts: dict[str, dict[str, int]] = {f: {} for f in FACETS}
     for k in kits:
-        for t in k.tags:
-            tag_counts[t] = tag_counts.get(t, 0) + 1
-    ordered_tags = sorted(tag_counts, key=lambda t: (-tag_counts[t], t))
-    shown = [t for t in ordered_tags if tag_counts[t] >= 2][:14]
-    if len(shown) < 4:  # tiny libraries: show what there is
-        shown = ordered_tags[:8]
-    chips = ['<button class="g-chip" data-filter="all" aria-pressed="true">all</button>']
-    chips += [
-        f'<button class="g-chip" data-filter="{html.escape(t, quote=True)}" aria-pressed="false">'
-        f'{html.escape(t)} {tag_counts[t]}</button>'
-        for t in shown
-    ]
+        for facet, values in k.facets.items():
+            for v in values:
+                facet_counts[facet][v] = facet_counts[facet].get(v, 0) + 1
+    chips: list[str] = []
+    for facet in FACETS:
+        counts = facet_counts[facet]
+        if not counts:
+            continue
+        values = sorted(counts, key=lambda v: (-counts[v], v))
+        if facet == "tone":  # dark first: it is the majority, and the pair should not reorder itself
+            values = [v for v in ("dark", "light") if v in counts] + [
+                v for v in values if v not in ("dark", "light")
+            ]
+        buttons = [
+            f'<button class="g-chip" data-facet="{facet}" data-value="any" '
+            f'aria-pressed="true">any</button>'
+        ]
+        buttons += [
+            f'<button class="g-chip" data-facet="{facet}" data-value="{html.escape(v, quote=True)}"'
+            f' aria-pressed="false">{html.escape(v)} <b>{counts[v]}</b></button>'
+            for v in values
+        ]
+        chips.append(
+            f'<div class="g-facet" data-row="{facet}">'
+            f'<span class="g-facet-label">{FACET_LABELS[facet]}</span>'
+            f'<div class="g-facet-chips">'
+            + "".join(buttons)
+            + "</div></div>"
+        )
     filters = "\n".join("    " + c for c in chips)
 
     gallery = read(TPL / "gallery.html")

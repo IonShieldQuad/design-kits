@@ -115,6 +115,35 @@ kits identify by measure rather than material, and the build says so
 (`no signature tokens — rendering the Geometry specimen instead`). The fallback is shape rather than
 type because the lab already has a Typography section.
 
+## Facets — how a kit is filed
+
+Four axes, four closed vocabularies, one row each in the gallery. The list they replaced held 118
+distinct words over 41 kits, three quarters of them used once: that is a thesaurus. A filter can only
+be as useful as it is small, so a word gets added to this file before it gets used in a `kit.json`.
+
+| Facet | Source | Values |
+|---|---|---|
+| **Tone** | `mode` | `dark`, `light` |
+| **Era** | `tags.era` (optional) | `1970s`, `1980s`, `1990s`, `2000s`, `future` |
+| **Mood** | `tags.mood` (2–3) | `bold`, `calm`, `clinical`, `cool`, `dreamy`, `loud`, `nostalgic`, `organic`, `ornate`, `playful`, `precise`, `soft`, `technical`, `warm` |
+| **Use** | `tags.use` (1–3) | `app`, `dashboard`, `docs`, `editorial`, `game`, `marketing`, `portfolio`, `presentation`, `tool` |
+
+Era is optional on purpose: a kit that is not quoting a period should not claim one, and an empty
+`era` is better than a wrong `1980s`. Everything else is required, because a kit with no stated use
+is a kit nobody can find.
+
+**The rows combine, they do not replace.** Picking `1980s` and `marketing` asks for both; picking a
+tone afterwards narrows rather than resets. That is the difference the flat row could not express:
+it was one OR over every word, so choosing a tone threw away the era you had just chosen.
+
+**Mood is filed but not shown on the card.** A card carries `era` then `use`, at most three chips.
+The tone is the preview's ground, and the mood is what the tagline already says in better words than
+`smooth · airy` ever will.
+
+**Rare values are still shown as filters.** No minimum count: the vocabulary is closed, so a value
+used once cannot rot into a dead chip, and hiding it would leave that kit unfindable by the only word
+that describes it (`clinical`, one kit).
+
 ## The gallery tile — what a card must prove
 
 `index.html` shows one card per kit, and the 118px strip at its top is the only place most people will
@@ -296,20 +325,26 @@ Rules that save real time:
   "fonts_label": "Inter",
   "mode": "dark",
   "source": "derived from simple-website-test",
-  "tags": ["dark", "app", "minimal"]
+  "tags": {
+    "mood": ["calm", "precise", "soft"],
+    "use": ["app", "docs"]
+  }
 }
 ```
 
 - `order` — gallery sort key. Leave gaps (10, 20, 30…) so kits can be inserted later.
   The gallery number (`01`, `02`, …) is **derived** from this; a hand-written `index` field is
   ignored and reported as stale, so don't bother numbering by hand.
+- `tags` — the facets the gallery filters by (below). Optional `era`, then `mood` and `use`.
+  A flat list is still accepted for old files and lands entirely in `mood`.
 - `use_when` — optional one-liner for the generated picker table in `AGENTS.md`
   ("portfolio, product marketing for dev tools"). Falls back to `tagline`.
 - `signature` — optional list of token names to render in the lab's **Signature** section.
   Default behaviour without it: every `--<slug>-*` token is treated as signature material.
   Declare it explicitly when your kit's bespoke tokens are named descriptively instead
   (e.g. `["--nebula-1", "--starfield", "--halo-star"]`). Unknown names are reported as warnings.
-- `mode` — `dark` | `light`. Drives the gallery chip and is a filter facet.
+- `mode` — `dark` | `light`. Is the **Tone** facet (there is no `tone` key: two sources for one
+  value drift apart) and is not repeated as a chip on the card — the card's ground already is it.
 - `fonts_url` — a single Google Fonts URL with every family/weight the kit uses. Empty
   string = system fonts only.
 - `source` — where the palette came from. Be honest; "original" is fine.

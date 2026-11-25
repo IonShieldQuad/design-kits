@@ -72,25 +72,19 @@
 
 <main class="wrap">
   <div class="g-filters" role="group" aria-label="Filter kits">
-      <button class="g-chip" data-filter="all" aria-pressed="true">all</button>
-    <button class="g-chip" data-filter="dark" aria-pressed="false">dark 22</button>
-    <button class="g-chip" data-filter="light" aria-pressed="false">light 19</button>
-    <button class="g-chip" data-filter="retro" aria-pressed="false">retro 11</button>
-    <button class="g-chip" data-filter="bold" aria-pressed="false">bold 8</button>
-    <button class="g-chip" data-filter="technical" aria-pressed="false">technical 7</button>
-    <button class="g-chip" data-filter="geometric" aria-pressed="false">geometric 4</button>
-    <button class="g-chip" data-filter="pastel" aria-pressed="false">pastel 4</button>
-    <button class="g-chip" data-filter="soft" aria-pressed="false">soft 4</button>
-    <button class="g-chip" data-filter="hud" aria-pressed="false">hud 3</button>
-    <button class="g-chip" data-filter="neon" aria-pressed="false">neon 3</button>
-    <button class="g-chip" data-filter="warm" aria-pressed="false">warm 3</button>
-    <button class="g-chip" data-filter="bright" aria-pressed="false">bright 2</button>
-    <button class="g-chip" data-filter="calm" aria-pressed="false">calm 2</button>
-    <button class="g-chip" data-filter="chrome" aria-pressed="false">chrome 2</button>
+      <div class="g-facet" data-row="tone"><span class="g-facet-label">Tone</span><div class="g-facet-chips"><button class="g-chip" data-facet="tone" data-value="any" aria-pressed="true">any</button><button class="g-chip" data-facet="tone" data-value="dark" aria-pressed="false">dark <b>22</b></button><button class="g-chip" data-facet="tone" data-value="light" aria-pressed="false">light <b>19</b></button></div></div>
+    <div class="g-facet" data-row="era"><span class="g-facet-label">Era</span><div class="g-facet-chips"><button class="g-chip" data-facet="era" data-value="any" aria-pressed="true">any</button><button class="g-chip" data-facet="era" data-value="1980s" aria-pressed="false">1980s <b>8</b></button><button class="g-chip" data-facet="era" data-value="1970s" aria-pressed="false">1970s <b>6</b></button><button class="g-chip" data-facet="era" data-value="future" aria-pressed="false">future <b>5</b></button><button class="g-chip" data-facet="era" data-value="1990s" aria-pressed="false">1990s <b>2</b></button><button class="g-chip" data-facet="era" data-value="2000s" aria-pressed="false">2000s <b>2</b></button></div></div>
+    <div class="g-facet" data-row="mood"><span class="g-facet-label">Mood</span><div class="g-facet-chips"><button class="g-chip" data-facet="mood" data-value="any" aria-pressed="true">any</button><button class="g-chip" data-facet="mood" data-value="precise" aria-pressed="false">precise <b>16</b></button><button class="g-chip" data-facet="mood" data-value="calm" aria-pressed="false">calm <b>13</b></button><button class="g-chip" data-facet="mood" data-value="bold" aria-pressed="false">bold <b>12</b></button><button class="g-chip" data-facet="mood" data-value="soft" aria-pressed="false">soft <b>12</b></button><button class="g-chip" data-facet="mood" data-value="loud" aria-pressed="false">loud <b>11</b></button><button class="g-chip" data-facet="mood" data-value="nostalgic" aria-pressed="false">nostalgic <b>11</b></button><button class="g-chip" data-facet="mood" data-value="dreamy" aria-pressed="false">dreamy <b>10</b></button><button class="g-chip" data-facet="mood" data-value="technical" aria-pressed="false">technical <b>10</b></button><button class="g-chip" data-facet="mood" data-value="playful" aria-pressed="false">playful <b>8</b></button><button class="g-chip" data-facet="mood" data-value="warm" aria-pressed="false">warm <b>8</b></button><button class="g-chip" data-facet="mood" data-value="cool" aria-pressed="false">cool <b>5</b></button><button class="g-chip" data-facet="mood" data-value="organic" aria-pressed="false">organic <b>3</b></button><button class="g-chip" data-facet="mood" data-value="ornate" aria-pressed="false">ornate <b>2</b></button><button class="g-chip" data-facet="mood" data-value="clinical" aria-pressed="false">clinical <b>1</b></button></div></div>
+    <div class="g-facet" data-row="use"><span class="g-facet-label">Use</span><div class="g-facet-chips"><button class="g-chip" data-facet="use" data-value="any" aria-pressed="true">any</button><button class="g-chip" data-facet="use" data-value="marketing" aria-pressed="false">marketing <b>18</b></button><button class="g-chip" data-facet="use" data-value="dashboard" aria-pressed="false">dashboard <b>11</b></button><button class="g-chip" data-facet="use" data-value="editorial" aria-pressed="false">editorial <b>11</b></button><button class="g-chip" data-facet="use" data-value="portfolio" aria-pressed="false">portfolio <b>11</b></button><button class="g-chip" data-facet="use" data-value="app" aria-pressed="false">app <b>8</b></button><button class="g-chip" data-facet="use" data-value="docs" aria-pressed="false">docs <b>8</b></button><button class="g-chip" data-facet="use" data-value="tool" aria-pressed="false">tool <b>8</b></button><button class="g-chip" data-facet="use" data-value="game" aria-pressed="false">game <b>4</b></button><button class="g-chip" data-facet="use" data-value="presentation" aria-pressed="false">presentation <b>3</b></button></div></div>
   </div>
+  <p class="g-count" id="gcount">41 kits</p>
 
   <div class="g-grid" id="grid">
-    <article class="g-card" data-tags="dark cool technical bold">
+    <article class="g-card" data-tags="dark technical bold precise tool dashboard"
+      data-tone="dark"
+      data-era=""
+      data-mood="technical bold precise"
+      data-use="tool dashboard">
       <div class="g-preview" style="background:#0b0c10;background-image:radial-gradient(120% 130% at 18% 0%,rgba(0, 229, 255, .16) 0%,transparent 60%),linear-gradient(180deg,#13151c 0%,transparent 100%);color:#e6ebf2">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -110,7 +104,7 @@
           <p class="g-geom">chamfer 14px · 1px rule</p>
           <p class="g-type">Space Grotesk · Orbitron · Inter</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">cool</span><span class="g-tag">technical</span><span class="g-tag">bold</span></div>
+        <div class="g-meta"><span class="g-tag">tool</span><span class="g-tag">dashboard</span></div>
         <div class="g-links">
           <a class="primary" href="kits/carbon/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -119,7 +113,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark cool technical hud">
+    <article class="g-card" data-tags="dark future technical precise cool dashboard tool"
+      data-tone="dark"
+      data-era="future"
+      data-mood="technical precise cool"
+      data-use="dashboard tool">
       <div class="g-preview" style="background:#05070d;background-image:radial-gradient(120% 130% at 18% 0%,rgba(55, 215, 255, .16) 0%,transparent 60%),linear-gradient(180deg,#0c1426 0%,transparent 100%);color:#eaf3ff">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -139,7 +137,7 @@
           <p class="g-geom">chamfer 16px · 1px rule</p>
           <p class="g-type">Chakra Petch · Inter · JetBrains Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">cool</span><span class="g-tag">technical</span><span class="g-tag">hud</span></div>
+        <div class="g-meta"><span class="g-tag">future</span><span class="g-tag">dashboard</span><span class="g-tag">tool</span></div>
         <div class="g-links">
           <a class="primary" href="kits/signal/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -148,7 +146,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark app minimal soft">
+    <article class="g-card" data-tags="dark calm precise soft app docs"
+      data-tone="dark"
+      data-era=""
+      data-mood="calm precise soft"
+      data-use="app docs">
       <div class="g-preview" style="background:#0b0e13;background-image:radial-gradient(120% 130% at 18% 0%,rgba(91, 124, 250, .16) 0%,transparent 60%),linear-gradient(180deg,#12161f 0%,transparent 100%);color:#e8ecf3">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -168,7 +170,7 @@
           <p class="g-geom">radius 8px · 1px rule</p>
           <p class="g-type">Inter</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">app</span><span class="g-tag">minimal</span><span class="g-tag">soft</span></div>
+        <div class="g-meta"><span class="g-tag">app</span><span class="g-tag">docs</span></div>
         <div class="g-links">
           <a class="primary" href="kits/quiet/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -177,7 +179,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark bold technical neon">
+    <article class="g-card" data-tags="dark 1980s bold loud technical marketing game"
+      data-tone="dark"
+      data-era="1980s"
+      data-mood="bold loud technical"
+      data-use="marketing game">
       <div class="g-preview" style="background:#08070d;background-image:radial-gradient(120% 130% at 18% 0%,rgba(255,46,136,.14) 0%,transparent 60%),linear-gradient(180deg,#12101c 0%,transparent 100%);color:#f3f0ff">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -197,7 +203,7 @@
           <p class="g-geom">chamfer 10px · 1px rule</p>
           <p class="g-type">Oxanium · Inter · JetBrains Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">bold</span><span class="g-tag">technical</span><span class="g-tag">neon</span></div>
+        <div class="g-meta"><span class="g-tag">1980s</span><span class="g-tag">marketing</span><span class="g-tag">game</span></div>
         <div class="g-links">
           <a class="primary" href="kits/cyberpunk/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -206,7 +212,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light warm retro bold synthwave">
+    <article class="g-card" data-tags="light 1980s nostalgic warm bold marketing editorial"
+      data-tone="light"
+      data-era="1980s"
+      data-mood="nostalgic warm bold"
+      data-use="marketing editorial">
       <div class="g-preview" style="background:linear-gradient(180deg, #fff7ef 0%, #fff1e4 25%, #ffc9d6 50%, #e8d5f5 75%, #fff3e6 100%);color:#2a1136">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -226,7 +236,7 @@
           <p class="g-geom">radius 6px · 2px rule</p>
           <p class="g-type">Audiowide · Inter · Share Tech Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">warm</span><span class="g-tag">retro</span><span class="g-tag">bold</span></div>
+        <div class="g-meta"><span class="g-tag">1980s</span><span class="g-tag">marketing</span><span class="g-tag">editorial</span></div>
         <div class="g-links">
           <a class="primary" href="kits/summer-sunset/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -235,7 +245,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark metal retro bold chrome">
+    <article class="g-card" data-tags="dark 1980s bold loud marketing portfolio"
+      data-tone="dark"
+      data-era="1980s"
+      data-mood="bold loud"
+      data-use="marketing portfolio">
       <div class="g-preview" style="background:linear-gradient(180deg, #0c0e14 0%, #08090d 55%, #05060a 100%);color:#eef1f6">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -255,7 +269,7 @@
           <p class="g-geom">radius 4px · 2px rule</p>
           <p class="g-type">Orbitron · Inter · JetBrains Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">metal</span><span class="g-tag">retro</span><span class="g-tag">bold</span></div>
+        <div class="g-meta"><span class="g-tag">1980s</span><span class="g-tag">marketing</span><span class="g-tag">portfolio</span></div>
         <div class="g-links">
           <a class="primary" href="kits/chrome/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -264,7 +278,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light sharp bold holo geometric">
+    <article class="g-card" data-tags="light 2000s bold dreamy loud marketing presentation"
+      data-tone="light"
+      data-era="2000s"
+      data-mood="bold dreamy loud"
+      data-use="marketing presentation">
       <div class="g-preview" style="background:#d9d9d9;background-image:radial-gradient(120% 130% at 18% 0%,rgba(21, 185, 255, .14) 0%,transparent 60%),linear-gradient(180deg,#e0e0e0 0%,transparent 100%);color:#292929">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -284,7 +302,7 @@
           <p class="g-geom">chamfer 12px · 1px rule</p>
           <p class="g-type">Syncopate · Nova Flat · Montserrat</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">sharp</span><span class="g-tag">bold</span><span class="g-tag">holo</span></div>
+        <div class="g-meta"><span class="g-tag">2000s</span><span class="g-tag">marketing</span><span class="g-tag">presentation</span></div>
         <div class="g-links">
           <a class="primary" href="kits/cyber-angel/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -293,7 +311,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light bold geometric retro">
+    <article class="g-card" data-tags="light precise bold calm docs tool"
+      data-tone="light"
+      data-era=""
+      data-mood="precise bold calm"
+      data-use="docs tool">
       <div class="g-preview" style="background:repeating-linear-gradient(0deg, rgba(20,17,15,.05) 0 1px, transparent 1px 32px), repeating-linear-gradient(90deg, rgba(20,17,15,.05) 0 1px, transparent 1px 32px), repeating-linear-gradient(0deg, rgba(20,17,15,.08) 0 1px, transparent 1px 160px), repeating-linear-gradient(90deg, rgba(20,17,15,.08) 0 1px, transparent 1px 160px), #f4f1ea;color:#14110f">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -313,7 +335,7 @@
           <p class="g-geom">radius 2px · 3px rule</p>
           <p class="g-type">Archivo Black · Inter · Space Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">bold</span><span class="g-tag">geometric</span><span class="g-tag">retro</span></div>
+        <div class="g-meta"><span class="g-tag">docs</span><span class="g-tag">tool</span></div>
         <div class="g-links">
           <a class="primary" href="kits/geometric-dimensions/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -322,7 +344,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light soft modern glass">
+    <article class="g-card" data-tags="light calm soft precise app dashboard"
+      data-tone="light"
+      data-era=""
+      data-mood="calm soft precise"
+      data-use="app dashboard">
       <div class="g-preview" style="background:linear-gradient(150deg, #ffd9e8 0%, #dcd6ff 25%, #d3f5ea 50%, #d6ecff 75%, #eef1f8 100%);color:#1c2033">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -342,7 +368,7 @@
           <p class="g-geom">radius 14px · 1px rule</p>
           <p class="g-type">Plus Jakarta Sans</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">soft</span><span class="g-tag">modern</span><span class="g-tag">glass</span></div>
+        <div class="g-meta"><span class="g-tag">app</span><span class="g-tag">dashboard</span></div>
         <div class="g-links">
           <a class="primary" href="kits/glass/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -351,7 +377,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark glass soft modern">
+    <article class="g-card" data-tags="dark calm soft precise app dashboard"
+      data-tone="dark"
+      data-era=""
+      data-mood="calm soft precise"
+      data-use="app dashboard">
       <div class="g-preview" style="background:radial-gradient(760px 620px at 14% 40px, rgba(139,124,255,.28) 0%, rgba(139,124,255,0) 70%), radial-gradient(680px 560px at 88% 120px, rgba(79,216,255,.20) 0%, rgba(79,216,255,0) 72%), radial-gradient(900px 720px at 55% 640px, rgba(120,86,220,.24) 0%, rgba(120,86,220,0) 74%), radial-gradient(820px 660px at 22% 1500px, rgba(139,124,255,.22) 0%, rgba(139,124,255,0) 72%), radial-gradient(760px 600px at 82% 2050px, rgba(79,216,255,.16) 0%, rgba(79,216,255,0) 74%), radial-gradient(920px 720px at 48% 2750px, rgba(120,86,220,.18) 0%, rgba(120,86,220,0) 74%), linear-gradient(160deg, #0d0f1b 0px, #090a13 420px, #0c0e18 900px, #080910 1500px, #070810 2200px);color:#eef2fb">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -371,7 +401,7 @@
           <p class="g-geom">radius 16px · 1px rule</p>
           <p class="g-type">Sora · Inter · JetBrains Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">glass</span><span class="g-tag">soft</span><span class="g-tag">modern</span></div>
+        <div class="g-meta"><span class="g-tag">app</span><span class="g-tag">dashboard</span></div>
         <div class="g-links">
           <a class="primary" href="kits/dark-glass/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -380,7 +410,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark technical mono industrial textured">
+    <article class="g-card" data-tags="dark technical precise loud tool docs"
+      data-tone="dark"
+      data-era=""
+      data-mood="technical precise loud"
+      data-use="tool docs">
       <div class="g-preview" style="background:#0d0f11;background-image:radial-gradient(120% 130% at 18% 0%,rgba(255,176,0,.13) 0%,transparent 60%),linear-gradient(180deg,#16191d 0%,transparent 100%);color:#e9edef">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -400,7 +434,7 @@
           <p class="g-geom">radius 3px · 1px rule</p>
           <p class="g-type">IBM Plex Mono · IBM Plex Sans</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">technical</span><span class="g-tag">mono</span><span class="g-tag">industrial</span></div>
+        <div class="g-meta"><span class="g-tag">tool</span><span class="g-tag">docs</span></div>
         <div class="g-links">
           <a class="primary" href="kits/inside-the-machine/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -409,7 +443,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light calm muted organic minimal">
+    <article class="g-card" data-tags="light organic calm soft editorial docs"
+      data-tone="light"
+      data-era=""
+      data-mood="organic calm soft"
+      data-use="editorial docs">
       <div class="g-preview" style="background:linear-gradient(180deg, #f1f5f9 0%, #e8ecf0 50%, #dde4ec 100%);color:#2b3238">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -429,7 +467,7 @@
           <p class="g-geom">radius 10px · 1px rule</p>
           <p class="g-type">Source Serif 4 · Inter · IBM Plex Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">calm</span><span class="g-tag">muted</span><span class="g-tag">organic</span></div>
+        <div class="g-meta"><span class="g-tag">editorial</span><span class="g-tag">docs</span></div>
         <div class="g-links">
           <a class="primary" href="kits/zen-garden/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -438,7 +476,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark cosmic glowing spacious">
+    <article class="g-card" data-tags="dark calm dreamy cool portfolio presentation"
+      data-tone="dark"
+      data-era=""
+      data-mood="calm dreamy cool"
+      data-use="portfolio presentation">
       <div class="g-preview" style="background:radial-gradient(1.1px 1.1px at 18% 22%, rgba(255, 244, 214, .60) 0, rgba(255, 244, 214, 0) 100%) 0 0 / 137px 131px repeat, radial-gradient(.9px .9px at 63% 71%, rgba(214, 229, 255, .50) 0, rgba(214, 229, 255, 0) 100%) 0 0 / 89px 97px repeat, radial-gradient(1.3px 1.3px at 82% 14%, rgba(255, 233, 184, .42) 0, rgba(255, 233, 184, 0) 100%) 0 0 / 211px 197px repeat, radial-gradient(2.4px 2.4px at 47% 58%, rgba(255, 244, 214, .75) 0, rgba(255, 244, 214, 0) 100%) 0 0 / 373px 331px repeat, radial-gradient(950px 700px at 70% 90px, rgba(255, 233, 184, .16) 0%, rgba(255, 233, 184, 0) 72%), radial-gradient(1400px 900px at 14% 120px, rgba(107, 75, 214, .42) 0%, rgba(107, 75, 214, 0) 74%), radial-gradient(1100px 800px at 92% 520px, rgba(194, 65, 143, .25) 0%, rgba(194, 65, 143, 0) 76%), radial-gradient(1500px 1000px at 52% 1500px, rgba(79, 209, 224, .23) 0%, rgba(79, 209, 224, 0) 78%), radial-gradient(1300px 900px at 8% 2400px, rgba(84, 52, 180, .21) 0%, rgba(84, 52, 180, 0) 80%), linear-gradient(178deg, #0b0f26 0px, #090c1e 420px, #0a0e22 900px, #070a18 1600px, #05070f 2600px);color:#eef1fb">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -458,7 +500,7 @@
           <p class="g-geom">radius 14px · 1px rule</p>
           <p class="g-type">Outfit · Inter · IBM Plex Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">cosmic</span><span class="g-tag">glowing</span><span class="g-tag">spacious</span></div>
+        <div class="g-meta"><span class="g-tag">portfolio</span><span class="g-tag">presentation</span></div>
         <div class="g-links">
           <a class="primary" href="kits/outer-space/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -467,7 +509,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark kaleidoscope faceted multicolour glossy">
+    <article class="g-card" data-tags="dark 1970s playful loud dreamy marketing portfolio"
+      data-tone="dark"
+      data-era="1970s"
+      data-mood="playful loud dreamy"
+      data-use="marketing portfolio">
       <div class="g-preview" style="background:linear-gradient(rgba(4, 3, 16, .34), rgba(4, 3, 16, .34)), url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScyMDAnIGhlaWdodD0nMjAwJyB2aWV3Qm94PScwIDAgMjAwIDIwMCc+PGRlZnM+PGcgaWQ9J3InPjxwb2x5Z29uIHBvaW50cz0nMC4wLDAuMCAyMS4wLDAuMCAxNC44LDE0LjggMC4wLDAuMCcgZmlsbD0nIzA0MDMwZScgZmlsbC1vcGFjaXR5PScuNjInLz48cG9seWdvbiBwb2ludHM9JzAuMCwwLjAgMTQuOCwxNC44IDAuMCwyMS4wIDAuMCwwLjAnIGZpbGw9JyNmZmIwMjAnIGZpbGwtb3BhY2l0eT0nMC4xNTAnLz48cG9seWdvbiBwb2ludHM9JzAuMCwwLjAgMC4wLDIxLjAgLTE0LjgsMTQuOCAtMC4wLDAuMCcgZmlsbD0nIzA0MDMwZScgZmlsbC1vcGFjaXR5PScuNjInLz48cG9seWdvbiBwb2ludHM9Jy0wLjAsMC4wIC0xNC44LDE0LjggLTIxLjAsMC4wIC0wLjAsMC4wJyBmaWxsPScjNWI4NmZmJyBmaWxsLW9wYWNpdHk9JzAuMTUwJy8+PHBvbHlnb24gcG9pbnRzPSctMC4wLDAuMCAtMjEuMCwwLjAgLTE0LjgsLTE0LjggLTAuMCwtMC4wJyBmaWxsPScjMDQwMzBlJyBmaWxsLW9wYWNpdHk9Jy42MicvPjxwb2x5Z29uIHBvaW50cz0nLTAuMCwtMC4wIC0xNC44LC0xNC44IC0wLjAsLTIxLjAgLTAuMCwtMC4wJyBmaWxsPScjZmYyZDZmJyBmaWxsLW9wYWNpdHk9JzAuMTUwJy8+PHBvbHlnb24gcG9pbnRzPSctMC4wLC0wLjAgLTAuMCwtMjEuMCAxNC44LC0xNC44IDAuMCwtMC4wJyBmaWxsPScjMDQwMzBlJyBmaWxsLW9wYWNpdHk9Jy42MicvPjxwb2x5Z29uIHBvaW50cz0nMC4wLC0wLjAgMTQuOCwtMTQuOCAyMS4wLC0wLjAgMC4wLC0wLjAnIGZpbGw9JyMxOWRkYTAnIGZpbGwtb3BhY2l0eT0nMC4xNTAnLz48cG9seWdvbiBwb2ludHM9JzIxLjAsMC4wIDQyLjAsMC4wIDI5LjcsMjkuNyAxNC44LDE0LjgnIGZpbGw9JyNmZmIwMjAnIGZpbGwtb3BhY2l0eT0nMC4xMzUnLz48cG9seWdvbiBwb2ludHM9JzE0LjgsMTQuOCAyOS43LDI5LjcgMC4wLDQyLjAgMC4wLDIxLjAnIGZpbGw9JyMwNDAzMGUnIGZpbGwtb3BhY2l0eT0nLjYyJy8+PHBvbHlnb24gcG9pbnRzPScwLjAsMjEuMCAwLjAsNDIuMCAtMjkuNywyOS43IC0xNC44LDE0LjgnIGZpbGw9JyM1Yjg2ZmYnIGZpbGwtb3BhY2l0eT0nMC4xMzUnLz48cG9seWdvbiBwb2ludHM9Jy0xNC44LDE0LjggLTI5LjcsMjkuNyAtNDIuMCwwLjAgLTIxLjAsMC4wJyBmaWxsPScjMDQwMzBlJyBmaWxsLW9wYWNpdHk9Jy42MicvPjxwb2x5Z29uIHBvaW50cz0nLTIxLjAsMC4wIC00Mi4wLDAuMCAtMjkuNywtMjkuNyAtMTQuOCwtMTQuOCcgZmlsbD0nI2ZmMmQ2ZicgZmlsbC1vcGFjaXR5PScwLjEzNScvPjxwb2x5Z29uIHBvaW50cz0nLTE0LjgsLTE0LjggLTI5LjcsLTI5LjcgLTAuMCwtNDIuMCAtMC4wLC0yMS4wJyBmaWxsPScjMDQwMzBlJyBmaWxsLW9wYWNpdHk9Jy42MicvPjxwb2x5Z29uIHBvaW50cz0nLTAuMCwtMjEuMCAtMC4wLC00Mi4wIDI5LjcsLTI5LjcgMTQuOCwtMTQuOCcgZmlsbD0nIzE5ZGRhMCcgZmlsbC1vcGFjaXR5PScwLjEzNScvPjxwb2x5Z29uIHBvaW50cz0nMTQuOCwtMTQuOCAyOS43LC0yOS43IDQyLjAsLTAuMCAyMS4wLC0wLjAnIGZpbGw9JyMwNDAzMGUnIGZpbGwtb3BhY2l0eT0nLjYyJy8+PHBvbHlnb24gcG9pbnRzPSc0Mi4wLDAuMCA3MC4wLDAuMCA0OS41LDQ5LjUgMjkuNywyOS43JyBmaWxsPScjMDQwMzBlJyBmaWxsLW9wYWNpdHk9Jy42MicvPjxwb2x5Z29uIHBvaW50cz0nMjkuNywyOS43IDQ5LjUsNDkuNSAwLjAsNzAuMCAwLjAsNDIuMCcgZmlsbD0nIzViODZmZicgZmlsbC1vcGFjaXR5PScwLjEyMCcvPjxwb2x5Z29uIHBvaW50cz0nMC4wLDQyLjAgMC4wLDcwLjAgLTQ5LjUsNDkuNSAtMjkuNywyOS43JyBmaWxsPScjMDQwMzBlJyBmaWxsLW9wYWNpdHk9Jy42MicvPjxwb2x5Z29uIHBvaW50cz0nLTI5LjcsMjkuNyAtNDkuNSw0OS41IC03MC4wLDAuMCAtNDIuMCwwLjAnIGZpbGw9JyNmZjJkNmYnIGZpbGwtb3BhY2l0eT0nMC4xMjAnLz48cG9seWdvbiBwb2ludHM9Jy00Mi4wLDAuMCAtNzAuMCwwLjAgLTQ5LjUsLTQ5LjUgLTI5LjcsLTI5LjcnIGZpbGw9JyMwNDAzMGUnIGZpbGwtb3BhY2l0eT0nLjYyJy8+PHBvbHlnb24gcG9pbnRzPSctMjkuNywtMjkuNyAtNDkuNSwtNDkuNSAtMC4wLC03MC4wIC0wLjAsLTQyLjAnIGZpbGw9JyMxOWRkYTAnIGZpbGwtb3BhY2l0eT0nMC4xMjAnLz48cG9seWdvbiBwb2ludHM9Jy0wLjAsLTQyLjAgLTAuMCwtNzAuMCA0OS41LC00OS41IDI5LjcsLTI5LjcnIGZpbGw9JyMwNDAzMGUnIGZpbGwtb3BhY2l0eT0nLjYyJy8+PHBvbHlnb24gcG9pbnRzPScyOS43LC0yOS43IDQ5LjUsLTQ5LjUgNzAuMCwtMC4wIDQyLjAsLTAuMCcgZmlsbD0nI2E2NzhmZicgZmlsbC1vcGFjaXR5PScwLjEyMCcvPjxsaW5lIHgyPSc3MC4wJyB5Mj0nMC4wJyBzdHJva2U9JyMwNDAzMGUnIHN0cm9rZS13aWR0aD0nMS4yJyBzdHJva2Utb3BhY2l0eT0nLjYwJy8+PGxpbmUgeDI9JzQ5LjUnIHkyPSc0OS41JyBzdHJva2U9JyMwNDAzMGUnIHN0cm9rZS13aWR0aD0nMS4yJyBzdHJva2Utb3BhY2l0eT0nLjYwJy8+PGxpbmUgeDI9JzAuMCcgeTI9JzcwLjAnIHN0cm9rZT0nIzA0MDMwZScgc3Ryb2tlLXdpZHRoPScxLjInIHN0cm9rZS1vcGFjaXR5PScuNjAnLz48bGluZSB4Mj0nLTQ5LjUnIHkyPSc0OS41JyBzdHJva2U9JyMwNDAzMGUnIHN0cm9rZS13aWR0aD0nMS4yJyBzdHJva2Utb3BhY2l0eT0nLjYwJy8+PGxpbmUgeDI9Jy03MC4wJyB5Mj0nMC4wJyBzdHJva2U9JyMwNDAzMGUnIHN0cm9rZS13aWR0aD0nMS4yJyBzdHJva2Utb3BhY2l0eT0nLjYwJy8+PGxpbmUgeDI9Jy00OS41JyB5Mj0nLTQ5LjUnIHN0cm9rZT0nIzA0MDMwZScgc3Ryb2tlLXdpZHRoPScxLjInIHN0cm9rZS1vcGFjaXR5PScuNjAnLz48bGluZSB4Mj0nLTAuMCcgeTI9Jy03MC4wJyBzdHJva2U9JyMwNDAzMGUnIHN0cm9rZS13aWR0aD0nMS4yJyBzdHJva2Utb3BhY2l0eT0nLjYwJy8+PGxpbmUgeDI9JzQ5LjUnIHkyPSctNDkuNScgc3Ryb2tlPScjMDQwMzBlJyBzdHJva2Utd2lkdGg9JzEuMicgc3Ryb2tlLW9wYWNpdHk9Jy42MCcvPjxjaXJjbGUgcj0nMTEuOScgZmlsbD0nIzA0MDMwZScgZmlsbC1vcGFjaXR5PScuNzInLz48cG9seWdvbiBwb2ludHM9JzAsLTcuNyA3LjcsMCAwLDcuNyAtNy43LDAnIGZpbGw9JyNmZmQ5YTAnIGZpbGwtb3BhY2l0eT0nLjE0Jy8+PC9nPjwvZGVmcz48dXNlIGhyZWY9JyNyJyB4PScwJyB5PScwJy8+PHVzZSBocmVmPScjcicgeD0nMjAwJyB5PScwJy8+PHVzZSBocmVmPScjcicgeD0nMCcgeT0nMjAwJy8+PHVzZSBocmVmPScjcicgeD0nMjAwJyB5PScyMDAnLz48dXNlIGhyZWY9JyNyJyB4PScxMDAnIHk9JzEwMCcvPjwvc3ZnPg==&quot;) 0 0 / 200px 200px repeat, radial-gradient(130% 100% at 50% -6%, #120e30 0px, #0c0920 640px, #08061a 1400px, #040310 2400px);color:#f6f3ff">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -487,7 +533,7 @@
           <p class="g-geom">chamfer 10px · 1px rule</p>
           <p class="g-type">Sora · Inter · IBM Plex Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">kaleidoscope</span><span class="g-tag">faceted</span><span class="g-tag">multicolour</span></div>
+        <div class="g-meta"><span class="g-tag">1970s</span><span class="g-tag">marketing</span><span class="g-tag">portfolio</span></div>
         <div class="g-links">
           <a class="primary" href="kits/kaleidoscope/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -496,7 +542,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light psychedelic organic screen-print retro bold">
+    <article class="g-card" data-tags="light 1970s loud playful organic marketing portfolio"
+      data-tone="light"
+      data-era="1970s"
+      data-mood="loud playful organic"
+      data-use="marketing portfolio">
       <div class="g-preview" style="background:repeating-conic-gradient(rgba(42,10,62,.05) 0 25%, rgba(42,10,62,0) 0 50%) 0 0 / 3px 3px repeat, repeating-radial-gradient(circle at 16% 4%, rgba(255,210,30,.70) 0 58px, rgba(255,210,30,0) 58px 74px, rgba(229,25,143,.12) 74px 82px, rgba(229,25,143,0) 82px 96px, rgba(168,212,0,.36) 96px 140px, rgba(168,212,0,0) 140px 152px, rgba(255,106,0,.18) 152px 160px, rgba(255,106,0,0) 160px 174px, rgba(91,26,143,.10) 174px 182px, rgba(91,26,143,0) 182px 205px), linear-gradient(180deg, #fdfaf1 0px, #f8f1e0 620px, #f6ecd8 1240px, #fbf6e9 2400px);color:#2a0a3e">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -516,7 +566,7 @@
           <p class="g-geom">radius 14px · 2px rule</p>
           <p class="g-type">Bowlby One · DM Sans · Space Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">psychedelic</span><span class="g-tag">organic</span><span class="g-tag">screen-print</span></div>
+        <div class="g-meta"><span class="g-tag">1970s</span><span class="g-tag">marketing</span><span class="g-tag">portfolio</span></div>
         <div class="g-links">
           <a class="primary" href="kits/psychedelic/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -525,7 +575,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light morning fresh bright optimistic">
+    <article class="g-card" data-tags="light warm calm soft editorial marketing"
+      data-tone="light"
+      data-era=""
+      data-mood="warm calm soft"
+      data-use="editorial marketing">
       <div class="g-preview" style="background:linear-gradient(180deg, #eaf5ff 0%, #d6e9fc 20%, #ffecc6 40%, #ffdf9e 60%, #f9f0e1 80%, #f3faff 100%);color:#0f2136">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -545,7 +599,7 @@
           <p class="g-geom">radius 12px · 1px rule</p>
           <p class="g-type">Fraunces · Nunito Sans · DM Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">morning</span><span class="g-tag">fresh</span><span class="g-tag">bright</span></div>
+        <div class="g-meta"><span class="g-tag">editorial</span><span class="g-tag">marketing</span></div>
         <div class="g-links">
           <a class="primary" href="kits/glorious-morning/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -554,7 +608,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light warm retro hardware analogue">
+    <article class="g-card" data-tags="light 1980s nostalgic warm bold portfolio editorial"
+      data-tone="light"
+      data-era="1980s"
+      data-mood="nostalgic warm bold"
+      data-use="portfolio editorial">
       <div class="g-preview" style="background:linear-gradient(180deg, #e2d8bf 0%, #dcd1b6 50%, #d3c6a6 100%);color:#2b2115">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -574,7 +632,7 @@
           <p class="g-geom">radius 8px · 2px rule</p>
           <p class="g-type">Overpass · Overpass Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">warm</span><span class="g-tag">retro</span><span class="g-tag">hardware</span></div>
+        <div class="g-meta"><span class="g-tag">1980s</span><span class="g-tag">portfolio</span><span class="g-tag">editorial</span></div>
         <div class="g-links">
           <a class="primary" href="kits/cassette/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -583,7 +641,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light spring floral fresh bright colourful">
+    <article class="g-card" data-tags="light soft calm warm editorial marketing"
+      data-tone="light"
+      data-era=""
+      data-mood="soft calm warm"
+      data-use="editorial marketing">
       <div class="g-preview" style="background:linear-gradient(160deg, #f1f6fb 0%, #fdf1f6 25%, #f3f8ee 50%, #fdf3f6 75%, #f9eef3 100%);color:#3a2438">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -603,7 +665,7 @@
           <p class="g-geom">radius 14px · 1px rule</p>
           <p class="g-type">Zen Kaku Gothic New · Karla · IBM Plex Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">spring</span><span class="g-tag">floral</span><span class="g-tag">fresh</span></div>
+        <div class="g-meta"><span class="g-tag">editorial</span><span class="g-tag">marketing</span></div>
         <div class="g-links">
           <a class="primary" href="kits/sakura/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -612,7 +674,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark romantic ornate feminine velvet">
+    <article class="g-card" data-tags="dark ornate dreamy warm editorial portfolio"
+      data-tone="dark"
+      data-era=""
+      data-mood="ornate dreamy warm"
+      data-use="editorial portfolio">
       <div class="g-preview" style="background:linear-gradient(180deg, #1a1019 0%, #130b12 50%, #0e0810 100%);color:#f4ebe6">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -632,7 +698,7 @@
           <p class="g-geom">radius 9px · 1px rule</p>
           <p class="g-type">Cormorant Garamond · Lora · Roboto Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">romantic</span><span class="g-tag">ornate</span><span class="g-tag">feminine</span></div>
+        <div class="g-meta"><span class="g-tag">editorial</span><span class="g-tag">portfolio</span></div>
         <div class="g-links">
           <a class="primary" href="kits/gothic/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -641,7 +707,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark retro neon synthwave city-pop">
+    <article class="g-card" data-tags="dark 1980s nostalgic loud dreamy marketing game"
+      data-tone="dark"
+      data-era="1980s"
+      data-mood="nostalgic loud dreamy"
+      data-use="marketing game">
       <div class="g-preview" style="background:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScxMDAwJyBoZWlnaHQ9JzEwODAnIHZpZXdCb3g9JzAgMCAxMDAwIDEwODAnPjxnIHN0cm9rZT0nIzQ0YTZkNycgc3Ryb2tlLW9wYWNpdHk9JzAuMjAnIHN0cm9rZS13aWR0aD0nMS42Jz48bGluZSB4MT0nNTAwJyB5MT0nNjQnIHgyPSctMTAyMCcgeTI9JzEwODAnLz48bGluZSB4MT0nNTAwJyB5MT0nNjQnIHgyPSctOTI1JyB5Mj0nMTA4MCcvPjxsaW5lIHgxPSc1MDAnIHkxPSc2NCcgeDI9Jy04MzAnIHkyPScxMDgwJy8+PGxpbmUgeDE9JzUwMCcgeTE9JzY0JyB4Mj0nLTczNScgeTI9JzEwODAnLz48bGluZSB4MT0nNTAwJyB5MT0nNjQnIHgyPSctNjQwJyB5Mj0nMTA4MCcvPjxsaW5lIHgxPSc1MDAnIHkxPSc2NCcgeDI9Jy01NDUnIHkyPScxMDgwJy8+PGxpbmUgeDE9JzUwMCcgeTE9JzY0JyB4Mj0nLTQ1MCcgeTI9JzEwODAnLz48bGluZSB4MT0nNTAwJyB5MT0nNjQnIHgyPSctMzU1JyB5Mj0nMTA4MCcvPjxsaW5lIHgxPSc1MDAnIHkxPSc2NCcgeDI9Jy0yNjAnIHkyPScxMDgwJy8+PGxpbmUgeDE9JzUwMCcgeTE9JzY0JyB4Mj0nLTE2NScgeTI9JzEwODAnLz48bGluZSB4MT0nNTAwJyB5MT0nNjQnIHgyPSctNzAnIHkyPScxMDgwJy8+PGxpbmUgeDE9JzUwMCcgeTE9JzY0JyB4Mj0nMjUnIHkyPScxMDgwJy8+PGxpbmUgeDE9JzUwMCcgeTE9JzY0JyB4Mj0nMTIwJyB5Mj0nMTA4MCcvPjxsaW5lIHgxPSc1MDAnIHkxPSc2NCcgeDI9JzIxNScgeTI9JzEwODAnLz48bGluZSB4MT0nNTAwJyB5MT0nNjQnIHgyPSczMTAnIHkyPScxMDgwJy8+PGxpbmUgeDE9JzUwMCcgeTE9JzY0JyB4Mj0nNDA1JyB5Mj0nMTA4MCcvPjxsaW5lIHgxPSc1MDAnIHkxPSc2NCcgeDI9JzUwMCcgeTI9JzEwODAnLz48bGluZSB4MT0nNTAwJyB5MT0nNjQnIHgyPSc1OTUnIHkyPScxMDgwJy8+PGxpbmUgeDE9JzUwMCcgeTE9JzY0JyB4Mj0nNjkwJyB5Mj0nMTA4MCcvPjxsaW5lIHgxPSc1MDAnIHkxPSc2NCcgeDI9Jzc4NScgeTI9JzEwODAnLz48bGluZSB4MT0nNTAwJyB5MT0nNjQnIHgyPSc4ODAnIHkyPScxMDgwJy8+PGxpbmUgeDE9JzUwMCcgeTE9JzY0JyB4Mj0nOTc1JyB5Mj0nMTA4MCcvPjxsaW5lIHgxPSc1MDAnIHkxPSc2NCcgeDI9JzEwNzAnIHkyPScxMDgwJy8+PGxpbmUgeDE9JzUwMCcgeTE9JzY0JyB4Mj0nMTE2NScgeTI9JzEwODAnLz48bGluZSB4MT0nNTAwJyB5MT0nNjQnIHgyPScxMjYwJyB5Mj0nMTA4MCcvPjxsaW5lIHgxPSc1MDAnIHkxPSc2NCcgeDI9JzEzNTUnIHkyPScxMDgwJy8+PGxpbmUgeDE9JzUwMCcgeTE9JzY0JyB4Mj0nMTQ1MCcgeTI9JzEwODAnLz48bGluZSB4MT0nNTAwJyB5MT0nNjQnIHgyPScxNTQ1JyB5Mj0nMTA4MCcvPjxsaW5lIHgxPSc1MDAnIHkxPSc2NCcgeDI9JzE2NDAnIHkyPScxMDgwJy8+PGxpbmUgeDE9JzUwMCcgeTE9JzY0JyB4Mj0nMTczNScgeTI9JzEwODAnLz48bGluZSB4MT0nNTAwJyB5MT0nNjQnIHgyPScxODMwJyB5Mj0nMTA4MCcvPjxsaW5lIHgxPSc1MDAnIHkxPSc2NCcgeDI9JzE5MjUnIHkyPScxMDgwJy8+PGxpbmUgeDE9JzUwMCcgeTE9JzY0JyB4Mj0nMjAyMCcgeTI9JzEwODAnLz48L2c+PGcgc3Ryb2tlPScjYmI0MDg1JyBzdHJva2Utb3BhY2l0eT0nMC4xNCcgc3Ryb2tlLXdpZHRoPScxLjQnPjxsaW5lIHgxPScwJyB5MT0nNjQnIHgyPScxMDAwJyB5Mj0nNjQnLz48bGluZSB4MT0nMCcgeTE9JzgyJyB4Mj0nMTAwMCcgeTI9JzgyJy8+PGxpbmUgeDE9JzAnIHkxPScxMDEnIHgyPScxMDAwJyB5Mj0nMTAxJy8+PGxpbmUgeDE9JzAnIHkxPScxMjAnIHgyPScxMDAwJyB5Mj0nMTIwJy8+PGxpbmUgeDE9JzAnIHkxPScxNDAnIHgyPScxMDAwJyB5Mj0nMTQwJy8+PGxpbmUgeDE9JzAnIHkxPScxNjAnIHgyPScxMDAwJyB5Mj0nMTYwJy8+PGxpbmUgeDE9JzAnIHkxPScxODEnIHgyPScxMDAwJyB5Mj0nMTgxJy8+PGxpbmUgeDE9JzAnIHkxPScyMDMnIHgyPScxMDAwJyB5Mj0nMjAzJy8+PGxpbmUgeDE9JzAnIHkxPScyMjYnIHgyPScxMDAwJyB5Mj0nMjI2Jy8+PGxpbmUgeDE9JzAnIHkxPScyNDknIHgyPScxMDAwJyB5Mj0nMjQ5Jy8+PGxpbmUgeDE9JzAnIHkxPScyNzMnIHgyPScxMDAwJyB5Mj0nMjczJy8+PGxpbmUgeDE9JzAnIHkxPScyOTgnIHgyPScxMDAwJyB5Mj0nMjk4Jy8+PGxpbmUgeDE9JzAnIHkxPSczMjQnIHgyPScxMDAwJyB5Mj0nMzI0Jy8+PGxpbmUgeDE9JzAnIHkxPSczNTAnIHgyPScxMDAwJyB5Mj0nMzUwJy8+PGxpbmUgeDE9JzAnIHkxPSczNzgnIHgyPScxMDAwJyB5Mj0nMzc4Jy8+PGxpbmUgeDE9JzAnIHkxPSc0MDYnIHgyPScxMDAwJyB5Mj0nNDA2Jy8+PGxpbmUgeDE9JzAnIHkxPSc0MzYnIHgyPScxMDAwJyB5Mj0nNDM2Jy8+PGxpbmUgeDE9JzAnIHkxPSc0NjYnIHgyPScxMDAwJyB5Mj0nNDY2Jy8+PGxpbmUgeDE9JzAnIHkxPSc0OTcnIHgyPScxMDAwJyB5Mj0nNDk3Jy8+PGxpbmUgeDE9JzAnIHkxPSc1MjknIHgyPScxMDAwJyB5Mj0nNTI5Jy8+PGxpbmUgeDE9JzAnIHkxPSc1NjMnIHgyPScxMDAwJyB5Mj0nNTYzJy8+PGxpbmUgeDE9JzAnIHkxPSc1OTcnIHgyPScxMDAwJyB5Mj0nNTk3Jy8+PGxpbmUgeDE9JzAnIHkxPSc2MzMnIHgyPScxMDAwJyB5Mj0nNjMzJy8+PGxpbmUgeDE9JzAnIHkxPSc2NzAnIHgyPScxMDAwJyB5Mj0nNjcwJy8+PGxpbmUgeDE9JzAnIHkxPSc3MDgnIHgyPScxMDAwJyB5Mj0nNzA4Jy8+PGxpbmUgeDE9JzAnIHkxPSc3NDcnIHgyPScxMDAwJyB5Mj0nNzQ3Jy8+PGxpbmUgeDE9JzAnIHkxPSc3ODcnIHgyPScxMDAwJyB5Mj0nNzg3Jy8+PGxpbmUgeDE9JzAnIHkxPSc4MjknIHgyPScxMDAwJyB5Mj0nODI5Jy8+PGxpbmUgeDE9JzAnIHkxPSc4NzInIHgyPScxMDAwJyB5Mj0nODcyJy8+PGxpbmUgeDE9JzAnIHkxPSc5MTcnIHgyPScxMDAwJyB5Mj0nOTE3Jy8+PGxpbmUgeDE9JzAnIHkxPSc5NjMnIHgyPScxMDAwJyB5Mj0nOTYzJy8+PGxpbmUgeDE9JzAnIHkxPScxMDExJyB4Mj0nMTAwMCcgeTI9JzEwMTEnLz48bGluZSB4MT0nMCcgeTE9JzEwNjAnIHgyPScxMDAwJyB5Mj0nMTA2MCcvPjxsaW5lIHgxPScwJyB5MT0nMTA4MCcgeDI9JzEwMDAnIHkyPScxMDgwJy8+PC9nPjxsaW5lIHgxPScwJyB5MT0nNjQnIHgyPScxMDAwJyB5Mj0nNjQnIHN0cm9rZT0nI2ZmZDc5Yicgc3Ryb2tlLW9wYWNpdHk9JzAuMzQnIHN0cm9rZS13aWR0aD0nMicvPjwvc3ZnPg==&quot;) 0 100% / 100% 46% no-repeat, linear-gradient(180deg, #2a1440 0px, #622c80 170px, #4a1f63 300px, #6e3520 420px, #2a1440 540px, #19152b 100%);color:#f7ecff">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -661,7 +731,7 @@
           <p class="g-geom">radius 6px · 1px rule</p>
           <p class="g-type">Audiowide · Rajdhani · Share Tech Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">retro</span><span class="g-tag">neon</span><span class="g-tag">synthwave</span></div>
+        <div class="g-meta"><span class="g-tag">1980s</span><span class="g-tag">marketing</span><span class="g-tag">game</span></div>
         <div class="g-links">
           <a class="primary" href="kits/synthwave/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -670,7 +740,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light retro city-pop pastel sunset 80s">
+    <article class="g-card" data-tags="light 1980s nostalgic playful warm marketing editorial"
+      data-tone="light"
+      data-era="1980s"
+      data-mood="nostalgic playful warm"
+      data-use="marketing editorial">
       <div class="g-preview" style="background:linear-gradient(180deg, #fff8f1 0%, #ffe9d9 25%, #dceff3 50%, #f2f6fa 75%, #fff8f1 100%);color:#2f2a40">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -690,7 +764,7 @@
           <p class="g-geom">radius 10px · 1px rule</p>
           <p class="g-type">Sora · Manrope · Space Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">retro</span><span class="g-tag">city-pop</span><span class="g-tag">pastel</span></div>
+        <div class="g-meta"><span class="g-tag">1980s</span><span class="g-tag">marketing</span><span class="g-tag">editorial</span></div>
         <div class="g-links">
           <a class="primary" href="kits/city-pop/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -699,7 +773,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light retro windows desktop ui pixel 90s">
+    <article class="g-card" data-tags="light 1990s nostalgic precise playful app tool"
+      data-tone="light"
+      data-era="1990s"
+      data-mood="nostalgic precise playful"
+      data-use="app tool">
       <div class="g-preview" style="background:linear-gradient(180deg, #d8d5d0 0%, #cecbc6 33%, #c4c1bc 67%, #c0c0c0 100%);color:#000000">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -719,7 +797,7 @@
           <p class="g-geom">radius 0px · 1px rule</p>
           <p class="g-type">Silkscreen · Public Sans · VT323</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">retro</span><span class="g-tag">windows</span><span class="g-tag">desktop</span></div>
+        <div class="g-meta"><span class="g-tag">1990s</span><span class="g-tag">app</span><span class="g-tag">tool</span></div>
         <div class="g-links">
           <a class="primary" href="kits/win98/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -728,7 +806,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light retro pixel gameboy monochrome arcade">
+    <article class="g-card" data-tags="light 1980s nostalgic playful precise game portfolio"
+      data-tone="light"
+      data-era="1980s"
+      data-mood="nostalgic playful precise"
+      data-use="game portfolio">
       <div class="g-preview" style="background:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScxNjAnIGhlaWdodD0nOTAnIHZpZXdCb3g9JzAgMCAxNjAgOTAnIHNoYXBlLXJlbmRlcmluZz0nY3Jpc3BFZGdlcyc+PGRlZnM+PHBhdHRlcm4gaWQ9J2QnIHdpZHRoPScyJyBoZWlnaHQ9JzInIHBhdHRlcm5Vbml0cz0ndXNlclNwYWNlT25Vc2UnPjxyZWN0IHdpZHRoPScyJyBoZWlnaHQ9JzInIGZpbGw9JyM5YmJjMGYnLz48cmVjdCB3aWR0aD0nMScgaGVpZ2h0PScxJyBmaWxsPScjYWVkMDExJy8+PHJlY3QgeD0nMScgeT0nMScgd2lkdGg9JzEnIGhlaWdodD0nMScgZmlsbD0nI2FlZDAxMScvPjwvcGF0dGVybj48cGF0dGVybiBpZD0naCcgd2lkdGg9JzInIGhlaWdodD0nMicgcGF0dGVyblVuaXRzPSd1c2VyU3BhY2VPblVzZSc+PHJlY3Qgd2lkdGg9JzInIGhlaWdodD0nMicgZmlsbD0nI2Q0ZjQxZCcvPjxyZWN0IHdpZHRoPScxJyBoZWlnaHQ9JzEnIGZpbGw9JyNiNmQzMTMnLz48cmVjdCB4PScxJyB5PScxJyB3aWR0aD0nMScgaGVpZ2h0PScxJyBmaWxsPScjYjZkMzEzJy8+PC9wYXR0ZXJuPjwvZGVmcz48cmVjdCB3aWR0aD0nMTYwJyBoZWlnaHQ9JzkwJyBmaWxsPScjZDRmNDFkJy8+PHJlY3QgeD0nMTI0JyB5PScxJyB3aWR0aD0nMScgaGVpZ2h0PScxJyBmaWxsPScjZThmZjMzJy8+PHJlY3QgeD0nMTE5JyB5PScyJyB3aWR0aD0nMTEnIGhlaWdodD0nMScgZmlsbD0nI2U4ZmYzMycvPjxyZWN0IHg9JzExNycgeT0nMycgd2lkdGg9JzE1JyBoZWlnaHQ9JzEnIGZpbGw9JyNlOGZmMzMnLz48cmVjdCB4PScxMTUnIHk9JzQnIHdpZHRoPScxOScgaGVpZ2h0PScxJyBmaWxsPScjZThmZjMzJy8+PHJlY3QgeD0nMTE0JyB5PSc1JyB3aWR0aD0nMjEnIGhlaWdodD0nMScgZmlsbD0nI2U4ZmYzMycvPjxyZWN0IHg9JzExMycgeT0nNicgd2lkdGg9JzIzJyBoZWlnaHQ9JzEnIGZpbGw9JyNlOGZmMzMnLz48cmVjdCB4PScxMTInIHk9JzcnIHdpZHRoPScyNScgaGVpZ2h0PScxJyBmaWxsPScjZThmZjMzJy8+PHJlY3QgeD0nMTExJyB5PSc4JyB3aWR0aD0nMjcnIGhlaWdodD0nMScgZmlsbD0nI2U4ZmYzMycvPjxyZWN0IHg9JzExMScgeT0nOScgd2lkdGg9JzI3JyBoZWlnaHQ9JzEnIGZpbGw9JyNlOGZmMzMnLz48cmVjdCB4PScxMTAnIHk9JzEwJyB3aWR0aD0nMjknIGhlaWdodD0nMScgZmlsbD0nI2U4ZmYzMycvPjxyZWN0IHg9JzExMCcgeT0nMTEnIHdpZHRoPScyOScgaGVpZ2h0PScxJyBmaWxsPScjZThmZjMzJy8+PHJlY3QgeD0nMTA5JyB5PScxMicgd2lkdGg9JzMxJyBoZWlnaHQ9JzEnIGZpbGw9JyNlOGZmMzMnLz48cmVjdCB4PScxMDknIHk9JzEzJyB3aWR0aD0nMzEnIGhlaWdodD0nMScgZmlsbD0nI2U4ZmYzMycvPjxyZWN0IHg9JzEwOScgeT0nMTQnIHdpZHRoPSczMScgaGVpZ2h0PScxJyBmaWxsPScjZThmZjMzJy8+PHJlY3QgeD0nMTA5JyB5PScxNScgd2lkdGg9JzMxJyBoZWlnaHQ9JzEnIGZpbGw9JyNlOGZmMzMnLz48cmVjdCB4PScxMDknIHk9JzE2JyB3aWR0aD0nMzEnIGhlaWdodD0nMScgZmlsbD0nI2U4ZmYzMycvPjxyZWN0IHg9JzEwOCcgeT0nMTcnIHdpZHRoPSczMycgaGVpZ2h0PScxJyBmaWxsPScjZThmZjMzJy8+PHJlY3QgeD0nMTA5JyB5PScxOCcgd2lkdGg9JzMxJyBoZWlnaHQ9JzEnIGZpbGw9JyNlOGZmMzMnLz48cmVjdCB4PScxMDknIHk9JzE5JyB3aWR0aD0nMzEnIGhlaWdodD0nMScgZmlsbD0nI2U4ZmYzMycvPjxyZWN0IHg9JzEwOScgeT0nMjAnIHdpZHRoPSczMScgaGVpZ2h0PScxJyBmaWxsPScjZThmZjMzJy8+PHJlY3QgeD0nMTA5JyB5PScyMScgd2lkdGg9JzMxJyBoZWlnaHQ9JzEnIGZpbGw9JyNlOGZmMzMnLz48cmVjdCB4PScxMDknIHk9JzIyJyB3aWR0aD0nMzEnIGhlaWdodD0nMScgZmlsbD0nI2U4ZmYzMycvPjxyZWN0IHg9JzExMCcgeT0nMjMnIHdpZHRoPScyOScgaGVpZ2h0PScxJyBmaWxsPScjZThmZjMzJy8+PHJlY3QgeD0nMTEwJyB5PScyNCcgd2lkdGg9JzI5JyBoZWlnaHQ9JzEnIGZpbGw9JyNlOGZmMzMnLz48cmVjdCB4PScxMTEnIHk9JzI1JyB3aWR0aD0nMjcnIGhlaWdodD0nMScgZmlsbD0nI2U4ZmYzMycvPjxyZWN0IHg9JzExMScgeT0nMjYnIHdpZHRoPScyNycgaGVpZ2h0PScxJyBmaWxsPScjZThmZjMzJy8+PHJlY3QgeD0nMTEyJyB5PScyNycgd2lkdGg9JzI1JyBoZWlnaHQ9JzEnIGZpbGw9JyNlOGZmMzMnLz48cmVjdCB4PScxMTMnIHk9JzI4JyB3aWR0aD0nMjMnIGhlaWdodD0nMScgZmlsbD0nI2U4ZmYzMycvPjxyZWN0IHg9JzExNCcgeT0nMjknIHdpZHRoPScyMScgaGVpZ2h0PScxJyBmaWxsPScjZThmZjMzJy8+PHJlY3QgeD0nMTE1JyB5PSczMCcgd2lkdGg9JzE5JyBoZWlnaHQ9JzEnIGZpbGw9JyNlOGZmMzMnLz48cmVjdCB4PScxMTcnIHk9JzMxJyB3aWR0aD0nMTUnIGhlaWdodD0nMScgZmlsbD0nI2U4ZmYzMycvPjxyZWN0IHg9JzExOScgeT0nMzInIHdpZHRoPScxMScgaGVpZ2h0PScxJyBmaWxsPScjZThmZjMzJy8+PHJlY3QgeD0nMTI0JyB5PSczMycgd2lkdGg9JzEnIGhlaWdodD0nMScgZmlsbD0nI2U4ZmYzMycvPjxyZWN0IHg9JzEyNCcgeT0nNycgd2lkdGg9JzEnIGhlaWdodD0nMScgZmlsbD0nI2Y2ZmY3MCcvPjxyZWN0IHg9JzEyMCcgeT0nOCcgd2lkdGg9JzknIGhlaWdodD0nMScgZmlsbD0nI2Y2ZmY3MCcvPjxyZWN0IHg9JzExOCcgeT0nOScgd2lkdGg9JzEzJyBoZWlnaHQ9JzEnIGZpbGw9JyNmNmZmNzAnLz48cmVjdCB4PScxMTcnIHk9JzEwJyB3aWR0aD0nMTUnIGhlaWdodD0nMScgZmlsbD0nI2Y2ZmY3MCcvPjxyZWN0IHg9JzExNicgeT0nMTEnIHdpZHRoPScxNycgaGVpZ2h0PScxJyBmaWxsPScjZjZmZjcwJy8+PHJlY3QgeD0nMTE2JyB5PScxMicgd2lkdGg9JzE3JyBoZWlnaHQ9JzEnIGZpbGw9JyNmNmZmNzAnLz48cmVjdCB4PScxMTUnIHk9JzEzJyB3aWR0aD0nMTknIGhlaWdodD0nMScgZmlsbD0nI2Y2ZmY3MCcvPjxyZWN0IHg9JzExNScgeT0nMTQnIHdpZHRoPScxOScgaGVpZ2h0PScxJyBmaWxsPScjZjZmZjcwJy8+PHJlY3QgeD0nMTE1JyB5PScxNScgd2lkdGg9JzE5JyBoZWlnaHQ9JzEnIGZpbGw9JyNmNmZmNzAnLz48cmVjdCB4PScxMTUnIHk9JzE2JyB3aWR0aD0nMTknIGhlaWdodD0nMScgZmlsbD0nI2Y2ZmY3MCcvPjxyZWN0IHg9JzExNCcgeT0nMTcnIHdpZHRoPScyMScgaGVpZ2h0PScxJyBmaWxsPScjZjZmZjcwJy8+PHJlY3QgeD0nMTE1JyB5PScxOCcgd2lkdGg9JzE5JyBoZWlnaHQ9JzEnIGZpbGw9JyNmNmZmNzAnLz48cmVjdCB4PScxMTUnIHk9JzE5JyB3aWR0aD0nMTknIGhlaWdodD0nMScgZmlsbD0nI2Y2ZmY3MCcvPjxyZWN0IHg9JzExNScgeT0nMjAnIHdpZHRoPScxOScgaGVpZ2h0PScxJyBmaWxsPScjZjZmZjcwJy8+PHJlY3QgeD0nMTE1JyB5PScyMScgd2lkdGg9JzE5JyBoZWlnaHQ9JzEnIGZpbGw9JyNmNmZmNzAnLz48cmVjdCB4PScxMTYnIHk9JzIyJyB3aWR0aD0nMTcnIGhlaWdodD0nMScgZmlsbD0nI2Y2ZmY3MCcvPjxyZWN0IHg9JzExNicgeT0nMjMnIHdpZHRoPScxNycgaGVpZ2h0PScxJyBmaWxsPScjZjZmZjcwJy8+PHJlY3QgeD0nMTE3JyB5PScyNCcgd2lkdGg9JzE1JyBoZWlnaHQ9JzEnIGZpbGw9JyNmNmZmNzAnLz48cmVjdCB4PScxMTgnIHk9JzI1JyB3aWR0aD0nMTMnIGhlaWdodD0nMScgZmlsbD0nI2Y2ZmY3MCcvPjxyZWN0IHg9JzEyMCcgeT0nMjYnIHdpZHRoPSc5JyBoZWlnaHQ9JzEnIGZpbGw9JyNmNmZmNzAnLz48cmVjdCB4PScxMjQnIHk9JzI3JyB3aWR0aD0nMScgaGVpZ2h0PScxJyBmaWxsPScjZjZmZjcwJy8+PHJlY3QgeD0nNCcgeT0nMTAnIHdpZHRoPSczMCcgaGVpZ2h0PSc1JyBmaWxsPScjYjZkMzEzJy8+PHJlY3QgeD0nMCcgeT0nMTUnIHdpZHRoPSc0NCcgaGVpZ2h0PSc0JyBmaWxsPScjYjZkMzEzJy8+PHJlY3QgeD0nOCcgeT0nOCcgd2lkdGg9JzE2JyBoZWlnaHQ9JzMnIGZpbGw9JyNjMmUwMTgnLz48cmVjdCB4PScxNCcgeT0nMTknIHdpZHRoPScyMicgaGVpZ2h0PSczJyBmaWxsPScjYzJlMDE4Jy8+PHJlY3QgeD0nNTYnIHk9JzEyJyB3aWR0aD0nMjgnIGhlaWdodD0nNScgZmlsbD0nI2I2ZDMxMycvPjxyZWN0IHg9JzUwJyB5PScxNycgd2lkdGg9JzQwJyBoZWlnaHQ9JzMnIGZpbGw9JyNiNmQzMTMnLz48cmVjdCB4PSc2MicgeT0nMTAnIHdpZHRoPScxNCcgaGVpZ2h0PSczJyBmaWxsPScjYzJlMDE4Jy8+PHJlY3QgeD0nMicgeT0nMzAnIHdpZHRoPScyMicgaGVpZ2h0PSc0JyBmaWxsPScjYjZkMzEzJy8+PHJlY3QgeD0nNjAnIHk9JzI4JyB3aWR0aD0nMjYnIGhlaWdodD0nNCcgZmlsbD0nI2I2ZDMxMycvPjxyZWN0IHg9Jzk2JyB5PSczNicgd2lkdGg9JzMyJyBoZWlnaHQ9JzQnIGZpbGw9JyNiNmQzMTMnLz48cmVjdCB4PSc4MCcgeT0nNDInIHdpZHRoPScyNCcgaGVpZ2h0PSczJyBmaWxsPScjYzJlMDE4Jy8+PHJlY3QgeT0nNDAnIHdpZHRoPScxNjAnIGhlaWdodD0nNycgZmlsbD0ndXJsKCNoKScvPjxyZWN0IHk9JzQ3JyB3aWR0aD0nMTYwJyBoZWlnaHQ9JzUnIGZpbGw9JyM5YmJjMGYnLz48cmVjdCB5PSc1Micgd2lkdGg9JzE2MCcgaGVpZ2h0PScxJyBmaWxsPScjYWVkMDExJy8+PHJlY3QgeT0nNTMnIHdpZHRoPScxNjAnIGhlaWdodD0nMzcnIGZpbGw9J3VybCgjZCknLz48cmVjdCB4PScxMDQnIHk9JzUzJyB3aWR0aD0nMjYnIGhlaWdodD0nNicgZmlsbD0nI2FlZDAxMScvPjxyZWN0IHg9JzExMCcgeT0nNTknIHdpZHRoPScxNCcgaGVpZ2h0PSc1JyBmaWxsPScjYWVkMDExJy8+PHJlY3QgeD0nMjQnIHk9JzY2JyB3aWR0aD0nMjInIGhlaWdodD0nNicgZmlsbD0nI2FlZDAxMScvPjwvc3ZnPg==&quot;) 0 0 / 100% auto no-repeat, repeating-conic-gradient(#9bbc0f 0% 25%, #aed011 0% 50%) 0 0 / 16px 16px repeat, #9bbc0f;color:#082608">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -748,7 +830,7 @@
           <p class="g-geom">radius 0px · 2px rule</p>
           <p class="g-type">Press Start 2P · Silkscreen · VT323</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">retro</span><span class="g-tag">pixel</span><span class="g-tag">gameboy</span></div>
+        <div class="g-meta"><span class="g-tag">1980s</span><span class="g-tag">game</span><span class="g-tag">portfolio</span></div>
         <div class="g-links">
           <a class="primary" href="kits/pixel-dmg/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -757,7 +839,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light warm tropical playful coastal rounded">
+    <article class="g-card" data-tags="light playful warm soft marketing app"
+      data-tone="light"
+      data-era=""
+      data-mood="playful warm soft"
+      data-use="marketing app">
       <div class="g-preview" style="background:linear-gradient(180deg, #dff2ea 0%, #e9f4e4 25%, #f2f2e0 50%, #faf0da 75%, #f7edd6 100%);color:#16342c">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -777,7 +863,7 @@
           <p class="g-geom">radius 14px · 1px rule</p>
           <p class="g-type">Baloo 2 · Nunito · DM Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">warm</span><span class="g-tag">tropical</span><span class="g-tag">playful</span></div>
+        <div class="g-meta"><span class="g-tag">marketing</span><span class="g-tag">app</span></div>
         <div class="g-links">
           <a class="primary" href="kits/tropical-breeze/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -786,7 +872,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark mecha hud military cockpit instrumentation">
+    <article class="g-card" data-tags="dark future technical bold precise dashboard game"
+      data-tone="dark"
+      data-era="future"
+      data-mood="technical bold precise"
+      data-use="dashboard game">
       <div class="g-preview" style="background:linear-gradient(180deg, rgba(77, 255, 158, .62) 0px, rgba(77, 255, 158, .62) 2px, rgba(0, 0, 0, 0) 2px), repeating-linear-gradient(180deg, rgba(0, 0, 0, .34) 0px, rgba(0, 0, 0, .34) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 3px), repeating-linear-gradient(90deg, rgba(0, 0, 0, .26) 0px, rgba(0, 0, 0, .26) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 32px), repeating-linear-gradient(180deg, rgba(0, 0, 0, .20) 0px, rgba(0, 0, 0, .20) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 32px), linear-gradient(180deg, #161b10 0px, #161b10 520px, #10140a 520px, #10140a 100%);color:#e7f0dc">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -806,7 +896,7 @@
           <p class="g-geom">radius 0px · 1px rule</p>
           <p class="g-type">Chakra Petch · Saira · Share Tech Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">mecha</span><span class="g-tag">hud</span><span class="g-tag">military</span></div>
+        <div class="g-meta"><span class="g-tag">future</span><span class="g-tag">dashboard</span><span class="g-tag">game</span></div>
         <div class="g-links">
           <a class="primary" href="kits/mecha-pilot/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -815,7 +905,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark sport motorsport bold geometric high-contrast">
+    <article class="g-card" data-tags="dark bold loud precise marketing dashboard"
+      data-tone="dark"
+      data-era=""
+      data-mood="bold loud precise"
+      data-use="marketing dashboard">
       <div class="g-preview" style="background:linear-gradient(180deg, #26292f 0%, #1d2025 25%, #171a1e 50%, #121418 75%, #0d0f12 100%);color:#f3f6f9">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -835,7 +929,7 @@
           <p class="g-geom">chamfer 12px · 2px rule</p>
           <p class="g-type">Saira · Inter · JetBrains Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">sport</span><span class="g-tag">motorsport</span><span class="g-tag">bold</span></div>
+        <div class="g-meta"><span class="g-tag">marketing</span><span class="g-tag">dashboard</span></div>
         <div class="g-links">
           <a class="primary" href="kits/race-motion/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -844,7 +938,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light pastel playful cute rounded sticker">
+    <article class="g-card" data-tags="light playful soft warm marketing app"
+      data-tone="light"
+      data-era=""
+      data-mood="playful soft warm"
+      data-use="marketing app">
       <div class="g-preview" style="background:linear-gradient(180deg, #fff2f9 0%, #fbdcf0 25%, #eadffd 50%, #daf3e6 75%, #fce6f3 100%);color:#3b2743">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -864,7 +962,7 @@
           <p class="g-geom">radius 18px · 2px rule</p>
           <p class="g-type">Baloo 2 · Nunito · JetBrains Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">pastel</span><span class="g-tag">playful</span><span class="g-tag">cute</span></div>
+        <div class="g-meta"><span class="g-tag">marketing</span><span class="g-tag">app</span></div>
         <div class="g-links">
           <a class="primary" href="kits/kawaii/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -873,7 +971,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light industrial hazard technical clinical toxic">
+    <article class="g-card" data-tags="light clinical loud bold dashboard docs"
+      data-tone="light"
+      data-era=""
+      data-mood="clinical loud bold"
+      data-use="dashboard docs">
       <div class="g-preview" style="background:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScxODAnIGhlaWdodD0nMTgwJyB2aWV3Qm94PScwIDAgMTgwIDE4MCc+PGVsbGlwc2UgY3g9Jzk4LjQnIGN5PScxMzMuNicgcng9JzE1LjcnIHJ5PScxMC45JyBmaWxsPScjYmNjMGI5JyBmaWxsLW9wYWNpdHk9JzAuMDcnLz48ZWxsaXBzZSBjeD0nMTc1LjYnIGN5PSc0MS40JyByeD0nMTEuMicgcnk9JzguMScgZmlsbD0nI2NkZDFjYScgZmlsbC1vcGFjaXR5PScwLjA3Jy8+PGVsbGlwc2UgY3g9JzE1My40JyBjeT0nMTM5LjQnIHJ4PSc4LjInIHJ5PSc4LjQnIGZpbGw9JyNjZGQxY2EnIGZpbGwtb3BhY2l0eT0nMC4wNycvPjxlbGxpcHNlIGN4PScxNzUuNicgY3k9JzI3LjInIHJ4PScxMC4xJyByeT0nOS4xJyBmaWxsPScjY2RkMWNhJyBmaWxsLW9wYWNpdHk9JzAuMDcnLz48ZWxsaXBzZSBjeD0nMTI4LjYnIGN5PSc1MS40JyByeD0nMTIuMScgcnk9JzcuNCcgZmlsbD0nI2JjYzBiOScgZmlsbC1vcGFjaXR5PScwLjA3Jy8+PGVsbGlwc2UgY3g9Jzg3LjYnIGN5PSc0MS43JyByeD0nOS41JyByeT0nOS4yJyBmaWxsPScjYmNjMGI5JyBmaWxsLW9wYWNpdHk9JzAuMDcnLz48ZWxsaXBzZSBjeD0nMTU0LjknIGN5PScxMTUuMCcgcng9JzE0LjUnIHJ5PScxMS44JyBmaWxsPScjYmNjMGI5JyBmaWxsLW9wYWNpdHk9JzAuMDcnLz48Y2lyY2xlIGN4PSczLjAnIGN5PScxNzMuMScgcj0nMS4zOScgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjQ2Jy8+PGNpcmNsZSBjeD0nMTY5LjEnIGN5PSc3Ny4zJyByPScxLjM4JyBmaWxsPScjYWViMmFiJyBmaWxsLW9wYWNpdHk9JzAuNDknLz48Y2lyY2xlIGN4PScxNDQuNicgY3k9JzEwLjUnIHI9JzAuNTcnIGZpbGw9JyNjZmQzY2MnIGZpbGwtb3BhY2l0eT0nMC41NicvPjxjaXJjbGUgY3g9JzIyLjgnIGN5PScxNDcuNicgcj0nMS40NycgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjUxJy8+PGNpcmNsZSBjeD0nMTcyLjknIGN5PSc2Ny45JyByPScwLjc0JyBmaWxsPScjY2ZkM2NjJyBmaWxsLW9wYWNpdHk9JzAuNTEnLz48Y2lyY2xlIGN4PScxNTkuMicgY3k9JzEwOS4xJyByPScwLjc3JyBmaWxsPScjZDJkNmNmJyBmaWxsLW9wYWNpdHk9JzAuNDcnLz48Y2lyY2xlIGN4PScxNjMuMicgY3k9JzE2NC43JyByPScwLjY5JyBmaWxsPScjYWViMmFiJyBmaWxsLW9wYWNpdHk9JzAuNTknLz48Y2lyY2xlIGN4PScxMDkuNicgY3k9JzM3LjcnIHI9JzAuODgnIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC41MicvPjxjaXJjbGUgY3g9JzU5LjQnIGN5PScxMTguMCcgcj0nMS4yMicgZmlsbD0nI2FlYjJhYicgZmlsbC1vcGFjaXR5PScwLjMxJy8+PGNpcmNsZSBjeD0nMzEuOScgY3k9JzM5LjMnIHI9JzAuNjknIGZpbGw9JyNhZWIyYWInIGZpbGwtb3BhY2l0eT0nMC41MicvPjxjaXJjbGUgY3g9JzExMC4xJyBjeT0nMzMuNicgcj0nMS4wNScgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjM2Jy8+PGNpcmNsZSBjeD0nMzcuNCcgY3k9JzE5LjUnIHI9JzAuNTQnIGZpbGw9JyNjZmQzY2MnIGZpbGwtb3BhY2l0eT0nMC4zNScvPjxjaXJjbGUgY3g9JzE0OC42JyBjeT0nMTY4LjMnIHI9JzEuMicgZmlsbD0nI2QyZDZjZicgZmlsbC1vcGFjaXR5PScwLjQ2Jy8+PGNpcmNsZSBjeD0nMjUuMScgY3k9JzI2LjQnIHI9JzAuODQnIGZpbGw9JyNhZWIyYWInIGZpbGwtb3BhY2l0eT0nMC41NCcvPjxjaXJjbGUgY3g9JzEzLjknIGN5PSc3MC4yJyByPScxLjQ2JyBmaWxsPScjYzBjNGJkJyBmaWxsLW9wYWNpdHk9JzAuMzUnLz48Y2lyY2xlIGN4PScxNTYuOCcgY3k9JzEzLjQnIHI9JzEuMzQnIGZpbGw9JyNhZWIyYWInIGZpbGwtb3BhY2l0eT0nMC4zMScvPjxjaXJjbGUgY3g9Jzk1LjknIGN5PScxMzIuMicgcj0nMS4xMycgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjU4Jy8+PGNpcmNsZSBjeD0nMTEzLjAnIGN5PSc3LjEnIHI9JzEuMTYnIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC40MScvPjxjaXJjbGUgY3g9JzEzOC4xJyBjeT0nMTI4LjcnIHI9JzAuNzMnIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC4zJy8+PGNpcmNsZSBjeD0nNC4xJyBjeT0nMTQ3LjYnIHI9JzEuMjknIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC41NicvPjxjaXJjbGUgY3g9JzE3OC41JyBjeT0nMTE4LjMnIHI9JzAuOTYnIGZpbGw9JyNiN2JiYjQnIGZpbGwtb3BhY2l0eT0nMC41NicvPjxjaXJjbGUgY3g9JzE1OS44JyBjeT0nMTM0LjInIHI9JzAuNzMnIGZpbGw9JyNjZmQzY2MnIGZpbGwtb3BhY2l0eT0nMC4zMycvPjxjaXJjbGUgY3g9JzE1NC4zJyBjeT0nMTU0LjAnIHI9JzAuODcnIGZpbGw9JyNiN2JiYjQnIGZpbGwtb3BhY2l0eT0nMC40MycvPjxjaXJjbGUgY3g9JzExNS4wJyBjeT0nMTc4LjgnIHI9JzAuNzMnIGZpbGw9JyNiN2JiYjQnIGZpbGwtb3BhY2l0eT0nMC40OCcvPjxjaXJjbGUgY3g9JzExMS44JyBjeT0nMTMxLjcnIHI9JzAuNTYnIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC4zOCcvPjxjaXJjbGUgY3g9JzE2NS44JyBjeT0nMTAuMicgcj0nMS40NycgZmlsbD0nI2NmZDNjYycgZmlsbC1vcGFjaXR5PScwLjU3Jy8+PGNpcmNsZSBjeD0nOTMuNicgY3k9JzcwLjYnIHI9JzAuNjYnIGZpbGw9JyNiN2JiYjQnIGZpbGwtb3BhY2l0eT0nMC41MicvPjxjaXJjbGUgY3g9JzQyLjMnIGN5PSc5OS4xJyByPScxLjA5JyBmaWxsPScjY2ZkM2NjJyBmaWxsLW9wYWNpdHk9JzAuNDInLz48Y2lyY2xlIGN4PSczNi4xJyBjeT0nNC4zJyByPScxLjQ5JyBmaWxsPScjYjdiYmI0JyBmaWxsLW9wYWNpdHk9JzAuNTknLz48Y2lyY2xlIGN4PScxMjcuMicgY3k9JzgxLjInIHI9JzEuMjUnIGZpbGw9JyNjZmQzY2MnIGZpbGwtb3BhY2l0eT0nMC41NycvPjxjaXJjbGUgY3g9JzEwOC44JyBjeT0nNTQuNCcgcj0nMC42OCcgZmlsbD0nI2NmZDNjYycgZmlsbC1vcGFjaXR5PScwLjM3Jy8+PGNpcmNsZSBjeD0nOC43JyBjeT0nNjcuNycgcj0nMC44OCcgZmlsbD0nI2QyZDZjZicgZmlsbC1vcGFjaXR5PScwLjMzJy8+PGNpcmNsZSBjeD0nNDAuNScgY3k9JzEyMC45JyByPScxLjA1JyBmaWxsPScjYWViMmFiJyBmaWxsLW9wYWNpdHk9JzAuNDEnLz48Y2lyY2xlIGN4PSc0Mi40JyBjeT0nMTY5LjcnIHI9JzEuNDEnIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC4zMScvPjxjaXJjbGUgY3g9JzUwLjYnIGN5PSc0Mi4zJyByPScxLjQyJyBmaWxsPScjYzBjNGJkJyBmaWxsLW9wYWNpdHk9JzAuNTYnLz48Y2lyY2xlIGN4PSc3Mi41JyBjeT0nMTM1LjAnIHI9JzAuNzknIGZpbGw9JyNjZmQzY2MnIGZpbGwtb3BhY2l0eT0nMC40NCcvPjxjaXJjbGUgY3g9JzEwNy42JyBjeT0nOS4yJyByPScxLjQ0JyBmaWxsPScjYWViMmFiJyBmaWxsLW9wYWNpdHk9JzAuMzEnLz48Y2lyY2xlIGN4PScxMDMuNicgY3k9JzEwOS45JyByPScxLjE1JyBmaWxsPScjY2ZkM2NjJyBmaWxsLW9wYWNpdHk9JzAuNTQnLz48Y2lyY2xlIGN4PScxNzUuMCcgY3k9JzM3LjgnIHI9JzAuNTknIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC41OScvPjxjaXJjbGUgY3g9JzE2MC4yJyBjeT0nMTE3LjknIHI9JzEuMicgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjM3Jy8+PGNpcmNsZSBjeD0nMTUxLjAnIGN5PScyOC4zJyByPScwLjc5JyBmaWxsPScjY2ZkM2NjJyBmaWxsLW9wYWNpdHk9JzAuNDYnLz48Y2lyY2xlIGN4PScxNjYuNScgY3k9JzExMi44JyByPScxLjM3JyBmaWxsPScjZDJkNmNmJyBmaWxsLW9wYWNpdHk9JzAuMzgnLz48Y2lyY2xlIGN4PScxNDYuNScgY3k9JzkuMycgcj0nMC43MScgZmlsbD0nI2NmZDNjYycgZmlsbC1vcGFjaXR5PScwLjU3Jy8+PGNpcmNsZSBjeD0nMTEyLjYnIGN5PSc5OS4xJyByPScwLjk5JyBmaWxsPScjYjdiYmI0JyBmaWxsLW9wYWNpdHk9JzAuMycvPjxjaXJjbGUgY3g9JzE2Mi45JyBjeT0nNDQuNCcgcj0nMS40OScgZmlsbD0nI2FlYjJhYicgZmlsbC1vcGFjaXR5PScwLjU5Jy8+PGNpcmNsZSBjeD0nNzIuMycgY3k9JzcxLjUnIHI9JzAuNjYnIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC40NicvPjxjaXJjbGUgY3g9JzYzLjknIGN5PScxNzUuMicgcj0nMC45OCcgZmlsbD0nI2NmZDNjYycgZmlsbC1vcGFjaXR5PScwLjMyJy8+PGNpcmNsZSBjeD0nNjAuOScgY3k9JzEyNC4zJyByPScwLjY4JyBmaWxsPScjY2ZkM2NjJyBmaWxsLW9wYWNpdHk9JzAuNTUnLz48Y2lyY2xlIGN4PSc2NC4zJyBjeT0nOTkuNScgcj0nMC42NScgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjQ5Jy8+PGNpcmNsZSBjeD0nMzUuNicgY3k9JzE2Ny4yJyByPScwLjc4JyBmaWxsPScjYjdiYmI0JyBmaWxsLW9wYWNpdHk9JzAuNDEnLz48Y2lyY2xlIGN4PScyNS41JyBjeT0nMTIyLjgnIHI9JzAuODEnIGZpbGw9JyNiN2JiYjQnIGZpbGwtb3BhY2l0eT0nMC4zNicvPjxjaXJjbGUgY3g9JzE0OC4zJyBjeT0nMzIuOCcgcj0nMS40NicgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjU4Jy8+PGNpcmNsZSBjeD0nNjkuNScgY3k9JzU2LjYnIHI9JzEuMDQnIGZpbGw9JyNjZmQzY2MnIGZpbGwtb3BhY2l0eT0nMC40MicvPjxjaXJjbGUgY3g9JzE1Mi42JyBjeT0nNzUuOCcgcj0nMS4yMycgZmlsbD0nI2MwYzRiZCcgZmlsbC1vcGFjaXR5PScwLjYxJy8+PGNpcmNsZSBjeD0nMzYuOCcgY3k9Jzc4LjgnIHI9JzEuMTYnIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC42MScvPjxjaXJjbGUgY3g9JzE0NS4zJyBjeT0nMTY4LjgnIHI9JzEuNDUnIGZpbGw9JyNjMGM0YmQnIGZpbGwtb3BhY2l0eT0nMC40OScvPjxjaXJjbGUgY3g9JzE1My40JyBjeT0nMTUyLjMnIHI9JzAuNzcnIGZpbGw9JyNjZmQzY2MnIGZpbGwtb3BhY2l0eT0nMC40NCcvPjxjaXJjbGUgY3g9JzEwMC4zJyBjeT0nNS44JyByPScwLjg3JyBmaWxsPScjYzBjNGJkJyBmaWxsLW9wYWNpdHk9JzAuMzcnLz48Y2lyY2xlIGN4PScyOC40JyBjeT0nMTQ5LjAnIHI9JzEuMzUnIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC4zMicvPjxjaXJjbGUgY3g9JzcxLjgnIGN5PScxMzcuMicgcj0nMC45OCcgZmlsbD0nI2QyZDZjZicgZmlsbC1vcGFjaXR5PScwLjYnLz48Y2lyY2xlIGN4PSc0Mi4xJyBjeT0nOTAuNicgcj0nMS4zNycgZmlsbD0nI2NmZDNjYycgZmlsbC1vcGFjaXR5PScwLjQ0Jy8+PGNpcmNsZSBjeD0nMTc4LjUnIGN5PScxMDguMScgcj0nMS4zMScgZmlsbD0nI2NmZDNjYycgZmlsbC1vcGFjaXR5PScwLjU5Jy8+PGNpcmNsZSBjeD0nMTI1LjcnIGN5PScxMzAuNycgcj0nMS40MycgZmlsbD0nI2FlYjJhYicgZmlsbC1vcGFjaXR5PScwLjMnLz48Y2lyY2xlIGN4PSc4Mi4zJyBjeT0nOTkuNCcgcj0nMC45NScgZmlsbD0nI2MwYzRiZCcgZmlsbC1vcGFjaXR5PScwLjU4Jy8+PGNpcmNsZSBjeD0nMTcxLjknIGN5PScxNDEuMCcgcj0nMS40NScgZmlsbD0nI2MwYzRiZCcgZmlsbC1vcGFjaXR5PScwLjQnLz48Y2lyY2xlIGN4PScxMTYuNycgY3k9JzU4LjEnIHI9JzAuNTcnIGZpbGw9JyNjZmQzY2MnIGZpbGwtb3BhY2l0eT0nMC4zOScvPjxjaXJjbGUgY3g9JzE0Mi41JyBjeT0nMTMxLjgnIHI9JzAuOTUnIGZpbGw9JyNjZmQzY2MnIGZpbGwtb3BhY2l0eT0nMC4zMScvPjxjaXJjbGUgY3g9Jzg2LjQnIGN5PScxNTkuMScgcj0nMC43NycgZmlsbD0nI2FlYjJhYicgZmlsbC1vcGFjaXR5PScwLjU5Jy8+PGNpcmNsZSBjeD0nNy4wJyBjeT0nMTI3LjUnIHI9JzAuNjUnIGZpbGw9JyNjZmQzY2MnIGZpbGwtb3BhY2l0eT0nMC4zNycvPjxjaXJjbGUgY3g9JzEwMi42JyBjeT0nMTQ1LjgnIHI9JzAuNTYnIGZpbGw9JyNjZmQzY2MnIGZpbGwtb3BhY2l0eT0nMC42MScvPjxjaXJjbGUgY3g9JzE3LjMnIGN5PSczMC4yJyByPScxLjE4JyBmaWxsPScjYzBjNGJkJyBmaWxsLW9wYWNpdHk9JzAuNDYnLz48Y2lyY2xlIGN4PScxOS4yJyBjeT0nMTAzLjgnIHI9JzAuODYnIGZpbGw9JyNjMGM0YmQnIGZpbGwtb3BhY2l0eT0nMC41MScvPjxjaXJjbGUgY3g9JzEzLjYnIGN5PScxNzkuOScgcj0nMC42JyBmaWxsPScjZDJkNmNmJyBmaWxsLW9wYWNpdHk9JzAuNTUnLz48Y2lyY2xlIGN4PSc1MS4zJyBjeT0nMTM0LjUnIHI9JzEuMDEnIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC40OScvPjxjaXJjbGUgY3g9JzE2Ny4wJyBjeT0nMC45JyByPScwLjUyJyBmaWxsPScjY2ZkM2NjJyBmaWxsLW9wYWNpdHk9JzAuNTInLz48Y2lyY2xlIGN4PSc3OC43JyBjeT0nNTkuMycgcj0nMC43MycgZmlsbD0nI2NmZDNjYycgZmlsbC1vcGFjaXR5PScwLjQyJy8+PGNpcmNsZSBjeD0nMTkuOCcgY3k9JzEzNS41JyByPScwLjUxJyBmaWxsPScjYWViMmFiJyBmaWxsLW9wYWNpdHk9JzAuMzInLz48Y2lyY2xlIGN4PScxNjEuNScgY3k9JzExMi41JyByPScwLjk3JyBmaWxsPScjYjdiYmI0JyBmaWxsLW9wYWNpdHk9JzAuNDMnLz48Y2lyY2xlIGN4PSc5LjcnIGN5PSc4NS45JyByPScwLjU2JyBmaWxsPScjYzBjNGJkJyBmaWxsLW9wYWNpdHk9JzAuNTUnLz48Y2lyY2xlIGN4PSc1OC42JyBjeT0nMTY2LjgnIHI9JzEuNDYnIGZpbGw9JyNjMGM0YmQnIGZpbGwtb3BhY2l0eT0nMC41OCcvPjxjaXJjbGUgY3g9JzAuNicgY3k9JzE2NS41JyByPScxLjQ0JyBmaWxsPScjYjdiYmI0JyBmaWxsLW9wYWNpdHk9JzAuNTgnLz48Y2lyY2xlIGN4PScxNjIuNCcgY3k9JzIwLjUnIHI9JzAuNzInIGZpbGw9JyNjMGM0YmQnIGZpbGwtb3BhY2l0eT0nMC41MycvPjxjaXJjbGUgY3g9JzIuOScgY3k9Jzg1LjQnIHI9JzEuMDUnIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC40MycvPjxjaXJjbGUgY3g9JzYzLjInIGN5PScyLjYnIHI9JzEuMzknIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC4zMScvPjxjaXJjbGUgY3g9JzQ0LjknIGN5PSc0Mi44JyByPScxLjM5JyBmaWxsPScjYzBjNGJkJyBmaWxsLW9wYWNpdHk9JzAuMzEnLz48Y2lyY2xlIGN4PSc0Mi4wJyBjeT0nNjIuNicgcj0nMC42OCcgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjM3Jy8+PGNpcmNsZSBjeD0nMTEwLjknIGN5PScxNS45JyByPScxLjI1JyBmaWxsPScjYWViMmFiJyBmaWxsLW9wYWNpdHk9JzAuNDEnLz48Y2lyY2xlIGN4PScxMDIuOScgY3k9JzExLjYnIHI9JzAuNzcnIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC40OScvPjxjaXJjbGUgY3g9JzI1LjcnIGN5PScxNDcuNicgcj0nMS4xMycgZmlsbD0nI2FlYjJhYicgZmlsbC1vcGFjaXR5PScwLjQ4Jy8+PGNpcmNsZSBjeD0nMTMuMCcgY3k9JzcyLjQnIHI9JzAuNzMnIGZpbGw9JyNiN2JiYjQnIGZpbGwtb3BhY2l0eT0nMC41OCcvPjxjaXJjbGUgY3g9JzI5LjQnIGN5PScxOC4zJyByPScxLjQ2JyBmaWxsPScjYjdiYmI0JyBmaWxsLW9wYWNpdHk9JzAuMzknLz48Y2lyY2xlIGN4PSc2Mi4zJyBjeT0nMTEuOCcgcj0nMS4xMycgZmlsbD0nI2MwYzRiZCcgZmlsbC1vcGFjaXR5PScwLjQ0Jy8+PGNpcmNsZSBjeD0nMTQ4LjUnIGN5PScxMDguNicgcj0nMC45NScgZmlsbD0nI2NmZDNjYycgZmlsbC1vcGFjaXR5PScwLjQ0Jy8+PGNpcmNsZSBjeD0nMTI0LjEnIGN5PScxNjAuNicgcj0nMS4zJyBmaWxsPScjYzBjNGJkJyBmaWxsLW9wYWNpdHk9JzAuNCcvPjxjaXJjbGUgY3g9JzIwLjMnIGN5PSc4MC45JyByPScxLjM2JyBmaWxsPScjYjdiYmI0JyBmaWxsLW9wYWNpdHk9JzAuNTMnLz48Y2lyY2xlIGN4PSc3NC42JyBjeT0nMTA2LjcnIHI9JzEuMCcgZmlsbD0nI2NmZDNjYycgZmlsbC1vcGFjaXR5PScwLjUxJy8+PGNpcmNsZSBjeD0nNjguMycgY3k9JzExOS40JyByPScwLjk4JyBmaWxsPScjYWViMmFiJyBmaWxsLW9wYWNpdHk9JzAuNScvPjxjaXJjbGUgY3g9JzExNC41JyBjeT0nNTkuNycgcj0nMC41MycgZmlsbD0nI2NmZDNjYycgZmlsbC1vcGFjaXR5PScwLjUxJy8+PGNpcmNsZSBjeD0nMTAuOCcgY3k9JzM5LjAnIHI9JzAuNjknIGZpbGw9JyNiN2JiYjQnIGZpbGwtb3BhY2l0eT0nMC40MScvPjxjaXJjbGUgY3g9JzE0OC45JyBjeT0nMTE2LjgnIHI9JzAuNzUnIGZpbGw9JyNiN2JiYjQnIGZpbGwtb3BhY2l0eT0nMC41MycvPjxjaXJjbGUgY3g9JzExNC4wJyBjeT0nMTI4LjUnIHI9JzEuMCcgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjUxJy8+PGNpcmNsZSBjeD0nMTE5LjYnIGN5PScxNzkuNCcgcj0nMC41NScgZmlsbD0nI2MwYzRiZCcgZmlsbC1vcGFjaXR5PScwLjM4Jy8+PGNpcmNsZSBjeD0nMTE2LjInIGN5PSc3Ny40JyByPScxLjUnIGZpbGw9JyNiN2JiYjQnIGZpbGwtb3BhY2l0eT0nMC41OCcvPjxjaXJjbGUgY3g9JzE0MS4zJyBjeT0nOTIuOScgcj0nMC45MycgZmlsbD0nI2QyZDZjZicgZmlsbC1vcGFjaXR5PScwLjQ3Jy8+PGNpcmNsZSBjeD0nNzIuMycgY3k9JzgwLjUnIHI9JzAuOTcnIGZpbGw9JyNhZWIyYWInIGZpbGwtb3BhY2l0eT0nMC41OScvPjxjaXJjbGUgY3g9JzYuNCcgY3k9JzE3Ni42JyByPScwLjgzJyBmaWxsPScjYjdiYmI0JyBmaWxsLW9wYWNpdHk9JzAuNTUnLz48Y2lyY2xlIGN4PSczMS41JyBjeT0nMTczLjQnIHI9JzEuMjgnIGZpbGw9JyNiN2JiYjQnIGZpbGwtb3BhY2l0eT0nMC41MicvPjxjaXJjbGUgY3g9JzQuMScgY3k9JzcwLjYnIHI9JzEuMDknIGZpbGw9JyNhZWIyYWInIGZpbGwtb3BhY2l0eT0nMC41MicvPjxjaXJjbGUgY3g9JzEzOC45JyBjeT0nMTUzLjcnIHI9JzEuMTInIGZpbGw9JyNhZWIyYWInIGZpbGwtb3BhY2l0eT0nMC42MicvPjxjaXJjbGUgY3g9JzEzOS4yJyBjeT0nOTQuNicgcj0nMS4yOCcgZmlsbD0nI2NmZDNjYycgZmlsbC1vcGFjaXR5PScwLjQ5Jy8+PGNpcmNsZSBjeD0nOTcuNicgY3k9Jzg4LjgnIHI9JzAuOTknIGZpbGw9JyNjZmQzY2MnIGZpbGwtb3BhY2l0eT0nMC40NCcvPjxjaXJjbGUgY3g9Jzc4LjknIGN5PScxMjIuMicgcj0nMS4zMycgZmlsbD0nI2QyZDZjZicgZmlsbC1vcGFjaXR5PScwLjM1Jy8+PGNpcmNsZSBjeD0nMTAyLjQnIGN5PSczLjAnIHI9JzEuMTInIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC41OScvPjxjaXJjbGUgY3g9JzQ3LjMnIGN5PSc4LjgnIHI9JzEuMTknIGZpbGw9JyNhZWIyYWInIGZpbGwtb3BhY2l0eT0nMC4zJy8+PGNpcmNsZSBjeD0nMTAzLjInIGN5PSc0My44JyByPScxLjI4JyBmaWxsPScjY2ZkM2NjJyBmaWxsLW9wYWNpdHk9JzAuMycvPjxjaXJjbGUgY3g9Jzg0LjEnIGN5PScxMTguMCcgcj0nMS4wOCcgZmlsbD0nI2FlYjJhYicgZmlsbC1vcGFjaXR5PScwLjQ2Jy8+PGNpcmNsZSBjeD0nOTMuNicgY3k9JzU4LjMnIHI9JzEuMjInIGZpbGw9JyNjZmQzY2MnIGZpbGwtb3BhY2l0eT0nMC42MScvPjxjaXJjbGUgY3g9JzEzNi45JyBjeT0nMTQwLjUnIHI9JzAuOTYnIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC4zNicvPjxjaXJjbGUgY3g9JzEyOC4xJyBjeT0nNzEuOScgcj0nMS4wOScgZmlsbD0nI2FlYjJhYicgZmlsbC1vcGFjaXR5PScwLjM5Jy8+PGNpcmNsZSBjeD0nMTYwLjgnIGN5PScxMTcuOCcgcj0nMC42MycgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjQ3Jy8+PGNpcmNsZSBjeD0nMjIuNycgY3k9JzM1LjMnIHI9JzAuNzgnIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC41Jy8+PGNpcmNsZSBjeD0nMTU3LjInIGN5PSc3LjcnIHI9JzEuMDInIGZpbGw9JyNiN2JiYjQnIGZpbGwtb3BhY2l0eT0nMC4zNScvPjxjaXJjbGUgY3g9JzM2LjcnIGN5PScxMzcuMycgcj0nMS4xOScgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjQ5Jy8+PGNpcmNsZSBjeD0nNzkuOScgY3k9JzE2Mi45JyByPScwLjYxJyBmaWxsPScjYWViMmFiJyBmaWxsLW9wYWNpdHk9JzAuNScvPjxjaXJjbGUgY3g9JzE0NC40JyBjeT0nMy4yJyByPScwLjg2JyBmaWxsPScjYzBjNGJkJyBmaWxsLW9wYWNpdHk9JzAuNDcnLz48Y2lyY2xlIGN4PSc3Ny4yJyBjeT0nMTMwLjQnIHI9JzEuMTQnIGZpbGw9JyNiN2JiYjQnIGZpbGwtb3BhY2l0eT0nMC41Jy8+PGNpcmNsZSBjeD0nMjEuNCcgY3k9JzQzLjEnIHI9JzEuMzknIGZpbGw9JyNiN2JiYjQnIGZpbGwtb3BhY2l0eT0nMC41MScvPjxjaXJjbGUgY3g9JzE1OC42JyBjeT0nNDQuNScgcj0nMC43MicgZmlsbD0nI2NmZDNjYycgZmlsbC1vcGFjaXR5PScwLjUnLz48Y2lyY2xlIGN4PScxNC44JyBjeT0nNTIuNScgcj0nMC45MicgZmlsbD0nI2NmZDNjYycgZmlsbC1vcGFjaXR5PScwLjQ4Jy8+PGNpcmNsZSBjeD0nODUuMCcgY3k9JzE0MC4yJyByPScxLjM3JyBmaWxsPScjY2ZkM2NjJyBmaWxsLW9wYWNpdHk9JzAuNDQnLz48Y2lyY2xlIGN4PScxMTMuOCcgY3k9JzIuMycgcj0nMS4xOScgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjQ3Jy8+PGNpcmNsZSBjeD0nMTUxLjgnIGN5PScxMjAuOScgcj0nMS4xOScgZmlsbD0nI2MwYzRiZCcgZmlsbC1vcGFjaXR5PScwLjYxJy8+PGNpcmNsZSBjeD0nMzMuNScgY3k9JzEzMC4yJyByPScwLjYnIGZpbGw9JyNkMmQ2Y2YnIGZpbGwtb3BhY2l0eT0nMC40MScvPjxjaXJjbGUgY3g9JzE3OS45JyBjeT0nOS45JyByPScxLjQ5JyBmaWxsPScjY2ZkM2NjJyBmaWxsLW9wYWNpdHk9JzAuNTknLz48Y2lyY2xlIGN4PSc4OS4zJyBjeT0nMTAzLjAnIHI9JzAuODgnIGZpbGw9JyNjZmQzY2MnIGZpbGwtb3BhY2l0eT0nMC4zMicvPjxjaXJjbGUgY3g9JzIxLjUnIGN5PScxMjcuNScgcj0nMS4zNicgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjU5Jy8+PGNpcmNsZSBjeD0nMTMuMycgY3k9JzE2OC44JyByPScxLjM1JyBmaWxsPScjZDJkNmNmJyBmaWxsLW9wYWNpdHk9JzAuNDUnLz48Y2lyY2xlIGN4PSc3OS40JyBjeT0nOTkuMycgcj0nMC45OCcgZmlsbD0nI2FlYjJhYicgZmlsbC1vcGFjaXR5PScwLjU2Jy8+PGNpcmNsZSBjeD0nOTguMycgY3k9Jzg1LjUnIHI9JzEuMicgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjU5Jy8+PGNpcmNsZSBjeD0nMTA0LjQnIGN5PScxMTcuNCcgcj0nMC45NScgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjUzJy8+PGNpcmNsZSBjeD0nNjYuOScgY3k9JzE0Mi43JyByPScwLjYnIGZpbGw9JyNjMGM0YmQnIGZpbGwtb3BhY2l0eT0nMC40MycvPjxjaXJjbGUgY3g9JzI5LjEnIGN5PScxMDkuMCcgcj0nMC45NycgZmlsbD0nI2QyZDZjZicgZmlsbC1vcGFjaXR5PScwLjQyJy8+PGNpcmNsZSBjeD0nMTI2LjEnIGN5PSc2Ny41JyByPScxLjI2JyBmaWxsPScjZDJkNmNmJyBmaWxsLW9wYWNpdHk9JzAuNDknLz48Y2lyY2xlIGN4PSc2OC41JyBjeT0nMTIxLjknIHI9JzAuODMnIGZpbGw9JyNiN2JiYjQnIGZpbGwtb3BhY2l0eT0nMC42MScvPjxjaXJjbGUgY3g9Jzc1LjgnIGN5PSczNC4yJyByPScxLjQzJyBmaWxsPScjYzBjNGJkJyBmaWxsLW9wYWNpdHk9JzAuNTgnLz48Y2lyY2xlIGN4PSc1My43JyBjeT0nNzIuMycgcj0nMS4wNScgZmlsbD0nI2QyZDZjZicgZmlsbC1vcGFjaXR5PScwLjQzJy8+PGNpcmNsZSBjeD0nODAuNScgY3k9JzQuOCcgcj0nMC42NicgZmlsbD0nI2I3YmJiNCcgZmlsbC1vcGFjaXR5PScwLjUxJy8+PGNpcmNsZSBjeD0nNTkuNCcgY3k9JzM3LjcnIHI9JzEuMjgnIGZpbGw9JyNjMGM0YmQnIGZpbGwtb3BhY2l0eT0nMC41MicvPjxjaXJjbGUgY3g9JzQyLjMnIGN5PScyMy44JyByPScwLjcyJyBmaWxsPScjY2ZkM2NjJyBmaWxsLW9wYWNpdHk9JzAuNTUnLz48Y2lyY2xlIGN4PScxNjEuMScgY3k9JzE5LjcnIHI9JzEuMScgZmlsbD0nI2MwYzRiZCcgZmlsbC1vcGFjaXR5PScwLjQ3Jy8+PC9zdmc+&quot;) 0 0 / 180px 180px repeat, linear-gradient(180deg, #cbd0c8 0px, #c6cac3 320px, #c3c7c0 100%);color:#12150f">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -893,7 +995,7 @@
           <p class="g-geom">radius 4px · 1px rule</p>
           <p class="g-type">Chakra Petch · Archivo · IBM Plex Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">industrial</span><span class="g-tag">hazard</span><span class="g-tag">technical</span></div>
+        <div class="g-meta"><span class="g-tag">dashboard</span><span class="g-tag">docs</span></div>
         <div class="g-links">
           <a class="primary" href="kits/radioactive/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -902,7 +1004,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light retro anime shoujo celestial pastel">
+    <article class="g-card" data-tags="light 1990s dreamy soft nostalgic editorial marketing"
+      data-tone="light"
+      data-era="1990s"
+      data-mood="dreamy soft nostalgic"
+      data-use="editorial marketing">
       <div class="g-preview" style="background:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScxNjAnIGhlaWdodD0nMTYwJyB2aWV3Qm94PScwIDAgMTYwIDE2MCc+PHBhdGggZD0nTTI4IDI3IFEyOS4xMiAzMi44OCAzNSAzNCBRMjkuMTIgMzUuMTIgMjggNDEgUTI2Ljg4IDM1LjEyIDIxIDM0IFEyNi44OCAzMi44OCAyOCAyNyBaJyBmaWxsPScjMWUyNzQ5JyBmaWxsLW9wYWNpdHk9JzAuMDgnLz48cGF0aCBkPSdNMTE4IDQ2LjUgUTExOC44OCA1MS4xMiAxMjMuNSA1MiBRMTE4Ljg4IDUyLjg4IDExOCA1Ny41IFExMTcuMTIgNTIuODggMTEyLjUgNTIgUTExNy4xMiA1MS4xMiAxMTggNDYuNSBaJyBmaWxsPScjMWUyNzQ5JyBmaWxsLW9wYWNpdHk9JzAuMDgnLz48cGF0aCBkPSdNNzQgOTAgUTc0Ljk2IDk1LjA0IDgwIDk2IFE3NC45NiA5Ni45NiA3NCAxMDIgUTczLjA0IDk2Ljk2IDY4IDk2IFE3My4wNCA5NS4wNCA3NCA5MCBaJyBmaWxsPScjMWUyNzQ5JyBmaWxsLW9wYWNpdHk9JzAuMDgnLz48cGF0aCBkPSdNOTYgMTMgUTk2LjggMTcuMiAxMDEgMTggUTk2LjggMTguOCA5NiAyMyBROTUuMiAxOC44IDkxIDE4IFE5NS4yIDE3LjIgOTYgMTMgWicgZmlsbD0nIzFlMjc0OScgZmlsbC1vcGFjaXR5PScwLjA4Jy8+PHBhdGggZD0nTTEzMiAxMTUuNSBRMTMyLjcyIDExOS4yOCAxMzYuNSAxMjAgUTEzMi43MiAxMjAuNzIgMTMyIDEyNC41IFExMzEuMjggMTIwLjcyIDEyNy41IDEyMCBRMTMxLjI4IDExOS4yOCAxMzIgMTE1LjUgWicgZmlsbD0nIzFlMjc0OScgZmlsbC1vcGFjaXR5PScwLjA4Jy8+PHBhdGggZD0nTTE0MCAxMTQuNSBRMTQwLjg4IDExOS4xMiAxNDUuNSAxMjAgUTE0MC44OCAxMjAuODggMTQwIDEyNS41IFExMzkuMTIgMTIwLjg4IDEzNC41IDEyMCBRMTM5LjEyIDExOS4xMiAxNDAgMTE0LjUgWicgZmlsbD0nI2E4N2QyYScgZmlsbC1vcGFjaXR5PScwLjExJy8+PHBhdGggZD0nTTQ2IDEyMy41IFE0Ni43MiAxMjcuMjggNTAuNSAxMjggUTQ2LjcyIDEyOC43MiA0NiAxMzIuNSBRNDUuMjggMTI4LjcyIDQxLjUgMTI4IFE0NS4yOCAxMjcuMjggNDYgMTIzLjUgWicgZmlsbD0nI2E4N2QyYScgZmlsbC1vcGFjaXR5PScwLjExJy8+PHBhdGggZD0nTTE1NiA3MC40IFExNTYuNTc2IDczLjQyNCAxNTkuNiA3NCBRMTU2LjU3NiA3NC41NzYgMTU2IDc3LjYgUTE1NS40MjQgNzQuNTc2IDE1Mi40IDc0IFExNTUuNDI0IDczLjQyNCAxNTYgNzAuNCBaJyBmaWxsPScjYTg3ZDJhJyBmaWxsLW9wYWNpdHk9JzAuMTEnLz48Y2lyY2xlIGN4PSc2MCcgY3k9JzI0JyByPScxLjQnIGZpbGw9JyMxZTI3NDknIGZpbGwtb3BhY2l0eT0nMC4wOCcvPjxjaXJjbGUgY3g9JzE1MCcgY3k9JzMwJyByPScxLjMnIGZpbGw9JyMxZTI3NDknIGZpbGwtb3BhY2l0eT0nMC4wOCcvPjxjaXJjbGUgY3g9JzEyJyBjeT0nODgnIHI9JzEuNCcgZmlsbD0nIzFlMjc0OScgZmlsbC1vcGFjaXR5PScwLjA4Jy8+PGNpcmNsZSBjeD0nOTYnIGN5PSc2Micgcj0nMS4zJyBmaWxsPScjMWUyNzQ5JyBmaWxsLW9wYWNpdHk9JzAuMDgnLz48Y2lyY2xlIGN4PScxMzInIGN5PScxNTAnIHI9JzEuNCcgZmlsbD0nIzFlMjc0OScgZmlsbC1vcGFjaXR5PScwLjA4Jy8+PGNpcmNsZSBjeD0nMjAnIGN5PScxNTAnIHI9JzEuMycgZmlsbD0nIzFlMjc0OScgZmlsbC1vcGFjaXR5PScwLjA4Jy8+PGNpcmNsZSBjeD0nNzAnIGN5PScxNDAnIHI9JzEuMycgZmlsbD0nIzFlMjc0OScgZmlsbC1vcGFjaXR5PScwLjA4Jy8+PGNpcmNsZSBjeD0nMTcwJyBjeT0nMTEwJyByPScxLjMnIGZpbGw9JyMxZTI3NDknIGZpbGwtb3BhY2l0eT0nMC4wOCcvPjxjaXJjbGUgY3g9JzQwJyBjeT0nNjAnIHI9JzEuMicgZmlsbD0nIzFlMjc0OScgZmlsbC1vcGFjaXR5PScwLjA4Jy8+PGNpcmNsZSBjeD0nMTA0JyBjeT0nMTMwJyByPScxLjUnIGZpbGw9JyNhODdkMmEnIGZpbGwtb3BhY2l0eT0nMC4xMScvPjwvc3ZnPg==&quot;) 0 0 / 160px 160px repeat, linear-gradient(180deg, #eef4fb 0px, #f6eefc 340px, #fdf3f2 720px, #fdf8f1 1200px, #fdf7ee 100%);color:#1e2749">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -922,7 +1028,7 @@
           <p class="g-geom">radius 9px · 2px rule</p>
           <p class="g-type">Shippori Mincho · Nunito Sans · IBM Plex Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">retro</span><span class="g-tag">anime</span><span class="g-tag">shoujo</span></div>
+        <div class="g-meta"><span class="g-tag">1990s</span><span class="g-tag">editorial</span><span class="g-tag">marketing</span></div>
         <div class="g-links">
           <a class="primary" href="kits/retro-anime/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -931,7 +1037,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark retro poster noir print cinematic">
+    <article class="g-card" data-tags="dark 1970s bold nostalgic calm editorial portfolio"
+      data-tone="dark"
+      data-era="1970s"
+      data-mood="bold nostalgic calm"
+      data-use="editorial portfolio">
       <div class="g-preview" style="background:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScxNCcgaGVpZ2h0PScxNCcgdmlld0JveD0nMCAwIDE0IDE0Jz48ZyBmaWxsPScjMDgwNzA2JyBmaWxsLW9wYWNpdHk9JzAuNjAnPjxjaXJjbGUgY3g9JzMuNScgY3k9JzMuNScgcj0nMi4wJy8+PGNpcmNsZSBjeD0nMTAuNScgY3k9JzEwLjUnIHI9JzIuMCcvPjxjaXJjbGUgY3g9JzMuNScgY3k9JzEwLjUnIHI9JzEuNCcvPjxjaXJjbGUgY3g9JzEwLjUnIGN5PSczLjUnIHI9JzEuNCcvPjwvZz48L3N2Zz4=&quot;) 0 0 / 14px 14px repeat, url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScxNDAnIGhlaWdodD0nMTQwJz48ZmlsdGVyIGlkPSdnJyB4PScwJyB5PScwJyB3aWR0aD0nMTAwJScgaGVpZ2h0PScxMDAlJz48ZmVUdXJidWxlbmNlIHR5cGU9J2ZyYWN0YWxOb2lzZScgYmFzZUZyZXF1ZW5jeT0nMS4wNScgbnVtT2N0YXZlcz0nMicgc3RpdGNoVGlsZXM9J3N0aXRjaCcgc2VlZD0nNycvPjxmZUNvbG9yTWF0cml4IHR5cGU9J21hdHJpeCcgdmFsdWVzPScwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwLjg1IDAgMCAtMC4zMiAwJy8+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9JzE0MCcgaGVpZ2h0PScxNDAnIGZpbHRlcj0ndXJsKCNnKScvPjwvc3ZnPg==&quot;) 0 0 / 140px 140px repeat, linear-gradient(180deg, #221e1a 0px, #1a1714 360px, #121110 100%);color:#ece4d6">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -951,7 +1061,7 @@
           <p class="g-geom">radius 4px · 1px rule</p>
           <p class="g-type">Barlow Condensed · Barlow · Courier Prime</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">retro</span><span class="g-tag">poster</span><span class="g-tag">noir</span></div>
+        <div class="g-meta"><span class="g-tag">1970s</span><span class="g-tag">editorial</span><span class="g-tag">portfolio</span></div>
         <div class="g-links">
           <a class="primary" href="kits/space-noir/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -960,7 +1070,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark iridescent prismatic futuristic chrome glow">
+    <article class="g-card" data-tags="dark future loud dreamy cool marketing presentation"
+      data-tone="dark"
+      data-era="future"
+      data-mood="loud dreamy cool"
+      data-use="marketing presentation">
       <div class="g-preview" style="background:linear-gradient(155deg, #33304a 0%, #33304a 20%, #212a38 40%, #212a38 60%, #16171f 80%, #16171f 100%);color:#edeff7">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -980,7 +1094,7 @@
           <p class="g-geom">radius 7px · 1px rule</p>
           <p class="g-type">Gruppo · Space Grotesk · Space Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">iridescent</span><span class="g-tag">prismatic</span><span class="g-tag">futuristic</span></div>
+        <div class="g-meta"><span class="g-tag">future</span><span class="g-tag">marketing</span><span class="g-tag">presentation</span></div>
         <div class="g-links">
           <a class="primary" href="kits/holographic/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -989,7 +1103,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light mission-control engineering console telemetry checklist">
+    <article class="g-card" data-tags="light 1970s precise technical calm docs dashboard"
+      data-tone="light"
+      data-era="1970s"
+      data-mood="precise technical calm"
+      data-use="docs dashboard">
       <div class="g-preview" style="background:linear-gradient(180deg, rgba(18, 83, 159, .34) 0px, rgba(18, 83, 159, .34) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) calc(100% - 1px), rgba(18, 83, 159, .34) calc(100% - 1px), rgba(18, 83, 159, .34) 100%) 14px 14px / calc(100% - 28px) calc(100% - 28px) no-repeat, linear-gradient(90deg, rgba(18, 83, 159, .34) 0px, rgba(18, 83, 159, .34) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) calc(100% - 1px), rgba(18, 83, 159, .34) calc(100% - 1px), rgba(18, 83, 159, .34) 100%) 14px 14px / calc(100% - 28px) calc(100% - 28px) no-repeat, repeating-linear-gradient(90deg, rgba(18, 83, 159, .075) 0px, rgba(18, 83, 159, .075) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 48px), repeating-linear-gradient(180deg, rgba(18, 83, 159, .075) 0px, rgba(18, 83, 159, .075) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 48px), repeating-linear-gradient(90deg, rgba(18, 83, 159, .04) 0px, rgba(18, 83, 159, .04) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 8px), repeating-linear-gradient(180deg, rgba(18, 83, 159, .04) 0px, rgba(18, 83, 159, .04) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 8px), linear-gradient(180deg, #fbfcfe 0px, #fbfcfe 780px, #f2f6fb 780px, #f2f6fb 100%);color:#0d1b2a">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -1009,7 +1127,7 @@
           <p class="g-geom">radius 3px · 1px rule</p>
           <p class="g-type">Big Shoulders Display · IBM Plex Sans · Overpass Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">mission-control</span><span class="g-tag">engineering</span><span class="g-tag">console</span></div>
+        <div class="g-meta"><span class="g-tag">1970s</span><span class="g-tag">docs</span><span class="g-tag">dashboard</span></div>
         <div class="g-links">
           <a class="primary" href="kits/space-program/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -1018,7 +1136,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light mineral dusty hard-shadow technical aerospace">
+    <article class="g-card" data-tags="light 1970s precise technical calm docs dashboard"
+      data-tone="light"
+      data-era="1970s"
+      data-mood="precise technical calm"
+      data-use="docs dashboard">
       <div class="g-preview" style="background:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc0OCcgaGVpZ2h0PSc0OCcgdmlld0JveD0nMCAwIDQ4IDQ4Jz48cGF0aCBkPSdNMzUuMSAzOS42TDM1LjMgMzYuNEwzOC4xIDM2LjhMMzguMyAzOC44ek0xNC4zIDM5LjJMMTAuMyA0MC4xTDEwIDM2LjJMMTMuMSAzNS44ek0zNC45IDQwLjNMMzAuNSAzOC42TDMxLjQgMzQuN0wzNC45IDM2LjV6TTMxLjUgMzMuNkwzNi4yIDMzLjRMMzUuOCAzOC4zTDMyLjEgMzcuOHpNMzkuNiA0MS43TDQwIDM3LjFMNDQuMSAzNy40TDQzLjUgNDEuOXpNMjAuOCAxOEwxNi44IDE3LjFMMTguNCAxMy42TDIxLjYgMTQuMXpNMjYuMSA0MS4xTDI1LjkgNDUuMkwyMi44IDQ0LjhMMjIuOCA0Mi4xek0xNC41IDM0LjZMMTQuMiAzMC40TDE3LjYgMzBMMTguMiAzMy43ek0zMSA0My4xTDI5LjYgNDAuMkwzMi4yIDM5TDMzLjQgNDAuOXpNMTIuNyAxNS44TDE0LjIgMTlMMTEuNSAyMC40TDEwLjMgMTcuN3pNMzguMiAzMi44TDM5LjkgMzUuM0wzOC4yIDM3LjNMMzUuOSAzNC45ek0yMS44IDMuOUwyNiA1LjJMMjQuOSA5LjJMMjEuMSA4LjF6TTI2LjggMzAuNUwyNC41IDI5LjRMMjUuOSAyNy4xTDI3LjcgMjguNnpNMTguNSA1LjVMMTkuMyA3LjdMMTcgOC44TDE2IDYuNHpNMzcuMyAyMC40TDM0LjMgMTkuMkwzNS44IDE2LjdMMzguMSAxNy41ek03LjUgMTAuOEw5LjkgMTUuMkw2LjMgMTdMNC45IDEzLjR6JyBmaWxsPScjMjQxZjE4JyBmaWxsLW9wYWNpdHk9JzAuMDcnLz48cGF0aCBkPSdNMzQuMSAzOC42TDM0LjMgMzUuNEwzNy4xIDM1LjhMMzcuMyAzNy44ek0xMy4zIDM4LjJMOS4zIDM5LjFMOSAzNS4yTDEyLjEgMzQuOHpNMzMuOSAzOS4zTDI5LjUgMzcuNkwzMC40IDMzLjdMMzMuOSAzNS41ek0zMC41IDMyLjZMMzUuMiAzMi40TDM0LjggMzcuM0wzMS4xIDM2Ljh6TTM4LjYgNDAuN0wzOSAzNi4xTDQzLjEgMzYuNEw0Mi41IDQwLjl6TTE5LjggMTdMMTUuOCAxNi4xTDE3LjQgMTIuNkwyMC42IDEzLjF6TTI1LjEgNDAuMUwyNC45IDQ0LjJMMjEuOCA0My44TDIxLjggNDEuMXpNMTMuNSAzMy42TDEzLjIgMjkuNEwxNi42IDI5TDE3LjIgMzIuN3pNMzAgNDIuMUwyOC42IDM5LjJMMzEuMiAzOEwzMi40IDM5Ljl6TTExLjcgMTQuOEwxMy4yIDE4TDEwLjUgMTkuNEw5LjMgMTYuN3pNMzcuMiAzMS44TDM4LjkgMzQuM0wzNy4yIDM2LjNMMzQuOSAzMy45ek0yMC44IDIuOUwyNSA0LjJMMjMuOSA4LjJMMjAuMSA3LjF6TTI1LjggMjkuNUwyMy41IDI4LjRMMjQuOSAyNi4xTDI2LjcgMjcuNnpNMTcuNSA0LjVMMTguMyA2LjdMMTYgNy44TDE1IDUuNHpNMzYuMyAxOS40TDMzLjMgMTguMkwzNC44IDE1LjdMMzcuMSAxNi41ek02LjUgOS44TDguOSAxNC4yTDUuMyAxNkwzLjkgMTIuNHonIGZpbGw9JyNmYmY5ZjInIGZpbGwtb3BhY2l0eT0nMC41Jy8+PHBhdGggZD0nTTM0LjEgMzguNkwzNC4zIDM1LjRMMzUuNiAzNi45ek0xMy4zIDM4LjJMOS4zIDM5LjFMMTAuOSAzNi44ek0zMy45IDM5LjNMMjkuNSAzNy42TDMxLjkgMzYuNXpNMzAuNSAzMi42TDM1LjIgMzIuNEwzMy4xIDM0LjZ6TTM4LjYgNDAuN0wzOSAzNi4xTDQwLjggMzguNnpNMTkuOCAxN0wxNS44IDE2LjFMMTguMyAxNC44ek0yNS4xIDQwLjFMMjQuOSA0NC4yTDIzLjYgNDIuNHpNMTMuNSAzMy42TDEzLjIgMjkuNEwxNSAzMS4yek0zMCA0Mi4xTDI4LjYgMzkuMkwzMC42IDM5Ljh6TTExLjcgMTQuOEwxMy4yIDE4TDExIDE3LjJ6TTM3LjIgMzEuOEwzOC45IDM0LjNMMzcuMiAzNHpNMjAuOCAyLjlMMjUgNC4yTDIyLjQgNS41ek0yNS44IDI5LjVMMjMuNSAyOC40TDI1LjIgMjcuOXpNMTcuNSA0LjVMMTguMyA2LjdMMTYuOCA2LjF6TTM2LjMgMTkuNEwzMy4zIDE4LjJMMzUuMiAxNy41ek02LjUgOS44TDguOSAxNC4yTDYuNCAxM3onIGZpbGw9JyNmZmZkZjUnIGZpbGwtb3BhY2l0eT0nMC44MicvPjxwYXRoIGQ9J00zNy4xIDM1LjhMMzcuMyAzNy44TDM1LjYgMzYuOXpNOSAzNS4yTDEyLjEgMzQuOEwxMC45IDM2Ljh6TTMwLjQgMzMuN0wzMy45IDM1LjVMMzEuOSAzNi41ek0zNC44IDM3LjNMMzEuMSAzNi44TDMzLjEgMzQuNnpNNDMuMSAzNi40TDQyLjUgNDAuOUw0MC44IDM4LjZ6TTE3LjQgMTIuNkwyMC42IDEzLjFMMTguMyAxNC44ek0yMS44IDQzLjhMMjEuOCA0MS4xTDIzLjYgNDIuNHpNMTYuNiAyOUwxNy4yIDMyLjdMMTUgMzEuMnpNMzEuMiAzOEwzMi40IDM5LjlMMzAuNiAzOS44ek0xMC41IDE5LjRMOS4zIDE2LjdMMTEgMTcuMnpNMzcuMiAzNi4zTDM0LjkgMzMuOUwzNy4yIDM0ek0yMy45IDguMkwyMC4xIDcuMUwyMi40IDUuNXpNMjQuOSAyNi4xTDI2LjcgMjcuNkwyNS4yIDI3Ljl6TTE2IDcuOEwxNSA1LjRMMTYuOCA2LjF6TTM0LjggMTUuN0wzNy4xIDE2LjVMMzUuMiAxNy41ek01LjMgMTZMMy45IDEyLjRMNi40IDEzeicgZmlsbD0nIzZlNjc1YScgZmlsbC1vcGFjaXR5PScwLjExJy8+PHBhdGggZD0nTTI3LjQgMTUuM2gwLjl2MC45aC0wLjl6TTE2LjQgNy4xaDEuMXYxLjFoLTEuMXpNMTQuNCAyMC42aDAuOXYwLjloLTAuOXpNMjMuNCAyOWgxLjN2MS4zaC0xLjN6TTM2LjUgMzUuMWgxLjF2MS4xaC0xLjF6TTMuNSAxNS42aDAuN3YwLjdoLTAuN3pNMC42IDMzLjhoMC45djAuOWgtMC45ek00My4xIDQxLjZoMXYxaC0xek0xNy4xIDMzLjNoMS4zdjEuM2gtMS4zek00LjUgMTYuNmgwLjl2MC45aC0wLjl6TTM1LjMgMjIuMmgxLjN2MS4zaC0xLjN6TTMyIDM3LjhoMC45djAuOWgtMC45ek05LjkgNC40aDAuOHYwLjhoLTAuOHpNMjggNi41aDAuN3YwLjdoLTAuN3pNMjcuMyAyMS45aDEuMXYxLjFoLTEuMXpNNDYuMiAzNi43aDAuOXYwLjloLTAuOXpNMzYuMSAxMy4zaDF2MWgtMXpNMTcuMiAyNy4zaDF2MWgtMXpNMTcuNCAyMC4xaDAuOXYwLjloLTAuOXpNMjkuNSA0My4zaDAuOHYwLjhoLTAuOHpNMjIuNyAzNC42aDF2MWgtMXpNMjUuNiAxNy45aDAuN3YwLjdoLTAuN3pNMTQgMTAuM2gwLjl2MC45aC0wLjl6TTMyLjkgMTMuN2gxdjFoLTF6TTMuNCAyOWgxLjF2MS4xaC0xLjF6TTI0IDIxLjdoMC45djAuOWgtMC45ek0xOS4yIDM3LjloMC45djAuOWgtMC45ek0zNS4yIDI1LjhoMC43djAuN2gtMC43ek0yNy42IDQuNWgwLjl2MC45aC0wLjl6TTE0LjIgMTIuNmgwLjh2MC44aC0wLjh6TTI4LjggMTZoMXYxaC0xek0xNS40IDQzLjRoMS4zdjEuM2gtMS4zek0yMS40IDI3LjVoMS4xdjEuMWgtMS4xek0zOC40IDMzLjNoMS4zdjEuM2gtMS4zek0xOS45IDMxLjVoMS4xdjEuMWgtMS4xek04IDExLjNoMC43djAuN2gtMC43ek0zMC44IDIwLjdoMC44djAuOGgtMC44ek0yNyA1LjVoMC44djAuOGgtMC44ek0yNSA4LjRoMC44djAuOGgtMC44ek0zNC40IDE3LjhoMS4xdjEuMWgtMS4xek0zMy40IDIwLjZoMC45djAuOWgtMC45ek0xNS41IDEyLjVoMC43djAuN2gtMC43ek00MS43IDM1LjFoMC44djAuOGgtMC44ek0zNi4yIDAuOGgxLjN2MS4zaC0xLjN6TTQyIDQxLjRoMXYxaC0xek0yMy42IDRoMC45djAuOWgtMC45ek0xOC4zIDE2LjVoMS4zdjEuM2gtMS4zek0xOS4zIDE4LjVoMC45djAuOWgtMC45ek0yNC4xIDQxLjJoMC43djAuN2gtMC43ek0xNC40IDQyLjloMXYxaC0xek0yNC42IDM0LjloMC44djAuOGgtMC44ek02IDEyLjJoMS4xdjEuMWgtMS4xek0xMi41IDQzLjVoMC43djAuN2gtMC43ek0xMi41IDEyLjRoMC43djAuN2gtMC43ek0zMi4yIDEwLjloMS4xdjEuMWgtMS4xek0xMC43IDQzaDAuOXYwLjloLTAuOXpNNDMgMjAuNWgwLjl2MC45aC0wLjl6TTM2LjYgMzcuOGgxLjN2MS4zaC0xLjN6TTQ0LjEgMjQuOGgwLjl2MC45aC0wLjl6TTI0LjIgMTJoMC43djAuN2gtMC43ek00NC43IDQzLjZoMS4xdjEuMWgtMS4xek05LjggOS45aDEuM3YxLjNoLTEuM3pNOC42IDM2LjloMS4xdjEuMWgtMS4xek0zNC45IDM0LjNoMXYxaC0xek0xNiA0MGgxdjFoLTF6TTMxLjEgMjcuMWgxLjF2MS4xaC0xLjF6TTMyIDI0LjNoMS4zdjEuM2gtMS4zek0yLjIgNi42aDF2MWgtMXpNMzAuNyA1LjFoMXYxaC0xek00Mi42IDMxLjRoMXYxaC0xek0xMy41IDE4LjZoMS4zdjEuM2gtMS4zek03LjkgNy44aDAuOXYwLjloLTAuOXpNMjUuOCAyOC4yaDF2MWgtMXpNNSAyNy42aDAuOXYwLjloLTAuOXpNMC4zIDQ1LjloMC45djAuOWgtMC45ek0yNC44IDE1aDF2MWgtMXpNMjguOCAzNC44aDAuOHYwLjhoLTAuOHpNMzUgMzYuOGgwLjd2MC43aC0wLjd6TTQ0LjcgMC4yaDF2MWgtMXpNMzYuNiAzLjNoMS4xdjEuMWgtMS4xek0xNS43IDEzLjNoMC44djAuOGgtMC44ek0xMy42IDIwaDAuN3YwLjdoLTAuN3pNMTQuNyAyMWgwLjd2MC43aC0wLjd6TTI2LjYgMi4xaDAuOHYwLjhoLTAuOHpNMjIuOSAyMS44aDAuOHYwLjhoLTAuOHpNMjUuNCAzN2gwLjh2MC44aC0wLjh6TTI5LjEgMzEuMWgxdjFoLTF6TTI2LjcgMS4xaDAuOXYwLjloLTAuOXpNMTEuNyAxLjloMXYxaC0xek0zMi40IDMzaDEuM3YxLjNoLTEuM3pNMjAuNSAzOC4zaDF2MWgtMXpNNDUuNyAyMS40aDF2MWgtMXpNMTMuOSAyOWgxLjN2MS4zaC0xLjN6TTEwLjMgMjguN2gwLjl2MC45aC0wLjl6TTM4LjIgMjIuOWgwLjh2MC44aC0wLjh6TTM2LjQgMC45aDAuOXYwLjloLTAuOXpNMjIuOCAyMS45aDEuM3YxLjNoLTEuM3pNMjYuNSA5LjloMS4zdjEuM2gtMS4zek0yNC42IDI4LjloMC43djAuN2gtMC43ek0zMi40IDE5LjVoMXYxaC0xek0wLjcgMjkuOWgwLjh2MC44aC0wLjh6TTQxLjMgMzkuOGgwLjl2MC45aC0wLjl6TTI1LjggNDMuNGgwLjd2MC43aC0wLjd6TTE3LjUgNDMuMWgwLjh2MC44aC0wLjh6TTAuNiAxMC4zaDF2MWgtMXpNMjkuNCAzMy40aDAuOHYwLjhoLTAuOHpNMTMuOCAyOC40aDAuOXYwLjloLTAuOXpNMTAuNiAyMS4yaDEuM3YxLjNoLTEuM3pNMi45IDQ0LjZoMC43djAuN2gtMC43ek0zMi4zIDI1LjJoMS4zdjEuM2gtMS4zek00IDEyLjZoMC45djAuOWgtMC45ek0xNC45IDMwaDAuN3YwLjdoLTAuN3pNMTkuNSAyNy43aDAuN3YwLjdoLTAuN3pNMTIgMThoMC44djAuOGgtMC44ek0zNS4zIDM0LjNoMC45djAuOWgtMC45ek0zMy42IDI5LjRoMC45djAuOWgtMC45ek0zMi45IDI2LjdoMS4xdjEuMWgtMS4xek0zMC45IDUuNmgwLjh2MC44aC0wLjh6TTMxLjkgMzkuMmgxLjN2MS4zaC0xLjN6TTEwLjcgNC40aDAuN3YwLjdoLTAuN3pNMjEuNiAyMC43aDAuOXYwLjloLTAuOXpNNy4yIDE5LjdoMXYxaC0xek0zNi42IDQyLjNoMC45djAuOWgtMC45ek0xNC44IDI1LjloMC44djAuOGgtMC44eicgZmlsbD0nIzI0MWYxOCcgZmlsbC1vcGFjaXR5PScwLjA3Jy8+PHBhdGggZD0nTTMzLjggOC4xaDAuOHYwLjhoLTAuOHpNMzIuNSAyMC44aDAuOXYwLjloLTAuOXpNNDQuMiA2LjZoMS4zdjEuM2gtMS4zek0xMi42IDIuNmgxLjN2MS4zaC0xLjN6TTIuNyAwLjRoMC45djAuOWgtMC45ek0wLjIgNDYuMWgwLjl2MC45aC0wLjl6TTAuNSAzNC41aDAuOHYwLjhoLTAuOHpNOS45IDQuNWgxLjN2MS4zaC0xLjN6TTI0LjcgMTIuMWgwLjh2MC44aC0wLjh6TTM3LjQgMzguM2gxdjFoLTF6TTEzLjIgMjIuN2gxdjFoLTF6TTQuOSAxMC40aDEuMXYxLjFoLTEuMXpNNDYuMiAzOS41aDAuOXYwLjloLTAuOXpNNi44IDQwaDAuOXYwLjloLTAuOXpNNS4yIDI3aDEuMXYxLjFoLTEuMXpNMS4zIDkuNGgwLjh2MC44aC0wLjh6TTM0LjQgNDIuNmgwLjd2MC43aC0wLjd6TTcuMyAxNC44aDEuMXYxLjFoLTEuMXpNMTkuOSAyLjNoMC43djAuN2gtMC43ek0zOC44IDM3LjdoMC45djAuOWgtMC45ek0yOS41IDguM2gxLjN2MS4zaC0xLjN6TTIuNSAyNi44aDAuN3YwLjdoLTAuN3pNMTcuMSA5LjRoMS4zdjEuM2gtMS4zek00Mi40IDIuNmgxdjFoLTF6TTQuMSAzOS42aDAuN3YwLjdoLTAuN3pNMjYuNCAyMS4yaDAuN3YwLjdoLTAuN3pNMTIuNCAzNWgxdjFoLTF6TTI1LjggMTQuMmgwLjh2MC44aC0wLjh6TTYuNyA0NS42aDAuN3YwLjdoLTAuN3pNMy4yIDAuOGgxdjFoLTF6TTQ0LjEgNDAuOGgwLjh2MC44aC0wLjh6TTMuMyAxNi45aDAuOHYwLjhoLTAuOHpNMTcuOCAzMS4xaDAuOXYwLjloLTAuOXpNOS41IDMzLjVoMXYxaC0xek00LjUgMTkuNmgwLjh2MC44aC0wLjh6TTAuOSAzOS4xaDEuMXYxLjFoLTEuMXpNMzUuOSAyOS42aDF2MWgtMXpNMy4yIDQyLjloMC43djAuN2gtMC43ek0zNy45IDI0LjJoMS4zdjEuM2gtMS4zek0zMi43IDM1LjdoMXYxaC0xek0zMy44IDUuNmgxLjF2MS4xaC0xLjF6TTI0LjggMzAuM2gxdjFoLTF6TTM3IDI3aDAuN3YwLjdoLTAuN3pNNDEuNiA0MS45aDEuM3YxLjNoLTEuM3pNMzguMiAzLjdoMXYxaC0xek0zLjIgMjIuOGgxdjFoLTF6TTIwLjYgOS41aDF2MWgtMXpNOS45IDIxLjRoMXYxaC0xek0xMC4xIDM0LjloMC45djAuOWgtMC45ek00LjcgMzcuNWgwLjh2MC44aC0wLjh6TTE1IDIyLjNoMS4xdjEuMWgtMS4xek0zMy41IDkuMWgwLjd2MC43aC0wLjd6TTE5LjQgMTAuNGgxLjN2MS4zaC0xLjN6TTIgMjBoMC45djAuOWgtMC45ek05LjEgMjkuOWgwLjl2MC45aC0wLjl6TTQzLjIgMjUuOWgwLjd2MC43aC0wLjd6TTQzLjEgMzcuNmgxLjN2MS4zaC0xLjN6TTI4IDUuMWgxdjFoLTF6TTEwLjYgNS4xaDEuMXYxLjFoLTEuMXpNNDAuMSAzNS4xaDAuOHYwLjhoLTAuOHpNMzAuNSAzOC45aDAuOHYwLjhoLTAuOHpNOC4zIDEyLjVoMC44djAuOGgtMC44ek0zMy40IDIuNmgwLjd2MC43aC0wLjd6TTEyLjYgNDMuOWgxLjN2MS4zaC0xLjN6TTQxLjEgMzcuMmgwLjl2MC45aC0wLjl6TTI4LjcgNDUuNmgwLjl2MC45aC0wLjl6TTI1IDE4LjJoMS4xdjEuMWgtMS4xek00NC43IDUuOGgxdjFoLTF6TTQ1LjQgMzAuOWgxLjN2MS4zaC0xLjN6TTI1LjUgNi43aDAuN3YwLjdoLTAuN3pNMjYgNDIuMmgxdjFoLTF6TTQ0LjIgMzQuNGgwLjd2MC43aC0wLjd6TTE5LjcgMTQuM2gwLjd2MC43aC0wLjd6TTI3IDE4LjhoMC45djAuOWgtMC45ek0yMy4yIDE0LjVoMS4zdjEuM2gtMS4zek0xNy44IDQ0aDEuMXYxLjFoLTEuMXpNNDAuMiAxMy45aDAuOXYwLjloLTAuOXpNMzAgMjBoMS4zdjEuM2gtMS4zek0xMy45IDYuOGgxLjN2MS4zaC0xLjN6TTI2LjIgNDIuOGgwLjd2MC43aC0wLjd6TTE3LjggMjcuOWgxdjFoLTF6TTQ0LjQgMTcuOWgwLjd2MC43aC0wLjd6TTIzLjkgMTcuOGgxdjFoLTF6TTkuOSA0Ni4xaDEuM3YxLjNoLTEuM3pNMTYuNCAyNC42aDAuOXYwLjloLTAuOXpNNDUuNyAxOC40aDAuN3YwLjdoLTAuN3pNMjcuMSAzMS42aDF2MWgtMXpNMTUuNCAzMWgxLjN2MS4zaC0xLjN6TTI1LjQgMjAuMWgxLjN2MS4zaC0xLjN6TTM0LjUgMC41aDAuOXYwLjloLTAuOXpNMzYuMyAxOC4zaDEuMXYxLjFoLTEuMXpNMzAuMSAzNC41aDAuOHYwLjhoLTAuOHpNMzEuNSA0Mi45aDEuMXYxLjFoLTEuMXpNMjIuMSAzOC40aDEuM3YxLjNoLTEuM3pNNDEuNCA0Mi43aDEuMXYxLjFoLTEuMXpNMTYuNiAxLjFoMC43djAuN2gtMC43ek0yOC41IDMwLjhoMXYxaC0xek0xNy44IDIwLjZoMC44djAuOGgtMC44ek0zNS42IDYuMWgxdjFoLTF6TTAuMSAyMi42aDAuN3YwLjdoLTAuN3pNMjYuNyAxMS4zaDAuN3YwLjdoLTAuN3pNMTAuNyA2LjRoMC45djAuOWgtMC45ek0zNi40IDEwLjloMXYxaC0xek0xNy4xIDQzaDEuM3YxLjNoLTEuM3pNMjcgMTMuN2gwLjl2MC45aC0wLjl6TTI1LjYgNDEuNmgwLjd2MC43aC0wLjd6JyBmaWxsPScjZmZmZGY1JyBmaWxsLW9wYWNpdHk9JzAuMzYnLz48L3N2Zz4=&quot;) 0 0 / 48px 48px repeat, linear-gradient(180deg, #e6e2d7 0px, #ded9cd 420px, #d2ccbf 1000px);color:#1e1c17">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -1038,7 +1160,7 @@
           <p class="g-geom">radius 3px · 2px rule</p>
           <p class="g-type">Saira Condensed · Saira · Fira Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">mineral</span><span class="g-tag">dusty</span><span class="g-tag">hard-shadow</span></div>
+        <div class="g-meta"><span class="g-tag">1970s</span><span class="g-tag">docs</span><span class="g-tag">dashboard</span></div>
         <div class="g-links">
           <a class="primary" href="kits/moon-rover/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -1047,7 +1169,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark sci-fi holographic translucent luminous screen">
+    <article class="g-card" data-tags="dark future technical precise cool dashboard tool"
+      data-tone="dark"
+      data-era="future"
+      data-mood="technical precise cool"
+      data-use="dashboard tool">
       <div class="g-preview" style="background:linear-gradient(180deg, rgba(126,231,255,.05) 0%, rgba(126,231,255,0) 24%), radial-gradient(150% 110% at 50% 42%, rgba(2,4,8,0) 42%, rgba(2,4,8,.66) 100%), radial-gradient(92% 46% at 50% -8%, rgba(21,185,255,.15) 0%, rgba(21,185,255,0) 76%), url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScxMjYuMCcgaGVpZ2h0PSc3Mi43NDYxJyB2aWV3Qm94PScwIDAgMTI2LjAgNzIuNzQ2MSc+PGcgZmlsbD0nbm9uZScgc3Ryb2tlPScjN2VlN2ZmJyBzdHJva2Utb3BhY2l0eT0nMC4wNTUnIHN0cm9rZS13aWR0aD0nMS4xJz48cGF0aCBkPSdNLTg0LjAwIC00OC41MEwtNjMuMDAgLTYwLjYyTC02My4wMCAtODQuODdMLTg0LjAwIC05Ni45OUwtMTA1LjAwIC04NC44N0wtMTA1LjAwIC02MC42MlonLz48cGF0aCBkPSdNLTQyLjAwIC00OC41MEwtMjEuMDAgLTYwLjYyTC0yMS4wMCAtODQuODdMLTQyLjAwIC05Ni45OUwtNjMuMDAgLTg0Ljg3TC02My4wMCAtNjAuNjJaJy8+PHBhdGggZD0nTTAuMDAgLTQ4LjUwTDIxLjAwIC02MC42MkwyMS4wMCAtODQuODdMMC4wMCAtOTYuOTlMLTIxLjAwIC04NC44N0wtMjEuMDAgLTYwLjYyWicvPjxwYXRoIGQ9J000Mi4wMCAtNDguNTBMNjMuMDAgLTYwLjYyTDYzLjAwIC04NC44N0w0Mi4wMCAtOTYuOTlMMjEuMDAgLTg0Ljg3TDIxLjAwIC02MC42MlonLz48cGF0aCBkPSdNODQuMDAgLTQ4LjUwTDEwNS4wMCAtNjAuNjJMMTA1LjAwIC04NC44N0w4NC4wMCAtOTYuOTlMNjMuMDAgLTg0Ljg3TDYzLjAwIC02MC42MlonLz48cGF0aCBkPSdNMTI2LjAwIC00OC41MEwxNDcuMDAgLTYwLjYyTDE0Ny4wMCAtODQuODdMMTI2LjAwIC05Ni45OUwxMDUuMDAgLTg0Ljg3TDEwNS4wMCAtNjAuNjJaJy8+PHBhdGggZD0nTTE2OC4wMCAtNDguNTBMMTg5LjAwIC02MC42MkwxODkuMDAgLTg0Ljg3TDE2OC4wMCAtOTYuOTlMMTQ3LjAwIC04NC44N0wxNDcuMDAgLTYwLjYyWicvPjxwYXRoIGQ9J00tNjMuMDAgLTEyLjEyTC00Mi4wMCAtMjQuMjVMLTQyLjAwIC00OC41MEwtNjMuMDAgLTYwLjYyTC04NC4wMCAtNDguNTBMLTg0LjAwIC0yNC4yNVonLz48cGF0aCBkPSdNLTIxLjAwIC0xMi4xMkwwLjAwIC0yNC4yNUwwLjAwIC00OC41MEwtMjEuMDAgLTYwLjYyTC00Mi4wMCAtNDguNTBMLTQyLjAwIC0yNC4yNVonLz48cGF0aCBkPSdNMjEuMDAgLTEyLjEyTDQyLjAwIC0yNC4yNUw0Mi4wMCAtNDguNTBMMjEuMDAgLTYwLjYyTDAuMDAgLTQ4LjUwTDAuMDAgLTI0LjI1WicvPjxwYXRoIGQ9J002My4wMCAtMTIuMTJMODQuMDAgLTI0LjI1TDg0LjAwIC00OC41MEw2My4wMCAtNjAuNjJMNDIuMDAgLTQ4LjUwTDQyLjAwIC0yNC4yNVonLz48cGF0aCBkPSdNMTA1LjAwIC0xMi4xMkwxMjYuMDAgLTI0LjI1TDEyNi4wMCAtNDguNTBMMTA1LjAwIC02MC42Mkw4NC4wMCAtNDguNTBMODQuMDAgLTI0LjI1WicvPjxwYXRoIGQ9J00xNDcuMDAgLTEyLjEyTDE2OC4wMCAtMjQuMjVMMTY4LjAwIC00OC41MEwxNDcuMDAgLTYwLjYyTDEyNi4wMCAtNDguNTBMMTI2LjAwIC0yNC4yNVonLz48cGF0aCBkPSdNMTg5LjAwIC0xMi4xMkwyMTAuMDAgLTI0LjI1TDIxMC4wMCAtNDguNTBMMTg5LjAwIC02MC42MkwxNjguMDAgLTQ4LjUwTDE2OC4wMCAtMjQuMjVaJy8+PHBhdGggZD0nTS04NC4wMCAyNC4yNUwtNjMuMDAgMTIuMTJMLTYzLjAwIC0xMi4xMkwtODQuMDAgLTI0LjI1TC0xMDUuMDAgLTEyLjEyTC0xMDUuMDAgMTIuMTJaJy8+PHBhdGggZD0nTS00Mi4wMCAyNC4yNUwtMjEuMDAgMTIuMTJMLTIxLjAwIC0xMi4xMkwtNDIuMDAgLTI0LjI1TC02My4wMCAtMTIuMTJMLTYzLjAwIDEyLjEyWicvPjxwYXRoIGQ9J00wLjAwIDI0LjI1TDIxLjAwIDEyLjEyTDIxLjAwIC0xMi4xMkwwLjAwIC0yNC4yNUwtMjEuMDAgLTEyLjEyTC0yMS4wMCAxMi4xMlonLz48cGF0aCBkPSdNNDIuMDAgMjQuMjVMNjMuMDAgMTIuMTJMNjMuMDAgLTEyLjEyTDQyLjAwIC0yNC4yNUwyMS4wMCAtMTIuMTJMMjEuMDAgMTIuMTJaJy8+PHBhdGggZD0nTTg0LjAwIDI0LjI1TDEwNS4wMCAxMi4xMkwxMDUuMDAgLTEyLjEyTDg0LjAwIC0yNC4yNUw2My4wMCAtMTIuMTJMNjMuMDAgMTIuMTJaJy8+PHBhdGggZD0nTTEyNi4wMCAyNC4yNUwxNDcuMDAgMTIuMTJMMTQ3LjAwIC0xMi4xMkwxMjYuMDAgLTI0LjI1TDEwNS4wMCAtMTIuMTJMMTA1LjAwIDEyLjEyWicvPjxwYXRoIGQ9J00xNjguMDAgMjQuMjVMMTg5LjAwIDEyLjEyTDE4OS4wMCAtMTIuMTJMMTY4LjAwIC0yNC4yNUwxNDcuMDAgLTEyLjEyTDE0Ny4wMCAxMi4xMlonLz48cGF0aCBkPSdNLTYzLjAwIDYwLjYyTC00Mi4wMCA0OC41MEwtNDIuMDAgMjQuMjVMLTYzLjAwIDEyLjEyTC04NC4wMCAyNC4yNUwtODQuMDAgNDguNTBaJy8+PHBhdGggZD0nTS0yMS4wMCA2MC42MkwwLjAwIDQ4LjUwTDAuMDAgMjQuMjVMLTIxLjAwIDEyLjEyTC00Mi4wMCAyNC4yNUwtNDIuMDAgNDguNTBaJy8+PHBhdGggZD0nTTIxLjAwIDYwLjYyTDQyLjAwIDQ4LjUwTDQyLjAwIDI0LjI1TDIxLjAwIDEyLjEyTDAuMDAgMjQuMjVMMC4wMCA0OC41MFonLz48cGF0aCBkPSdNNjMuMDAgNjAuNjJMODQuMDAgNDguNTBMODQuMDAgMjQuMjVMNjMuMDAgMTIuMTJMNDIuMDAgMjQuMjVMNDIuMDAgNDguNTBaJy8+PHBhdGggZD0nTTEwNS4wMCA2MC42MkwxMjYuMDAgNDguNTBMMTI2LjAwIDI0LjI1TDEwNS4wMCAxMi4xMkw4NC4wMCAyNC4yNUw4NC4wMCA0OC41MFonLz48cGF0aCBkPSdNMTQ3LjAwIDYwLjYyTDE2OC4wMCA0OC41MEwxNjguMDAgMjQuMjVMMTQ3LjAwIDEyLjEyTDEyNi4wMCAyNC4yNUwxMjYuMDAgNDguNTBaJy8+PHBhdGggZD0nTTE4OS4wMCA2MC42MkwyMTAuMDAgNDguNTBMMjEwLjAwIDI0LjI1TDE4OS4wMCAxMi4xMkwxNjguMDAgMjQuMjVMMTY4LjAwIDQ4LjUwWicvPjxwYXRoIGQ9J00tODQuMDAgOTYuOTlMLTYzLjAwIDg0Ljg3TC02My4wMCA2MC42MkwtODQuMDAgNDguNTBMLTEwNS4wMCA2MC42MkwtMTA1LjAwIDg0Ljg3WicvPjxwYXRoIGQ9J00tNDIuMDAgOTYuOTlMLTIxLjAwIDg0Ljg3TC0yMS4wMCA2MC42MkwtNDIuMDAgNDguNTBMLTYzLjAwIDYwLjYyTC02My4wMCA4NC44N1onLz48cGF0aCBkPSdNMC4wMCA5Ni45OUwyMS4wMCA4NC44N0wyMS4wMCA2MC42MkwwLjAwIDQ4LjUwTC0yMS4wMCA2MC42MkwtMjEuMDAgODQuODdaJy8+PHBhdGggZD0nTTQyLjAwIDk2Ljk5TDYzLjAwIDg0Ljg3TDYzLjAwIDYwLjYyTDQyLjAwIDQ4LjUwTDIxLjAwIDYwLjYyTDIxLjAwIDg0Ljg3WicvPjxwYXRoIGQ9J004NC4wMCA5Ni45OUwxMDUuMDAgODQuODdMMTA1LjAwIDYwLjYyTDg0LjAwIDQ4LjUwTDYzLjAwIDYwLjYyTDYzLjAwIDg0Ljg3WicvPjxwYXRoIGQ9J00xMjYuMDAgOTYuOTlMMTQ3LjAwIDg0Ljg3TDE0Ny4wMCA2MC42MkwxMjYuMDAgNDguNTBMMTA1LjAwIDYwLjYyTDEwNS4wMCA4NC44N1onLz48cGF0aCBkPSdNMTY4LjAwIDk2Ljk5TDE4OS4wMCA4NC44N0wxODkuMDAgNjAuNjJMMTY4LjAwIDQ4LjUwTDE0Ny4wMCA2MC42MkwxNDcuMDAgODQuODdaJy8+PHBhdGggZD0nTS02My4wMCAxMzMuMzdMLTQyLjAwIDEyMS4yNEwtNDIuMDAgOTYuOTlMLTYzLjAwIDg0Ljg3TC04NC4wMCA5Ni45OUwtODQuMDAgMTIxLjI0WicvPjxwYXRoIGQ9J00tMjEuMDAgMTMzLjM3TDAuMDAgMTIxLjI0TDAuMDAgOTYuOTlMLTIxLjAwIDg0Ljg3TC00Mi4wMCA5Ni45OUwtNDIuMDAgMTIxLjI0WicvPjxwYXRoIGQ9J00yMS4wMCAxMzMuMzdMNDIuMDAgMTIxLjI0TDQyLjAwIDk2Ljk5TDIxLjAwIDg0Ljg3TDAuMDAgOTYuOTlMMC4wMCAxMjEuMjRaJy8+PHBhdGggZD0nTTYzLjAwIDEzMy4zN0w4NC4wMCAxMjEuMjRMODQuMDAgOTYuOTlMNjMuMDAgODQuODdMNDIuMDAgOTYuOTlMNDIuMDAgMTIxLjI0WicvPjxwYXRoIGQ9J00xMDUuMDAgMTMzLjM3TDEyNi4wMCAxMjEuMjRMMTI2LjAwIDk2Ljk5TDEwNS4wMCA4NC44N0w4NC4wMCA5Ni45OUw4NC4wMCAxMjEuMjRaJy8+PHBhdGggZD0nTTE0Ny4wMCAxMzMuMzdMMTY4LjAwIDEyMS4yNEwxNjguMDAgOTYuOTlMMTQ3LjAwIDg0Ljg3TDEyNi4wMCA5Ni45OUwxMjYuMDAgMTIxLjI0WicvPjxwYXRoIGQ9J00xODkuMDAgMTMzLjM3TDIxMC4wMCAxMjEuMjRMMjEwLjAwIDk2Ljk5TDE4OS4wMCA4NC44N0wxNjguMDAgOTYuOTlMMTY4LjAwIDEyMS4yNFonLz48L2c+PC9zdmc+&quot;) 0 0 / 126px 72.75px repeat, url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc2NCcgaGVpZ2h0PSc2NCc+PGZpbHRlciBpZD0nbic+PGZlVHVyYnVsZW5jZSB0eXBlPSdmcmFjdGFsTm9pc2UnIGJhc2VGcmVxdWVuY3k9Jy45JyBudW1PY3RhdmVzPScyJyBzdGl0Y2hUaWxlcz0nc3RpdGNoJyByZXN1bHQ9J3QnLz48ZmVDb2xvck1hdHJpeCBpbj0ndCcgdHlwZT0nbWF0cml4JyB2YWx1ZXM9JzAgMCAwIDAgMCAgMCAwIDAgMCAwICAwIDAgMCAwIDAgIC4zMCAuMzAgLjMwIDAgLS4zMCcvPjwvZmlsdGVyPjxyZWN0IHdpZHRoPSc2NCcgaGVpZ2h0PSc2NCcgZmlsdGVyPSd1cmwoJTIzbiknLz48L3N2Zz4=&quot;) 0 0 / 64px 64px repeat, radial-gradient(760px 600px at 15% 60px, rgba(21,185,255,.10) 0%, rgba(21,185,255,0) 70%), radial-gradient(660px 540px at 86% 140px, rgba(21,255,171,.07) 0%, rgba(21,255,171,0) 72%), radial-gradient(880px 660px at 50% 640px, rgba(182,76,232,.09) 0%, rgba(182,76,232,0) 74%), radial-gradient(780px 600px at 18% 1520px, rgba(21,185,255,.07) 0%, rgba(21,185,255,0) 72%), radial-gradient(720px 560px at 82% 2120px, rgba(182,76,232,.06) 0%, rgba(182,76,232,0) 74%), linear-gradient(165deg, #060910 0px, #05070d 420px, #060812 900px, #04060b 1500px, #04050a 2200px);color:#e8f3fa">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -1067,7 +1193,7 @@
           <p class="g-geom">radius 14px · 1px rule</p>
           <p class="g-type">Genos · Rubik · Azeret Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">sci-fi</span><span class="g-tag">holographic</span><span class="g-tag">translucent</span></div>
+        <div class="g-meta"><span class="g-tag">future</span><span class="g-tag">dashboard</span><span class="g-tag">tool</span></div>
         <div class="g-links">
           <a class="primary" href="kits/photonic/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -1076,7 +1202,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="light glossy translucent 2000s meadow friendly">
+    <article class="g-card" data-tags="light 2000s playful soft nostalgic marketing app"
+      data-tone="light"
+      data-era="2000s"
+      data-mood="playful soft nostalgic"
+      data-use="marketing app">
       <div class="g-preview" style="background:radial-gradient(8.13% 2.92% at 82% 7.02%, rgba(255,254,242,.95) 0px, rgba(255,253,231,.72) 34%, rgba(255,252,222,.30) 62%, rgba(255,252,222,0) 82%), radial-gradient(40.63% 12.08% at 82% 7.86%, rgba(255,253,230,.42) 0px, rgba(255,252,224,.16) 46%, rgba(255,252,224,0) 78%), radial-gradient(23.44% 1.24% at 26% 8.43%, rgba(255,255,255,.66) 0%, rgba(255,255,255,.24) 54%, rgba(255,255,255,0) 80%), radial-gradient(15.63% 0.79% at 32% 9.44%, rgba(255,255,255,.46) 0%, rgba(255,255,255,0) 78%), radial-gradient(17.97% 0.90% at 58% 6.01%, rgba(255,255,255,.38) 0%, rgba(255,255,255,0) 80%), url(&quot;data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSdub25lJyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScxMjgwJyBoZWlnaHQ9Jzc2MCcgdmlld0JveD0nMCAwIDEyODAgNzYwJz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9J2ZhcicgeDE9JzAnIHkxPScwJyB4Mj0nMCcgeTI9JzEnPjxzdG9wIG9mZnNldD0nMCcgc3RvcC1jb2xvcj0nI2NmZTJjNicvPjxzdG9wIG9mZnNldD0nMC4zMCcgc3RvcC1jb2xvcj0nI2M3ZGNjNCcvPjxzdG9wIG9mZnNldD0nMC43Micgc3RvcC1jb2xvcj0nI2MxZDdjMycvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nI2JjZDNjMicvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSdmYXJoYXplJyB4MT0nMCcgeTE9JzAnIHgyPScwJyB5Mj0nMSc+PHN0b3Agb2Zmc2V0PScwJyBzdG9wLWNvbG9yPScjZjJmOGY0JyBzdG9wLW9wYWNpdHk9JzAnLz48c3RvcCBvZmZzZXQ9JzAuMzUnIHN0b3AtY29sb3I9JyNmMGY3ZjInIHN0b3Atb3BhY2l0eT0nMC4zNCcvPjxzdG9wIG9mZnNldD0nMC43NScgc3RvcC1jb2xvcj0nI2VkZjZlZScgc3RvcC1vcGFjaXR5PScwLjUyJy8+PHN0b3Agb2Zmc2V0PScxJyBzdG9wLWNvbG9yPScjZWJmNWVhJyBzdG9wLW9wYWNpdHk9JzAuNTgnLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0nbWlkJyB4MT0nMCcgeTE9JzAnIHgyPScwJyB5Mj0nMSc+PHN0b3Agb2Zmc2V0PScwJyBzdG9wLWNvbG9yPScjYmNkYmEwJy8+PHN0b3Agb2Zmc2V0PScwLjI4JyBzdG9wLWNvbG9yPScjYjRkNDk3Jy8+PHN0b3Agb2Zmc2V0PScwLjcwJyBzdG9wLWNvbG9yPScjYWVjZjkyJy8+PHN0b3Agb2Zmc2V0PScxJyBzdG9wLWNvbG9yPScjYTljYjhjJy8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9J21pZGhhemUnIHgxPScwJyB5MT0nMCcgeDI9JzAnIHkyPScxJz48c3RvcCBvZmZzZXQ9JzAnIHN0b3AtY29sb3I9JyNlZWY4ZGUnIHN0b3Atb3BhY2l0eT0nMCcvPjxzdG9wIG9mZnNldD0nMC40NScgc3RvcC1jb2xvcj0nI2VjZjdkYScgc3RvcC1vcGFjaXR5PScwLjIyJy8+PHN0b3Agb2Zmc2V0PScxJyBzdG9wLWNvbG9yPScjZTdmNGQwJyBzdG9wLW9wYWNpdHk9JzAuMzgnLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0nbmVhcicgeDE9JzAnIHkxPScwJyB4Mj0nMCcgeTI9JzEnPjxzdG9wIG9mZnNldD0nMCcgc3RvcC1jb2xvcj0nI2FlZDQ4OScvPjxzdG9wIG9mZnNldD0nMC4zMCcgc3RvcC1jb2xvcj0nI2E4Y2U4MycvPjxzdG9wIG9mZnNldD0nMC42Micgc3RvcC1jb2xvcj0nI2EzY2E3ZScvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nIzlmYzY3YScvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSdjYXN0c2hhZG93JyB4MT0nMCcgeTE9JzAnIHgyPScwJyB5Mj0nMSc+PHN0b3Agb2Zmc2V0PScwJyBzdG9wLWNvbG9yPScjMmI1YTFmJyBzdG9wLW9wYWNpdHk9JzAuMTUnLz48c3RvcCBvZmZzZXQ9JzAuNDUnIHN0b3AtY29sb3I9JyMyYjVhMWYnIHN0b3Atb3BhY2l0eT0nMC4wNScvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nIzJiNWExZicgc3RvcC1vcGFjaXR5PScwJy8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9J3N1bmxpdCcgeDE9JzAnIHkxPScwJyB4Mj0nMScgeTI9JzAnPjxzdG9wIG9mZnNldD0nMCcgc3RvcC1jb2xvcj0nIzNlNmI1Micgc3RvcC1vcGFjaXR5PScwLjA3Jy8+PHN0b3Agb2Zmc2V0PScwLjM0JyBzdG9wLWNvbG9yPScjM2U2YjUyJyBzdG9wLW9wYWNpdHk9JzAuMDI1Jy8+PHN0b3Agb2Zmc2V0PScwLjYyJyBzdG9wLWNvbG9yPScjZmZmZGYwJyBzdG9wLW9wYWNpdHk9JzAnLz48c3RvcCBvZmZzZXQ9JzAuODMnIHN0b3AtY29sb3I9JyNmZmZjZTQnIHN0b3Atb3BhY2l0eT0nMC4xMScvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nI2ZmZmJlMCcgc3RvcC1vcGFjaXR5PScwLjE1Jy8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9J3RleGZhZGUnIHgxPScwJyB5MT0nMCcgeDI9JzAnIHkyPScxJz48c3RvcCBvZmZzZXQ9JzAnIHN0b3AtY29sb3I9JyNmZmZmZmYnIHN0b3Atb3BhY2l0eT0nMCcvPjxzdG9wIG9mZnNldD0nMC4wNycgc3RvcC1jb2xvcj0nI2ZmZmZmZicgc3RvcC1vcGFjaXR5PScwLjU1Jy8+PHN0b3Agb2Zmc2V0PScwLjMwJyBzdG9wLWNvbG9yPScjZmZmZmZmJyBzdG9wLW9wYWNpdHk9JzEnLz48c3RvcCBvZmZzZXQ9JzAuNzgnIHN0b3AtY29sb3I9JyNmZmZmZmYnIHN0b3Atb3BhY2l0eT0nMC44NScvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nI2ZmZmZmZicgc3RvcC1vcGFjaXR5PScwJy8+PC9saW5lYXJHcmFkaWVudD48bWFzayBpZD0ndGV4bWFzaycgbWFza1VuaXRzPSd1c2VyU3BhY2VPblVzZScgeD0nMCcgeT0nMCcgd2lkdGg9JzEyODAnIGhlaWdodD0nNzYwJz48cmVjdCB3aWR0aD0nMTI4MCcgaGVpZ2h0PSc3NjAnIGZpbGw9J3VybCgjdGV4ZmFkZSknLz48L21hc2s+PGZpbHRlciBpZD0nc29mdCcgeD0nLTE1JScgeT0nLTE1JScgd2lkdGg9JzEzMCUnIGhlaWdodD0nMTMwJSc+PGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0nNycvPjwvZmlsdGVyPjxmaWx0ZXIgaWQ9J3NvZnQyJyB4PSctMTUlJyB5PSctMTUlJyB3aWR0aD0nMTMwJScgaGVpZ2h0PScxMzAlJz48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPScwLjknLz48L2ZpbHRlcj48L2RlZnM+PHBhdGggZD0nTTAsNDkgQzE4LDQ3IDcxLDQxIDExMCwzNyBDMTQ5LDMzIDE5MiwyNiAyMzUsMjYgQzI3OCwyNSAzMjEsMjkgMzY1LDM0IEM0MDksMzkgNDU2LDUxIDUwMCw1MyBDNTQ0LDU1IDU4NSw1MSA2MzAsNDcgQzY3NSw0MyA3MjUsMzMgNzcwLDI4IEM4MTUsMjMgODU3LDE4IDkwMCwxOSBDOTQzLDE5IDk4NiwyNyAxMDMwLDMyIEMxMDc0LDM4IDExMjMsNDkgMTE2NSw1MSBDMTIwNyw1MyAxMjYxLDQ0IDEyODAsNDIgTDEyODAsODAwIEwwLDgwMCBaJyBmaWxsPSd1cmwoI2ZhciknLz48cGF0aCBkPSdNMCw0OSBDMTgsNDcgNzEsNDEgMTEwLDM3IEMxNDksMzMgMTkyLDI2IDIzNSwyNiBDMjc4LDI1IDMyMSwyOSAzNjUsMzQgQzQwOSwzOSA0NTYsNTEgNTAwLDUzIEM1NDQsNTUgNTg1LDUxIDYzMCw0NyBDNjc1LDQzIDcyNSwzMyA3NzAsMjggQzgxNSwyMyA4NTcsMTggOTAwLDE5IEM5NDMsMTkgOTg2LDI3IDEwMzAsMzIgQzEwNzQsMzggMTEyMyw0OSAxMTY1LDUxIEMxMjA3LDUzIDEyNjEsNDQgMTI4MCw0MiBMMTI4MCw4MDAgTDAsODAwIFonIGZpbGw9J3VybCgjc3VubGl0KScvPjxwYXRoIGQ9J00wLDQ5IEMxOCw0NyA3MSw0MSAxMTAsMzcgQzE0OSwzMyAxOTIsMjYgMjM1LDI2IEMyNzgsMjUgMzIxLDI5IDM2NSwzNCBDNDA5LDM5IDQ1Niw1MSA1MDAsNTMgQzU0NCw1NSA1ODUsNTEgNjMwLDQ3IEM2NzUsNDMgNzI1LDMzIDc3MCwyOCBDODE1LDIzIDg1NywxOCA5MDAsMTkgQzk0MywxOSA5ODYsMjcgMTAzMCwzMiBDMTA3NCwzOCAxMTIzLDQ5IDExNjUsNTEgQzEyMDcsNTMgMTI2MSw0NCAxMjgwLDQyJyBmaWxsPSdub25lJyBzdHJva2U9JyNmZmZmZmYnIHN0cm9rZS1vcGFjaXR5PScwLjM0JyBzdHJva2Utd2lkdGg9JzknIGZpbHRlcj0ndXJsKCNzb2Z0KScvPjxwYXRoIGQ9J00wLDQ5IEMxOCw0NyA3MSw0MSAxMTAsMzcgQzE0OSwzMyAxOTIsMjYgMjM1LDI2IEMyNzgsMjUgMzIxLDI5IDM2NSwzNCBDNDA5LDM5IDQ1Niw1MSA1MDAsNTMgQzU0NCw1NSA1ODUsNTEgNjMwLDQ3IEM2NzUsNDMgNzI1LDMzIDc3MCwyOCBDODE1LDIzIDg1NywxOCA5MDAsMTkgQzk0MywxOSA5ODYsMjcgMTAzMCwzMiBDMTA3NCwzOCAxMTIzLDQ5IDExNjUsNTEgQzEyMDcsNTMgMTI2MSw0NCAxMjgwLDQyJyBmaWxsPSdub25lJyBzdHJva2U9JyNmYmZmZjgnIHN0cm9rZS1vcGFjaXR5PScwLjYyJyBzdHJva2Utd2lkdGg9JzEuOCcgZmlsdGVyPSd1cmwoI3NvZnQyKScvPjxyZWN0IHg9JzAnIHk9JzIwJyB3aWR0aD0nMTI4MCcgaGVpZ2h0PSc0MjAnIGZpbGw9J3VybCgjZmFyaGF6ZSknLz48cGF0aCBkPSdNMCwxMTIgQzIyLDEwOSA4NCwxMDEgMTMwLDk1IEMxNzYsOTAgMjI4LDc5IDI3NSw3OCBDMzIyLDc3IDM3MCw4NCA0MTUsODggQzQ2MCw5MyA1MDIsMTAyIDU0NSwxMDcgQzU4OCwxMTIgNjI4LDExOSA2NzAsMTE5IEM3MTIsMTE5IDc1NywxMTUgODAwLDEwOSBDODQzLDEwMyA4ODYsODkgOTMwLDgzIEM5NzQsNzggMTAyMiw3NSAxMDY1LDc2IEMxMTA4LDc4IDExNTQsOTMgMTE5MCw5NSBDMTIyNiw5NyAxMjY1LDkwIDEyODAsODggTDEyODAsODAwIEwwLDgwMCBaJyBmaWxsPSd1cmwoI21pZCknLz48cGF0aCBkPSdNMCwxMTIgQzIyLDEwOSA4NCwxMDEgMTMwLDk1IEMxNzYsOTAgMjI4LDc5IDI3NSw3OCBDMzIyLDc3IDM3MCw4NCA0MTUsODggQzQ2MCw5MyA1MDIsMTAyIDU0NSwxMDcgQzU4OCwxMTIgNjI4LDExOSA2NzAsMTE5IEM3MTIsMTE5IDc1NywxMTUgODAwLDEwOSBDODQzLDEwMyA4ODYsODkgOTMwLDgzIEM5NzQsNzggMTAyMiw3NSAxMDY1LDc2IEMxMTA4LDc4IDExNTQsOTMgMTE5MCw5NSBDMTIyNiw5NyAxMjY1LDkwIDEyODAsODggTDEyODAsODAwIEwwLDgwMCBaJyBmaWxsPSd1cmwoI3N1bmxpdCknLz48cGF0aCBkPSdNMCwxMTIgQzIyLDEwOSA4NCwxMDEgMTMwLDk1IEMxNzYsOTAgMjI4LDc5IDI3NSw3OCBDMzIyLDc3IDM3MCw4NCA0MTUsODggQzQ2MCw5MyA1MDIsMTAyIDU0NSwxMDcgQzU4OCwxMTIgNjI4LDExOSA2NzAsMTE5IEM3MTIsMTE5IDc1NywxMTUgODAwLDEwOSBDODQzLDEwMyA4ODYsODkgOTMwLDgzIEM5NzQsNzggMTAyMiw3NSAxMDY1LDc2IEMxMTA4LDc4IDExNTQsOTMgMTE5MCw5NSBDMTIyNiw5NyAxMjY1LDkwIDEyODAsODgnIGZpbGw9J25vbmUnIHN0cm9rZT0nI2ZmZmZmZicgc3Ryb2tlLW9wYWNpdHk9JzAuMjYnIHN0cm9rZS13aWR0aD0nNycgZmlsdGVyPSd1cmwoI3NvZnQpJy8+PHBhdGggZD0nTTAsMTEyIEMyMiwxMDkgODQsMTAxIDEzMCw5NSBDMTc2LDkwIDIyOCw3OSAyNzUsNzggQzMyMiw3NyAzNzAsODQgNDE1LDg4IEM0NjAsOTMgNTAyLDEwMiA1NDUsMTA3IEM1ODgsMTEyIDYyOCwxMTkgNjcwLDExOSBDNzEyLDExOSA3NTcsMTE1IDgwMCwxMDkgQzg0MywxMDMgODg2LDg5IDkzMCw4MyBDOTc0LDc4IDEwMjIsNzUgMTA2NSw3NiBDMTEwOCw3OCAxMTU0LDkzIDExOTAsOTUgQzEyMjYsOTcgMTI2NSw5MCAxMjgwLDg4JyBmaWxsPSdub25lJyBzdHJva2U9JyNmOWZmZTknIHN0cm9rZS1vcGFjaXR5PScwLjUyJyBzdHJva2Utd2lkdGg9JzEuNScgZmlsdGVyPSd1cmwoI3NvZnQyKScvPjxyZWN0IHg9JzAnIHk9JzkwJyB3aWR0aD0nMTI4MCcgaGVpZ2h0PSc0MDAnIGZpbGw9J3VybCgjbWlkaGF6ZSknLz48cGF0aCBkPSdNMCwxODUgQzI1LDE4MiA5OSwxNzIgMTUwLDE2NyBDMjAxLDE2MSAyNTQsMTUyIDMwNSwxNTEgQzM1NiwxNTEgNDA4LDE1OCA0NTUsMTYzIEM1MDIsMTY4IDU0MSwxNzYgNTg1LDE4MiBDNjI5LDE4OCA2NzQsMTk2IDcyMCwxOTcgQzc2NiwxOTkgODEzLDE5NiA4NjAsMTkwIEM5MDcsMTg1IDk1NSwxNzEgMTAwMCwxNjUgQzEwNDUsMTU5IDEwOTQsMTU0IDExMzAsMTU1IEMxMTY2LDE1NiAxMTkwLDE2OSAxMjE1LDE3MCBDMTI0MCwxNzEgMTI2OSwxNjQgMTI4MCwxNjMgTDEyODAsODAwIEwwLDgwMCBaJyBmaWxsPSd1cmwoI25lYXIpJy8+PHBhdGggZD0nTTAsMTg1IEMyNSwxODIgOTksMTcyIDE1MCwxNjcgQzIwMSwxNjEgMjU0LDE1MiAzMDUsMTUxIEMzNTYsMTUxIDQwOCwxNTggNDU1LDE2MyBDNTAyLDE2OCA1NDEsMTc2IDU4NSwxODIgQzYyOSwxODggNjc0LDE5NiA3MjAsMTk3IEM3NjYsMTk5IDgxMywxOTYgODYwLDE5MCBDOTA3LDE4NSA5NTUsMTcxIDEwMDAsMTY1IEMxMDQ1LDE1OSAxMDk0LDE1NCAxMTMwLDE1NSBDMTE2NiwxNTYgMTE5MCwxNjkgMTIxNSwxNzAgQzEyNDAsMTcxIDEyNjksMTY0IDEyODAsMTYzIEwxMjgwLDgwMCBMMCw4MDAgWicgZmlsbD0ndXJsKCNzdW5saXQpJy8+PHBhdGggZD0nTTAsMTg1IEMyNSwxODIgOTksMTcyIDE1MCwxNjcgQzIwMSwxNjEgMjU0LDE1MiAzMDUsMTUxIEMzNTYsMTUxIDQwOCwxNTggNDU1LDE2MyBDNTAyLDE2OCA1NDEsMTc2IDU4NSwxODIgQzYyOSwxODggNjc0LDE5NiA3MjAsMTk3IEM3NjYsMTk5IDgxMywxOTYgODYwLDE5MCBDOTA3LDE4NSA5NTUsMTcxIDEwMDAsMTY1IEMxMDQ1LDE1OSAxMDk0LDE1NCAxMTMwLDE1NSBDMTE2NiwxNTYgMTE5MCwxNjkgMTIxNSwxNzAgQzEyNDAsMTcxIDEyNjksMTY0IDEyODAsMTYzJyBmaWxsPSdub25lJyBzdHJva2U9JyNmZmZmZmYnIHN0cm9rZS1vcGFjaXR5PScwLjIwJyBzdHJva2Utd2lkdGg9JzYnIGZpbHRlcj0ndXJsKCNzb2Z0KScvPjxwYXRoIGQ9J00wLDE4NSBDMjUsMTgyIDk5LDE3MiAxNTAsMTY3IEMyMDEsMTYxIDI1NCwxNTIgMzA1LDE1MSBDMzU2LDE1MSA0MDgsMTU4IDQ1NSwxNjMgQzUwMiwxNjggNTQxLDE3NiA1ODUsMTgyIEM2MjksMTg4IDY3NCwxOTYgNzIwLDE5NyBDNzY2LDE5OSA4MTMsMTk2IDg2MCwxOTAgQzkwNywxODUgOTU1LDE3MSAxMDAwLDE2NSBDMTA0NSwxNTkgMTA5NCwxNTQgMTEzMCwxNTUgQzExNjYsMTU2IDExOTAsMTY5IDEyMTUsMTcwIEMxMjQwLDE3MSAxMjY5LDE2NCAxMjgwLDE2MycgZmlsbD0nbm9uZScgc3Ryb2tlPScjZjRmZmRkJyBzdHJva2Utb3BhY2l0eT0nMC40MCcgc3Ryb2tlLXdpZHRoPScxLjQnIGZpbHRlcj0ndXJsKCNzb2Z0MiknLz48cmVjdCB4PScwJyB5PScxODAnIHdpZHRoPScxMjgwJyBoZWlnaHQ9JzIzMCcgZmlsbD0ndXJsKCNjYXN0c2hhZG93KScvPjxnIG1hc2s9J3VybCgjdGV4bWFzayknPjxwYXRoIGQ9J00tNjAsMjU0IEMtMjcsMjU0IDczLDI1OCAxNDAsMjU3IEMyMDcsMjU3IDI3MywyNTMgMzQwLDI1MSBDNDA3LDI0OSA0NzMsMjQ3IDU0MCwyNDQgQzYwNywyNDEgNjczLDIzMyA3NDAsMjM0IEM4MDcsMjM2IDg3MywyNTAgOTQwLDI1MyBDMTAwNywyNTcgMTA3MywyNTMgMTE0MCwyNTQgQzEyMDcsMjU0IDEzMDcsMjU3IDEzNDAsMjU3JyBmaWxsPSdub25lJyBzdHJva2U9JyNmZmZmZmYnIHN0cm9rZS1vcGFjaXR5PScwLjA2NScgc3Ryb2tlLXdpZHRoPScxNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTS02MCwzMDAgQy0yNywyOTggNzMsMjk0IDE0MCwyOTEgQzIwNywyODkgMjczLDI4OCAzNDAsMjg2IEM0MDcsMjgzIDQ3MywyNzUgNTQwLDI3NyBDNjA3LDI3OSA2NzMsMjkzIDc0MCwyOTYgQzgwNywyOTkgODczLDI5NSA5NDAsMjk2IEMxMDA3LDI5NiAxMDczLDMwMCAxMTQwLDI5OCBDMTIwNywyOTYgMTMwNywyODYgMTM0MCwyODQnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzNmNmIyOCcgc3Ryb2tlLW9wYWNpdHk9JzAuMDQnIHN0cm9rZS13aWR0aD0nMTgnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00tNjAsMzM4IEMtMjcsMzM3IDczLDMzNiAxNDAsMzM0IEMyMDcsMzMyIDI3MywzMjQgMzQwLDMyNiBDNDA3LDMyOCA0NzMsMzQyIDU0MCwzNDUgQzYwNywzNDggNjczLDM0NCA3NDAsMzQ0IEM4MDcsMzQ0IDg3MywzNDYgOTQwLDM0NCBDMTAwNywzNDIgMTA3MywzMzQgMTE0MCwzMzIgQzEyMDcsMzI5IDEzMDcsMzI4IDEzNDAsMzI3JyBmaWxsPSdub25lJyBzdHJva2U9JyNmZmZmZmYnIHN0cm9rZS1vcGFjaXR5PScwLjA4Micgc3Ryb2tlLXdpZHRoPScyMScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTS02MCwzOTAgQy0yNywzODkgNzMsMzgxIDE0MCwzODMgQzIwNywzODUgMjczLDM5OCAzNDAsNDAxIEM0MDcsNDA0IDQ3Myw0MDAgNTQwLDQwMCBDNjA3LDQwMCA2NzMsNDAxIDc0MCwzOTkgQzgwNywzOTcgODczLDM5MCA5NDAsMzg4IEMxMDA3LDM4NSAxMDczLDM4MiAxMTQwLDM4NCBDMTIwNywzODYgMTMwNywzOTYgMTM0MCwzOTgnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzNmNmIyOCcgc3Ryb2tlLW9wYWNpdHk9JzAuMDUnIHN0cm9rZS13aWR0aD0nMjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00tNjAsNDUwIEMtMjcsNDUzIDczLDQ2NCAxNDAsNDY3IEMyMDcsNDcwIDI3Myw0NjcgMzQwLDQ2NiBDNDA3LDQ2NSA0NzMsNDY1IDU0MCw0NjMgQzYwNyw0NjEgNjczLDQ1NiA3NDAsNDU0IEM4MDcsNDUyIDg3Myw0NDkgOTQwLDQ1MCBDMTAwNyw0NTIgMTA3Myw0NjMgMTE0MCw0NjUgQzEyMDcsNDY3IDEzMDcsNDY1IDEzNDAsNDY0JyBmaWxsPSdub25lJyBzdHJva2U9JyNmZmZmZmYnIHN0cm9rZS1vcGFjaXR5PScwLjA5OCcgc3Ryb2tlLXdpZHRoPScyOScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTS02MCw1NDUgQy0yNyw1NDUgNzMsNTQ0IDE0MCw1NDQgQzIwNyw1NDMgMjczLDU0MiAzNDAsNTQwIEM0MDcsNTM4IDQ3Myw1MzQgNTQwLDUzMyBDNjA3LDUzMSA2NzMsNTI4IDc0MCw1MjkgQzgwNyw1MzEgODczLDU0MSA5NDAsNTQzIEMxMDA3LDU0NiAxMDczLDU0MiAxMTQwLDU0MiBDMTIwNyw1NDIgMTMwNyw1NDQgMTM0MCw1NDQnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzNmNmIyOCcgc3Ryb2tlLW9wYWNpdHk9JzAuMDU4JyBzdHJva2Utd2lkdGg9JzM0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNLTYwLDYzMyBDLTI3LDYzMiA3Myw2MzEgMTQwLDYyOSBDMjA3LDYyNyAyNzMsNjI1IDM0MCw2MjMgQzQwNyw2MjIgNDczLDYxOSA1NDAsNjIxIEM2MDcsNjIyIDY3Myw2MzIgNzQwLDYzNCBDODA3LDYzNSA4NzMsNjMyIDk0MCw2MzIgQzEwMDcsNjMyIDEwNzMsNjM1IDExNDAsNjMzIEMxMjA3LDYzMSAxMzA3LDYyMyAxMzQwLDYyMScgZmlsbD0nbm9uZScgc3Ryb2tlPScjZmZmZmZmJyBzdHJva2Utb3BhY2l0eT0nMC4xMDgnIHN0cm9rZS13aWR0aD0nMzknIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00tNjAsNzMwIEMtMjcsNzI5IDczLDcyNyAxNDAsNzI2IEMyMDcsNzI1IDI3Myw3MjIgMzQwLDcyNCBDNDA3LDcyNSA0NzMsNzM0IDU0MCw3MzUgQzYwNyw3MzcgNjczLDczMyA3NDAsNzMzIEM4MDcsNzMzIDg3Myw3MzUgOTQwLDczNCBDMTAwNyw3MzIgMTA3Myw3MjUgMTE0MCw3MjQgQzEyMDcsNzIzIDEzMDcsNzI1IDEzNDAsNzI1JyBmaWxsPSdub25lJyBzdHJva2U9JyMzZjZiMjgnIHN0cm9rZS1vcGFjaXR5PScwLjA2OCcgc3Ryb2tlLXdpZHRoPSc0NScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTc4IDM0MWwwLjggLTIuMSBNNjIzIDM4NGwwLjEgLTIuNCBNMzgyIDM0OWwtMC4xIC0yLjIgTTU0NSAzMjdsMC45IC0yLjAgTTEwMTEgMzIxbDAuMiAtMi4wIE0xMDUwIDM4MWwwLjIgLTIuNCBNMTA3NCAzMjRsMC42IC0yLjAgTTM0NiAyODVsMC4yIC0xLjggTTEwMjQgMjU1bC0wLjggLTEuNiBNMTA5MCAzMjFsLTEuMCAtMi4wIE05NjIgMjgybDAuMCAtMS43IE0xMjEwIDM5MWwtMC42IC0yLjQgTTg3MyAyNTlsLTAuNCAtMS42IE0xMDMwIDM5MGwwLjcgLTIuNCBNMTAyIDI2NmwtMC4zIC0xLjYgTTEyMzIgMjg2bC0wLjMgLTEuOCBNNjc4IDI4NGwwLjMgLTEuNyBNNzUyIDM4NWwtMC4yIC0yLjQgTTk0IDMzNGwtMC4zIC0yLjEgTTc0IDM0MGwtMC4zIC0yLjEgTTg5MiAzMTZsMC40IC0xLjkgTTEyNTMgMzU4bDAuOSAtMi4yIE0xMjIzIDI3M2wwLjMgLTEuNyBNMTA2MCAzMjlsMC4zIC0yLjAgTTM5NyAyNzlsLTAuNiAtMS43IE0yNTYgMjY5bC0wLjIgLTEuNiBNMTA3MCAyODFsMC43IC0xLjcgTTE0MSAzMzlsLTAuOCAtMi4xIE0xMjU5IDI3OGwwLjIgLTEuNyBNMjAxIDM0MGwtMC45IC0yLjEgTTY4MSAyNzlsLTAuNCAtMS43IE04NzUgMzA2bC0wLjYgLTEuOSBNNjI4IDM0MGwwLjQgLTIuMSBNNzI1IDI3NGwwLjcgLTEuNyBNOTYxIDM1N2wwLjUgLTIuMiBNNzYyIDI4N2wwLjAgLTEuOCBNMTEyMCAzMjNsMC44IC0yLjAgTTEyOTcgMzczbDAuOSAtMi4zIE01ODIgMzMwbC0wLjkgLTIuMCcgc3Ryb2tlPScjZmZmZmZmJyBzdHJva2Utb3BhY2l0eT0nMC4wNTUnIHN0cm9rZS13aWR0aD0nMS4wMCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHBhdGggZD0nTTQwMyAzMTRsLTAuOSAtMS45IE0xMDQ5IDM0MGwtMC42IC0yLjEgTTk5MiAyNjBsLTAuMiAtMS42IE04ODMgMzU4bDAuNCAtMi4yIE02MzQgMzQybDAuNiAtMi4xIE03NjMgMzU5bDAuNSAtMi4yIE0xMjY2IDI4N2wtMC4zIC0xLjggTTg4NSAzMTNsMC4zIC0xLjkgTTkzOSAyNTFsMC41IC0xLjUgTTg3MSAzMjJsMC40IC0yLjAgTTEyMTYgMzY1bC0wLjQgLTIuMyBNMTc5IDI3MmwwLjcgLTEuNyBNOTY5IDM3NWwwLjYgLTIuMyBNMTc2IDM1MGwtMC44IC0yLjIgTTI4OCAzNzJsLTAuMyAtMi4zIE02NzIgMzI2bDAuOCAtMi4wIE0yNzYgMzAxbDAuNiAtMS45IE0zMDkgMzM1bDAuMiAtMi4xIE0yMTAgMzc0bDAuOCAtMi4zIE00NzMgMzg0bDAuNiAtMi40IE02OTMgMzYwbC0wLjIgLTIuMiBNODEgMzM4bC0wLjIgLTIuMSBNMTI2MiAzMThsLTAuOSAtMi4wIE0zNzEgMjU1bC0wLjEgLTEuNiBNMTE5MiAzNDBsMC42IC0yLjEgTTIzNiAzNzhsMS4wIC0yLjMgTTczNCAzMzNsMC4xIC0yLjEgTTg4NCAyNjRsLTAuMCAtMS42IE04NDYgMzgwbC0wLjkgLTIuNCBNNjQyIDM2MmwtMC42IC0yLjIgTS05IDM1N2wtMC44IC0yLjIgTTEyMDIgMzM0bDAuOCAtMi4xJyBzdHJva2U9JyMzZjZiMjgnIHN0cm9rZS1vcGFjaXR5PScwLjA0NScgc3Ryb2tlLXdpZHRoPScwLjkwJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNODUxIDQ3OWwtMC40IC0zLjAgTTY5MSA1MTBsLTAuNiAtMy4yIE0xMjc3IDU2N2wtMC45IC0zLjYgTTI3MiA0OTRsLTEuNCAtMy4xIE0zOTIgNTA1bC0wLjQgLTMuMiBNNjUwIDU2N2wwLjEgLTMuNiBNOTYwIDUxNWwtMC41IC0zLjIgTTIyNSA2MDJsLTEuMCAtMy44IE0zODYgNTU1bDAuMCAtMy41IE05ODYgNTYxbC0wLjkgLTMuNSBNNjA2IDU1N2wwLjcgLTMuNSBNNzQ1IDQxM2wwLjYgLTIuNiBNNzUyIDQzN2wtMC4xIC0yLjcgTTkyOCA0NzFsMC4xIC0yLjkgTTQ0OCA0MDJsMC41IC0yLjUgTTg1NiA0NDJsMC4xIC0yLjggTTkyMSA1NzVsMC4yIC0zLjYgTTM4OCA2MTlsLTEuNyAtMy45IE04OTQgNDY1bDAuNSAtMi45IE04IDUzN2wxLjYgLTMuNCBNMTAzMyA0OTNsMS4xIC0zLjEgTTc1MiA0NDJsLTAuNSAtMi44IE02MzcgNTAzbC0wLjggLTMuMSBNNTc3IDU1NmwwLjUgLTMuNSBNODI3IDU0MGwtMS4zIC0zLjQgTTExMDUgNTA4bDEuMyAtMy4yIE03MiA0MTlsMC43IC0yLjYgTTI2IDU0MmwwLjIgLTMuNCBNMTEwOCA2MDFsMS43IC0zLjggTTcxMiA1NDZsMS4yIC0zLjQgTTYxMiA0ODNsMS4wIC0zLjAgTTMxMSA1MjNsLTAuNyAtMy4zIE03MDggNDExbDAuMyAtMi42IE02NyA2MTdsLTEuOSAtMy45IE0zNDEgNDIzbC0wLjEgLTIuNiBNNzM5IDM5OWwtMC4wIC0yLjUgTTQ5MCA0NzdsLTEuMCAtMy4wIE04NDMgNTQwbC0xLjAgLTMuNCBNMzI4IDU3MWwtMS4xIC0zLjYgTTc2OCA2MjBsLTAuNyAtMy45IE02NzYgNDczbC0wLjEgLTMuMCBNMTM4IDU2M2wwLjYgLTMuNSBNNDMgNTQ2bDAuOCAtMy40IE0xOTYgNTAwbDAuOCAtMy4xIE0zNTAgNDM4bC0wLjMgLTIuNyBNNTcgMzkybC0xLjAgLTIuNCBNLTIwIDQzM2wtMC44IC0yLjcgTTM2MCA1ODZsLTAuMCAtMy43IE03ODcgNDExbDEuMCAtMi42IE04NzEgNTM3bDEuNSAtMy40IE0yMTUgNTI3bDEuMiAtMy4zIE0zOTUgNTc3bDEuNyAtMy42IE00MDUgNDQ5bDAuOSAtMi44IE0xMTM1IDU0MmwxLjAgLTMuNCBNOTYzIDYwNmwtMC4xIC0zLjggTTgwNyA1MTVsMC4yIC0zLjIgTTExNTkgNjAzbC0xLjggLTMuOCBNNjYwIDQ1OWwtMS4zIC0yLjkgTTc4MyA1MTZsMC41IC0zLjIgTTE0MSA1OTFsMS4wIC0zLjcgTTkyNyA0NTlsLTEuNCAtMi45IE02MTcgNDY4bC0wLjkgLTIuOSBNODQzIDQ5NGwxLjQgLTMuMSBNMTMgNDAwbC0wLjMgLTIuNSBNMTE3NiA1NDFsLTAuOSAtMy40IE02NzYgNTAzbDAuNiAtMy4xIE04NTIgNDQybC0wLjkgLTIuOCBNNTg3IDUyNGwxLjUgLTMuMyBNMTE3MCA1MjFsMS4yIC0zLjMgTTg5OSA0NzFsLTAuOSAtMi45IE02MTEgNTczbDAuNCAtMy42IE03OTQgNDk5bDAuMCAtMy4xIE00MjkgNDQybC0xLjIgLTIuOCBNMTA3MSA1MDVsMS4wIC0zLjIgTTg0NCA0NzlsLTEuNCAtMy4wIE00NTUgNTc1bDAuNSAtMy42IE00MzIgNDk0bC0xLjEgLTMuMSBNMTAwMCA1ODVsMC4xIC0zLjcgTTc2MSA1MzZsMS4xIC0zLjQgTTEyOCA1MzRsLTEuMyAtMy4zIE05MTIgNTQ3bC0xLjMgLTMuNCBNMzgzIDYwM2wtMS4yIC0zLjggTTkwNCA0MTdsMS4yIC0yLjYgTTEwOTEgNDY1bC0wLjkgLTIuOSBNMTE4NSA1OTJsMC4yIC0zLjcgTTYxOCA2MDZsLTAuMSAtMy44IE02OTQgNDYybDAuOCAtMi45IE0zOTUgNDE2bDEuMiAtMi42IE0xMTI0IDQxM2wtMC40IC0yLjYgTTEyODcgMzk1bC0wLjggLTIuNSBNMTEyMyA1OThsLTAuOCAtMy44IE0xMSA0MjhsMS4xIC0yLjcgTTYwOCA2MTdsMC4xIC0zLjkgTTE2OSA1MDJsLTAuNyAtMy4xIE0xMTM5IDU5OGwtMC44IC0zLjggTTk4MyA1MTVsLTAuNSAtMy4yIE0xMTA2IDQxNGwxLjEgLTIuNiBNMTEyNSA1ODNsMS44IC0zLjcgTTUgNTcxbDAuNyAtMy42IE0xMTExIDQ5MmwwLjUgLTMuMSBNMTE5OCA1MzBsMS4wIC0zLjMgTTI3MyA1NDFsMC40IC0zLjQgTTQwIDQxOGwtMC41IC0yLjYgTTM3NiA1NjVsLTAuNSAtMy41IE0yNjkgNTcxbDAuMyAtMy42IE0xNDUgNTA2bDEuMSAtMy4yIE0zMTAgNTk4bC0wLjEgLTMuOCBNMTExMCA1NjBsMC4xIC0zLjUgTTExNjkgNDAzbC0wLjkgLTIuNSBNMTIgNjA0bC0wLjQgLTMuOCBNOTQgNTQybDEuNCAtMy40IE01MDMgNTM0bC0xLjMgLTMuMyBNODEwIDUzN2wxLjEgLTMuNCBNOTUzIDU4OGwwLjIgLTMuNyBNNjMxIDQwN2wwLjMgLTIuNSBNOTYzIDQ2OGwtMC44IC0yLjkgTTEyMTQgMzk2bC0xLjAgLTIuNSBNMzY4IDU5OGwtMS4zIC0zLjggTTU0NCA0NThsLTEuMCAtMi45IE00NSA0NzhsMS4yIC0zLjAgTTc0IDQzMWwtMC4zIC0yLjcgTTgyOSA2MTVsMS4yIC0zLjkgTTEwNDQgNTc4bDAuOSAtMy42IE02MzAgNTU5bC0xLjMgLTMuNSBNMjA0IDQ1MGwtMS4yIC0yLjggTTI4MiA2MDZsLTEuMiAtMy44IE0xNTEgNDE0bDAuNiAtMi42IE0zNTAgNDY2bC0wLjEgLTIuOScgc3Ryb2tlPScjZmZmZmZmJyBzdHJva2Utb3BhY2l0eT0nMC4xMDAnIHN0cm9rZS13aWR0aD0nMS4zNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHBhdGggZD0nTTM3NyA0NjZsLTEuMSAtMi45IE0xMDMzIDQ5MmwtMS4wIC0zLjEgTTkgNjEzbDAuNyAtMy45IE0yNTIgNDgybC0wLjQgLTMuMCBNNzEwIDUzNGwxLjEgLTMuMyBNNjY0IDUzNGwwLjAgLTMuMyBNMjU5IDQ4M2wxLjMgLTMuMCBNMjA1IDQ1NWwwLjQgLTIuOCBNNzMyIDQyMmwwLjEgLTIuNiBNMTA3MyA0MDJsLTAuMSAtMi41IE0xNzIgNDI4bC0wLjMgLTIuNyBNNzI2IDUyNGwxLjUgLTMuMyBNMjY5IDQ3NWwwLjMgLTMuMCBNMTk2IDUyN2wxLjEgLTMuMyBNNzc4IDUzOGwtMC41IC0zLjQgTTc2MSA0MjNsLTAuNCAtMi42IE0xMDkgMzk2bC0wLjkgLTIuNSBNODM1IDU1MmwwLjQgLTMuNSBNMTIyIDUyM2wtMC4xIC0zLjMgTTk2MCA2MjBsMS4wIC0zLjkgTTk4NCA0NTVsLTAuOSAtMi44IE01ODIgNDM0bC0xLjIgLTIuNyBNMjM3IDYwOGwwLjcgLTMuOCBNODQzIDUyMmwwLjggLTMuMyBNODc5IDU4MWwtMC44IC0zLjYgTTQxOCA1MTdsMC41IC0zLjIgTTExNzcgNDYwbC0xLjIgLTIuOSBNMTIwOSA0NzBsMS4wIC0yLjkgTTMxOCA1MzlsLTEuMCAtMy40IE0zNzYgNTg1bC0xLjEgLTMuNyBNMjU2IDU1MmwtMC41IC0zLjUgTTI3IDU5MGwtMC41IC0zLjcgTTQwNCA1NDJsLTEuMyAtMy40IE02MjMgNDA3bC0wLjkgLTIuNSBNMTEzMiA1NjBsLTAuNCAtMy41IE0xMTUwIDQ4NGwtMS4zIC0zLjAgTTQ3MSA2MTdsMC4zIC0zLjkgTTQ0NSA0NDZsLTAuNSAtMi44IE04ODkgNTIxbDAuOCAtMy4zIE05NTUgNjAxbC0xLjggLTMuOCBNMzI5IDQ2NmwtMC4yIC0yLjkgTTE1OCA2MDJsMC4wIC0zLjggTTI4MyA1NDZsLTEuMiAtMy40IE0xMTI1IDQ4NWwxLjUgLTMuMCBNNDA1IDQxM2wxLjEgLTIuNiBNMTIxMCA0MThsMC41IC0yLjYgTTgwMCA1MTFsMC40IC0zLjIgTTc0MCA0MjRsLTEuMCAtMi42IE03OTkgNTM2bDEuMiAtMy40IE02MDQgNDExbDAuMSAtMi42IE0yMzYgNDIxbDEuMSAtMi42IE02ODEgNTcxbDAuOSAtMy42IE02MzMgNDY5bDAuMSAtMi45IE03NzUgNDE3bDEuMCAtMi42IE05MDUgNjA0bC0xLjUgLTMuOCBNNzY5IDM5M2wtMC41IC0yLjQgTTExOTIgNTU2bDAuMyAtMy41IE00OTYgNTg2bC0wLjYgLTMuNyBNMTI1NyA0NThsMS4xIC0yLjkgTTU5IDU3MmwwLjAgLTMuNiBNOTA5IDYxN2wtMC4zIC0zLjkgTTEwMTkgNDQ0bDAuNyAtMi44IE0xMDM4IDQ0NmwwLjggLTIuOCBNNDE5IDYwM2wtMS4xIC0zLjggTTQ5NSA1NDRsMC40IC0zLjQgTTIxNiA0MTZsMC4xIC0yLjYgTTEwMzAgNTI3bC0wLjYgLTMuMyBNLTE5IDUzOGwwLjYgLTMuNCBNOTkyIDUyNGwtMS42IC0zLjMgTTgzNyA0NjNsLTEuMCAtMi45IE0xMTAwIDQ1NmwwLjYgLTIuOCBNMTAyOCA0MTdsMC41IC0yLjYgTTIzOSA2MTFsLTEuMSAtMy44IE0xMTM2IDU0N2wtMC44IC0zLjQgTTQwMiA0ODJsLTEuMyAtMy4wIE05ODEgNjIwbC0wLjcgLTMuOSBNMTU3IDQ5NGwwLjUgLTMuMSBNNzI1IDQ1OGwtMC42IC0yLjkgTTY3NCA1OTRsMS4xIC0zLjcgTTU3NiA0MTRsMS4wIC0yLjYgTS00IDQzM2wtMC45IC0yLjcgTTgxOSA1NzVsMS4yIC0zLjYgTTc2MCA2MDFsMS43IC0zLjgnIHN0cm9rZT0nIzNmNmIyOCcgc3Ryb2tlLW9wYWNpdHk9JzAuMDc1JyBzdHJva2Utd2lkdGg9JzEuMjAnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxwYXRoIGQ9J000OTQgNzQzbC0wLjMgLTQuNyBNLTYgNzI0bC0xLjMgLTQuNiBNNiA2NjdsLTEuMSAtNC4yIE05NTEgNjg4bC0yLjEgLTQuMyBNMjI3IDYzMWwtMS42IC00LjAgTTQxOCA3MTZsLTIuMiAtNC41IE0xMjAgNzA5bC0xLjggLTQuNSBNMTIwNiA3MjFsMC41IC00LjUgTTg0MCA3MjBsLTEuNCAtNC41IE04NDQgNzA1bDEuNCAtNC40IE0zOTUgNzMzbDAuNSAtNC42IE0xMTYxIDY3M2wwLjcgLTQuMiBNNzc3IDc0MmwtMC41IC00LjcgTTIxOCA3NDBsLTIuMiAtNC43IE00NzIgNjY4bC0xLjQgLTQuMiBNMzMxIDY3OWwwLjYgLTQuMyBNNzIyIDcxMGwwLjMgLTQuNSBNMTEwIDY4OWwxLjUgLTQuMyBNNzQ0IDYyNmwtMS43IC0zLjkgTTE3NCA2OTBsLTAuNiAtNC4zIE05OTggNzQybC0wLjQgLTQuNyBNNDk4IDcyMmwtMS41IC00LjUgTTYwNiA2NjRsLTIuMCAtNC4yIE02MzMgNjYwbC0wLjIgLTQuMiBNNDc4IDY5OWwtMC4xIC00LjQgTTY2NyA3MzhsLTEuNCAtNC42IE05MTcgNjQ5bDEuMSAtNC4xIE0xMTM3IDY1NmwwLjEgLTQuMSBNMzAxIDcyOGwtMC43IC00LjYgTTUyMiA3NDRsLTEuMSAtNC43IE0xMTkgNzIybDAuMiAtNC41IE03NjEgNzIzbC0xLjAgLTQuNSBNMTA2NCA2MjhsLTAuNyAtMy45IE0xMjEzIDY4OGwxLjYgLTQuMyBNMzk3IDYzOGwtMS4yIC00LjAgTTczMyA3MTFsMC40IC00LjUgTTEyMTUgNzAzbDEuMiAtNC40IE0xMTYwIDYzOWwtMS44IC00LjAgTTEwMjggNzQxbDAuMyAtNC43IE0xMTgzIDYzMmwtMS4xIC00LjAgTTM3IDY3MGwyLjEgLTQuMiBNNzA1IDY4OGwtMS4yIC00LjMgTTEwMTEgNjg1bC0xLjIgLTQuMyBNNzA2IDYzOWwtMC4xIC00LjAgTTMxNSA3NDRsMC44IC00LjcgTTUzMSA3MjNsLTAuNyAtNC42IE01MzUgNjM1bDAuNiAtNC4wIE04MDggNjMzbDAuOCAtNC4wIE0xMDM1IDY0M2wwLjcgLTQuMCBNODA1IDcwMWwtMS4yIC00LjQgTTY5NyA2OTBsLTEuNCAtNC4zIE0xNjkgNzIzbDEuNyAtNC42IE03NzkgNjM3bDAuMSAtNC4wIE05MTMgNjg4bC0wLjggLTQuMyBNNzcxIDY3MmwtMS4zIC00LjIgTTMwMyA2NDRsMS40IC00LjAgTTY4MiA3MTRsLTAuOSAtNC41IE0yMDYgNzA1bC0xLjggLTQuNCBNMTk4IDcwMWwtMi4wIC00LjQgTTc4IDY5MGwwLjcgLTQuMyBNMjExIDYyM2wxLjUgLTMuOSBNMzggNjMzbDEuOSAtNC4wIE0xMjEzIDcwMmwxLjUgLTQuNCBNNzA4IDY2OGwwLjMgLTQuMiBNMzA2IDcyOWwwLjkgLTQuNiBNMzk3IDYyOWwwLjAgLTQuMCBNMzE5IDc0MmwxLjYgLTQuNyBNMTI1MSA2OTBsLTEuNCAtNC4zIE02OTQgNzA5bC0wLjQgLTQuNSBNODIgNjMxbC0xLjYgLTQuMCBNMzU0IDY1NGwxLjIgLTQuMSBNMTMxIDcyM2wtMC43IC00LjYgTTk3NyA2OTBsMS4yIC00LjMgTTExODIgNzMybC0wLjEgLTQuNiBNMzc2IDY3OWwtMS43IC00LjMgTTk1OCA2OTFsMS45IC00LjMgTTM1NCA2NDBsMC4yIC00LjAgTTEyNjAgNzA0bDAuNSAtNC40IE03NzQgNjk4bDIuMCAtNC40IE0xNDcgNjM3bDAuOCAtNC4wIE0xMDE2IDY2M2wtMS4wIC00LjIgTTQwMCA3MDJsLTAuMiAtNC40IE04MTcgNjI4bDAuOSAtMy45JyBzdHJva2U9JyNmZmZmZmYnIHN0cm9rZS1vcGFjaXR5PScwLjE0NScgc3Ryb2tlLXdpZHRoPScxLjcwJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNOTYzIDY5N2wwLjYgLTQuNCBNMTIwMyA3MjFsMC43IC00LjUgTTI1NyA3MTBsLTEuOCAtNC41IE0xMDkgNzM4bDEuOCAtNC42IE0xODYgNjI5bC0xLjAgLTQuMCBNMTg0IDY1NWwtMS40IC00LjEgTTczNiA2NTJsLTEuMiAtNC4xIE0yOTEgNzE2bC0xLjkgLTQuNSBNNDAgNzM2bC0wLjUgLTQuNiBNMTcgNzM0bDAuMyAtNC42IE02NjMgNjgxbC0xLjggLTQuMyBNMjU5IDcyOWwtMi4wIC00LjYgTTg2NiA2MjNsLTAuNiAtMy45IE0xMDA5IDczMWwtMS44IC00LjYgTTQxMyA2NDdsLTAuNCAtNC4xIE02NjcgNjMxbC0wLjggLTQuMCBNMjI2IDY1NGwxLjQgLTQuMSBNMjE0IDY3NGwtMS44IC00LjIgTTExMjIgNzIzbC0wLjMgLTQuNiBNOTA1IDYyN2wwLjEgLTMuOSBNOTg5IDY1OGwtMC41IC00LjEgTTM0NCA2MzNsMC41IC00LjAgTTM2IDY0NmwxLjUgLTQuMSBNNzYgNjk5bDEuNiAtNC40IE00MjEgNjk5bDAuOCAtNC40IE0xMjY0IDY2OWwxLjkgLTQuMiBNMTI3MCA3MDlsMS40IC00LjUgTTY4OCA2NzZsMC41IC00LjMgTTEwNDAgNzEybC0wLjggLTQuNSBNMTA0NCA2NjdsLTEuMiAtNC4yIE02MTUgNjMybDEuMyAtNC4wIE0yNTkgNjMxbC0xLjggLTQuMCBNNDkyIDY1NmwxLjUgLTQuMSBNMTIzNCA2NjhsLTAuNCAtNC4yIE02MjIgNjczbC0wLjAgLTQuMiBNNzQ3IDY4MmwtMC45IC00LjMgTTgwNCA2NThsLTAuOSAtNC4xIE0xOTYgNzI5bC0xLjggLTQuNiBNMjQyIDYzOWwwLjIgLTQuMCBNMjk3IDYzM2wwLjYgLTQuMCBNMTU4IDY2NGwtMC44IC00LjIgTTExNzkgNzQ0bC0wLjMgLTQuNyBNMTA0MyA3MjBsLTEuNSAtNC41IE01NDEgNjU5bDEuOSAtNC4xIE05NzAgNjU5bC0wLjYgLTQuMSBNMzkzIDczN2wtMC42IC00LjYgTTEwNjMgNzA3bC0wLjEgLTQuNSBNNDcwIDY1MWwtMS41IC00LjEgTTExMTUgNzQwbC0wLjcgLTQuNyBNNTAwIDcyNmwtMC41IC00LjYgTTEwMzQgNjU5bDEuNyAtNC4xIE0xMjgzIDczNmwxLjUgLTQuNiBNNjUyIDczMWwyLjIgLTQuNiBNOTQwIDY0MWwxLjkgLTQuMCBNMTAzIDcyOGwyLjIgLTQuNicgc3Ryb2tlPScjM2Y2YjI4JyBzdHJva2Utb3BhY2l0eT0nMC4xMDUnIHN0cm9rZS13aWR0aD0nMS41MCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PC9nPjwvc3ZnPg==&quot;) 82% 20.36% / 100% 21.35% no-repeat, radial-gradient(70.31% 14.61% at 62% 53.37%, rgba(255,255,242,.18) 0%, rgba(255,255,242,0) 74%), radial-gradient(93.75% 18.54% at 22% 84.26%, rgba(250,255,236,.20) 0%, rgba(250,255,236,0) 78%), linear-gradient(180deg, #a8d9f6 0%, #b4def7 7.30%, #c4e6fa 13.20%, #d9eefa 15.73%, #e9f3ee 16.85%, #e2efd8 17.41%, #d3e4be 18.54%, #c3dbaa 20.22%, #b3d295 22.47%, #abd087 25.28%, #a6cc81 28.09%, #a3ca7e 31.46%, #a1c87c 39.32%, #a0c77b 50.56%, #9fc67a 67.41%, #9fc67a 95.50%);color:#091f30">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -1096,7 +1226,7 @@
           <p class="g-geom">radius 16px · 1px rule</p>
           <p class="g-type">Hind · IBM Plex Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-light">light</span><span class="g-tag">glossy</span><span class="g-tag">translucent</span><span class="g-tag">2000s</span></div>
+        <div class="g-meta"><span class="g-tag">2000s</span><span class="g-tag">marketing</span><span class="g-tag">app</span></div>
         <div class="g-links">
           <a class="primary" href="kits/frutiger-aero/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -1105,7 +1235,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark cold geometric instrument hud">
+    <article class="g-card" data-tags="dark future technical precise cool dashboard tool"
+      data-tone="dark"
+      data-era="future"
+      data-mood="technical precise cool"
+      data-use="dashboard tool">
       <div class="g-preview" style="background:radial-gradient(80% 60% at 63% 38%, #0B2233 0%, transparent 62%), radial-gradient(120% 70% at 14% 96%, #0B2233 0%, transparent 72%), repeating-linear-gradient(90deg, rgba(255,255,255,.028) 0 1px, transparent 1px 120px), repeating-linear-gradient(0deg, rgba(255,255,255,.024) 0 1px, transparent 1px 120px), url(&quot;data:image/svg+xml;utf8,&lt;svg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; width=&#x27;36&#x27; height=&#x27;20.7846&#x27;&gt;&lt;g fill=&#x27;none&#x27; stroke=&#x27;%23ffffff&#x27; stroke-opacity=&#x27;0.0495&#x27; stroke-width=&#x27;1&#x27;&gt;&lt;path d=&#x27;M12,10.39L6,20.78L-6,20.78L-12,10.39L-6,0L6,0Z M30,0L24,10.39L12,10.39L6,0L12,-10.39L24,-10.39Z M30,20.78L24,31.17L12,31.17L6,20.78L12,10.39L24,10.39Z M48,10.39L42,20.78L30,20.78L24,10.39L30,0L42,0Z&#x27;/&gt;&lt;/g&gt;&lt;/svg&gt;&quot;) 0 0/72px 41.57px repeat, linear-gradient(180deg, #05080D 0%, #030609 100%);color:#E8F2F8">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -1125,7 +1259,7 @@
           <p class="g-geom">chamfer 16px · 1px rule</p>
           <p class="g-type">Chakra Petch · JetBrains Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">cold</span><span class="g-tag">geometric</span><span class="g-tag">instrument</span></div>
+        <div class="g-meta"><span class="g-tag">future</span><span class="g-tag">dashboard</span><span class="g-tag">tool</span></div>
         <div class="g-links">
           <a class="primary" href="kits/azure-technologies/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -1134,7 +1268,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark terminal monochrome phosphor technical">
+    <article class="g-card" data-tags="dark 1970s technical precise nostalgic tool docs"
+      data-tone="dark"
+      data-era="1970s"
+      data-mood="technical precise nostalgic"
+      data-use="tool docs">
       <div class="g-preview" style="background:radial-gradient(80% 60% at 63% 38%, #072A19 0%, transparent 62%), radial-gradient(120% 70% at 14% 96%, #072A19 0%, transparent 72%), repeating-linear-gradient(90deg, rgba(255,255,255,.028) 0 1px, transparent 1px 120px), repeating-linear-gradient(0deg, rgba(255,255,255,.024) 0 1px, transparent 1px 120px), repeating-linear-gradient(0deg,rgba(255,255,255,0.035) 0 1px,transparent 1px 6px), linear-gradient(180deg, #020704 0%, #010302 100%);color:#C8EED4">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -1154,7 +1292,7 @@
           <p class="g-geom">radius 0px · 1px rule</p>
           <p class="g-type">Chakra Petch · JetBrains Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">terminal</span><span class="g-tag">monochrome</span><span class="g-tag">phosphor</span></div>
+        <div class="g-meta"><span class="g-tag">1970s</span><span class="g-tag">tool</span><span class="g-tag">docs</span></div>
         <div class="g-links">
           <a class="primary" href="kits/mainframe-access/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -1163,7 +1301,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark pastel dreamy soft nocturnal">
+    <article class="g-card" data-tags="dark dreamy soft calm marketing app"
+      data-tone="dark"
+      data-era=""
+      data-mood="dreamy soft calm"
+      data-use="marketing app">
       <div class="g-preview" style="background:radial-gradient(80% 60% at 63% 38%, #43223B 0%, transparent 62%), radial-gradient(120% 70% at 14% 96%, #43223B 0%, transparent 72%), repeating-linear-gradient(90deg, rgba(255,255,255,.028) 0 1px, transparent 1px 120px), repeating-linear-gradient(0deg, rgba(255,255,255,.024) 0 1px, transparent 1px 120px), radial-gradient(circle at 22% 28%,rgba(255,255,255,0.0234) 0 7px,transparent 8px), radial-gradient(circle at 68% 16%,rgba(255,255,255,0.0151) 0 5px,transparent 6px), radial-gradient(circle at 82% 62%,rgba(255,255,255,0.0179) 0 6px,transparent 7px), radial-gradient(circle at 38% 74%,rgba(255,255,255,0.0124) 0 4px,transparent 5px), radial-gradient(circle at 8% 86%,rgba(255,255,255,0.011) 0 5px,transparent 6px), radial-gradient(circle at 52% 46%,rgba(255,255,255,0.0138) 0 3px,transparent 4px), radial-gradient(circle at 92% 30%,rgba(255,255,255,0.0124) 0 6px,transparent 7px), radial-gradient(circle at 30% 6%,rgba(255,255,255,0.0151) 0 4px,transparent 5px), radial-gradient(circle at 74% 90%,rgba(255,255,255,0.011) 0 5px,transparent 6px) 0 0/100% 100% no-repeat, linear-gradient(180deg, #160C13 0%, #12090F 100%);color:#F8EFF3">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -1183,7 +1325,7 @@
           <p class="g-geom">radius 6px · 1px rule</p>
           <p class="g-type">Chakra Petch · JetBrains Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">pastel</span><span class="g-tag">dreamy</span><span class="g-tag">soft</span></div>
+        <div class="g-meta"><span class="g-tag">marketing</span><span class="g-tag">app</span></div>
         <div class="g-links">
           <a class="primary" href="kits/pastel-district/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -1192,7 +1334,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark gothic ornate ritual romantic">
+    <article class="g-card" data-tags="dark ornate dreamy bold editorial portfolio"
+      data-tone="dark"
+      data-era=""
+      data-mood="ornate dreamy bold"
+      data-use="editorial portfolio">
       <div class="g-preview" style="background:radial-gradient(80% 60% at 63% 38%, rgba(43, 10, 18, .66) 0%, transparent 62%), radial-gradient(120% 70% at 14% 96%, rgba(43, 10, 18, .66) 0%, transparent 72%), repeating-linear-gradient(90deg, rgba(255,255,255,.028) 0 1px, transparent 1px 120px), repeating-linear-gradient(0deg, rgba(255,255,255,.024) 0 1px, transparent 1px 120px), url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMDAgNDQwJyB3aWR0aD0nMzAwJyBoZWlnaHQ9JzQ0MCcgcHJlc2VydmVBc3BlY3RSYXRpbz0neE1pZFlNaWQgbWVldCc+PGcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZmZmJyBzdHJva2Utb3BhY2l0eT0nMC4wNzE1JyBzdHJva2Utd2lkdGg9JzEuMTUnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCc+PHBhdGggZD0nTTIyMy40IDIxNS4yUTIzOC4wIDI2NC4xIDE5OS43IDI5Ny45UTE5MC4wIDI1MC4zIDE5OC4yIDIyMS41WicvPjxwYXRoIGQ9J00xOTkuNyAyOTcuOVExNjQuNyAzMzUuMCAxMTYuMyAzMTguN1ExNTIuNiAyODYuNSAxODEuNyAyNzkuMlonLz48cGF0aCBkPSdNMTE2LjMgMzE4LjdRNjYuNiAzMDYuOSA1Ni42IDI1Ni44UTEwMi42IDI3Mi4xIDEyMy41IDI5My43WicvPjxwYXRoIGQ9J001Ni42IDI1Ni44UTQyLjAgMjA3LjkgODAuMyAxNzQuMVE5MC4wIDIyMS43IDgxLjggMjUwLjVaJy8+PHBhdGggZD0nTTgwLjMgMTc0LjFRMTE1LjMgMTM3LjAgMTYzLjcgMTUzLjNRMTI3LjQgMTg1LjUgOTguMyAxOTIuOFonLz48cGF0aCBkPSdNMTYzLjcgMTUzLjNRMjEzLjQgMTY1LjEgMjIzLjQgMjE1LjJRMTc3LjQgMTk5LjkgMTU2LjUgMTc4LjNaJy8+PHBhdGggZD0nTTE5OC4zIDE4Ni45UTE5OS42IDE5Mi41IDIwMC4xIDE5NS4zUTIwMC41IDE5OC4xIDIwMC44IDIwMC43UTIwMS4xIDIwMy40IDIwMS41IDIwNS45UTIwMS44IDIwOC40IDIwMi4yIDIxMC44UTIwMi43IDIxMy4yIDIwMy4zIDIxNS40UTIwMy45IDIxNy43IDIwNC43IDIxOS45UTIwNS41IDIyMi4xIDIwNi41IDIyNC4zUTIwNy41IDIyNi41IDIwOC41IDIyOC45UTIwOS42IDIzMS4yIDIxMC42IDIzMy42UTIxMS42IDIzNi4xIDIxMi40IDIzOC42UTIxMy4yIDI0MS4yIDIxMy43IDI0My45UTIxNC4yIDI0Ni41IDIxNC4zIDI0OS4yUTIxNC40IDI1MS45IDIxMy45IDI1NC42UTIxMy41IDI1Ny4yIDIxMi41IDI1OS43UTIxMS42IDI2Mi4yIDIxMC4xIDI2NC41UTIwOC42IDI2Ni44IDIwNi44IDI2OC43UTIwNC45IDI3MC43IDIwMi43IDI3Mi40UTIwMC42IDI3NC4xIDE5OC4yIDI3NS41UTE5NS45IDI3Ni45IDE5My41IDI3OC4xUTE5MS4yIDI3OS4yIDE4OC45IDI4MC4zUTE4Ni42IDI4MS4zIDE4NC40IDI4Mi40UTE4Mi4zIDI4My40IDE4MC4zIDI4NC40UTE3OC4zIDI4NS41IDE3Ni41IDI4Ni43UTE3NC43IDI4Ny45IDE3Mi45IDI4OS4zUTE3MS4yIDI5MC43IDE2OS41IDI5Mi4yUTE2Ny44IDI5My43IDE2Ni4wIDI5NS4zUTE2NC4yIDI5Ni45IDE2Mi4zIDI5OC41UTE2MC40IDMwMC4xIDE1OC40IDMwMS42UTE1Ni4zIDMwMy4xIDE1NC4wIDMwNC4yUTE1MS44IDMwNS40IDE0OS40IDMwNi4yUTE0Ny4wIDMwNy4wIDE0NC41IDMwNy40UTE0Mi4wIDMwNy43IDEzOS41IDMwNy41UTEzNy4wIDMwNy4zIDEzNC42IDMwNi43UTEzMi4xIDMwNi4wIDEyOS44IDMwNC44UTEyNy41IDMwMy43IDEyNS40IDMwMi4yUTEyMy4zIDMwMC44IDEyMS40IDI5OS4xUTExOS41IDI5Ny40IDExNy44IDI5NS42UTExNi4xIDI5My44IDExNC41IDI5Mi4xUTExMi45IDI5MC40IDExMS40IDI4OC44UTEwOS45IDI4Ny4xIDEwOC4zIDI4NS43UTEwNi44IDI4NC4zIDEwNS4yIDI4My4wUTEwMy42IDI4MS43IDEwMS45IDI4MC42UTEwMC4xIDI3OS40IDk4LjMgMjc4LjNROTYuNCAyNzcuMiA5NC41IDI3Ni4xUTkyLjYgMjc1LjAgOTAuNiAyNzMuN1E4OC42IDI3Mi41IDg2LjcgMjcxLjFRODQuOSAyNjkuNiA4My4yIDI2OC4wUTgxLjUgMjY2LjMgODAuMSAyNjQuNFE3OC44IDI2Mi40IDc3LjggMjYwLjNRNzYuOCAyNTguMiA3Ni4zIDI1NS45UTc1LjggMjUzLjYgNzUuNyAyNTEuMlE3NS43IDI0OC45IDc2LjAgMjQ2LjVRNzYuNCAyNDQuMSA3Ny4xIDI0MS44UTc3LjkgMjM5LjYgNzguOCAyMzcuNFE3OS44IDIzNS4yIDgwLjkgMjMzLjJRODIuMCAyMzEuMiA4My4xIDIyOS4zUTg0LjEgMjI3LjQgODUuMSAyMjUuNlE4Ni4xIDIyMy44IDg3LjAgMjIyLjBRODcuOCAyMjAuMiA4OC41IDIxOC40UTg5LjEgMjE2LjcgODkuNiAyMTQuOFE5MC4yIDIxMi45IDkwLjYgMjExLjBROTEuMCAyMDkuMCA5MS41IDIwNy4wUTkxLjkgMjA0LjkgOTIuNSAyMDIuOVE5My4wIDIwMC44IDkzLjggMTk4LjdROTQuNSAxOTYuNiA5NS42IDE5NC43UTk2LjYgMTkyLjcgOTcuOSAxOTEuMFE5OS4yIDE4OS4yIDEwMC45IDE4Ny44UTEwMi41IDE4Ni40IDEwNC40IDE4NS4zUTEwNi4zIDE4NC4yIDEwOC40IDE4My41UTExMC41IDE4Mi44IDExMi43IDE4Mi41UTExNC45IDE4Mi4yIDExNy4xIDE4Mi4yUTExOS40IDE4Mi4yIDEyMS41IDE4Mi41UTEyMy43IDE4Mi43IDEyNS44IDE4My4xUTEyNy45IDE4My41IDEyOS45IDE4My45UTEzMS45IDE4NC40IDEzMy43IDE4NC43UTEzNS42IDE4NS4xIDEzNy40IDE4NS4zUTEzOS4yIDE4NS41IDE0MS4wIDE4NS42UTE0Mi43IDE4NS43IDE0NC41IDE4NS42UTE0Ni4zIDE4NS41IDE0OC4xIDE4NS4zUTE1MC4wIDE4NS4yIDE1MS45IDE4NS4wUTE1My45IDE4NC44IDE1NS44IDE4NC43UTE1Ny44IDE4NC42IDE1OS45IDE4NC43UTE2MS45IDE4NC44IDE2My45IDE4NS4yUTE2NS45IDE4NS42IDE2Ny44IDE4Ni4zUTE2OS43IDE4Ny4wIDE3MS40IDE4OC4wUTE3My4xIDE4OS4xIDE3NC42IDE5MC41UTE3Ni4xIDE5MS44IDE3Ny4yIDE5My41UTE3OC40IDE5NS4yIDE3OS4zIDE5Ny4wUTE4MC4yIDE5OC45IDE4MC44IDIwMC45UTE4MS40IDIwMi44IDE4MS43IDIwNC44UTE4Mi4xIDIwNi44IDE4Mi40IDIwOC44UTE4Mi42IDIxMC43IDE4Mi44IDIxMi42UTE4My4wIDIxNC40IDE4My4yIDIxNi4yUTE4My40IDIxNy45IDE4My43IDIxOS41UTE4NC4wIDIyMS4yIDE4NC40IDIyMi43UTE4NC45IDIyNC4zIDE4NS41IDIyNS44UTE4Ni4wIDIyNy40IDE4Ni43IDIyOC45UTE4Ny40IDIzMC41IDE4OC4xIDIzMi4yUTE4OC44IDIzMy44IDE4OS40IDIzNS41UTE5MC4wIDIzNy4zIDE5MC41IDIzOS4xUTE5MS4wIDI0MC45IDE5MS4yIDI0Mi43UTE5MS40IDI0NC42IDE5MS4zIDI0Ni40UTE5MS4yIDI0OC4zIDE5MC43IDI1MC4wUTE5MC4yIDI1MS44IDE4OS40IDI1My41UTE4OC42IDI1NS4xIDE4Ny40IDI1Ni42UTE4Ni4zIDI1OC4xIDE4NC45IDI1OS40UTE4My41IDI2MC42IDE4MS45IDI2MS43UTE4MC40IDI2Mi44IDE3OC43IDI2My42UTE3Ny4xIDI2NC41IDE3NS40IDI2NS4zUTE3My44IDI2Ni4wIDE3Mi4zIDI2Ni43UTE3MC43IDI2Ny4zIDE2OS4yIDI2OC4wUTE2Ny44IDI2OC43IDE2Ni41IDI2OS40UTE2NS4xIDI3MC4xIDE2My45IDI3MS4wUTE2Mi43IDI3MS44IDE2MS41IDI3Mi43UTE2MC4zIDI3My43IDE1OS4xIDI3NC43UTE1Ny45IDI3NS43IDE1Ni43IDI3Ni44UTE1NS41IDI3Ny44IDE1NC4xIDI3OC44UTE1Mi44IDI3OS45IDE1MS40IDI4MC43UTE0OS45IDI4MS42IDE0OC40IDI4Mi4zUTE0Ni44IDI4My4wIDE0NS4yIDI4My40UTE0My41IDI4My44IDE0MS45IDI4My44UTE0MC4yIDI4My45IDEzOC41IDI4My42UTEzNi45IDI4My4zIDEzNS4zIDI4Mi43UTEzMy43IDI4Mi4xIDEzMi4yIDI4MS4yUTEzMC43IDI4MC4zIDEyOS40IDI3OS4zUTEyOC4wIDI3OC4yIDEyNi44IDI3Ny4wUTEyNS42IDI3NS44IDEyNC41IDI3NC42UTEyMy41IDI3My40IDEyMi40IDI3Mi4yUTEyMS40IDI3MS4xIDEyMC41IDI3MC4wUTExOS41IDI2OS4wIDExOC41IDI2OC4wUTExNy41IDI2Ny4xIDExNi40IDI2Ni4yUTExNS40IDI2NS40IDExNC4zIDI2NC43UTExMy4xIDI2My45IDExMS45IDI2My4yUTExMC43IDI2Mi40IDEwOS41IDI2MS42UTEwOC4yIDI2MC45IDEwNy4wIDI2MC4wUTEwNS44IDI1OS4xIDEwNC42IDI1OC4xUTEwMy41IDI1Ny4xIDEwMi41IDI1NS45UTEwMS41IDI1NC44IDEwMC43IDI1My41UTEwMC4wIDI1Mi4yIDk5LjUgMjUwLjdROTkuMCAyNDkuMyA5OC44IDI0Ny44UTk4LjYgMjQ2LjMgOTguNyAyNDQuN1E5OC44IDI0My4yIDk5LjIgMjQxLjdROTkuNiAyNDAuMiAxMDAuMiAyMzguN1ExMDAuNyAyMzcuMyAxMDEuNCAyMzUuOVExMDIuMSAyMzQuNiAxMDIuOSAyMzMuM1ExMDMuNiAyMzIuMSAxMDQuMyAyMzAuOVExMDUuMCAyMjkuNyAxMDUuNyAyMjguNlExMDYuMyAyMjcuNSAxMDYuOCAyMjYuNFExMDcuNCAyMjUuMyAxMDcuOCAyMjQuMlExMDguMiAyMjMuMCAxMDguNiAyMjEuOVExMDguOSAyMjAuNyAxMDkuMiAyMTkuNVExMDkuNSAyMTguMiAxMDkuOCAyMTcuMFExMTAuMiAyMTUuNyAxMTAuNiAyMTQuNFExMTEuMCAyMTMuMSAxMTEuNiAyMTEuOVExMTIuMSAyMTAuNyAxMTIuOSAyMDkuNVExMTMuNiAyMDguNCAxMTQuNSAyMDcuNFExMTUuNSAyMDYuNCAxMTYuNSAyMDUuNlExMTcuNiAyMDQuOSAxMTguOSAyMDQuM1ExMjAuMSAyMDMuOCAxMjEuNSAyMDMuNVExMjIuOCAyMDMuMiAxMjQuMiAyMDMuMVExMjUuNiAyMDMuMCAxMjcuMCAyMDMuMVExMjguMyAyMDMuMyAxMjkuNyAyMDMuNVExMzEuMCAyMDMuNyAxMzIuMiAyMDQuMFExMzMuNSAyMDQuMyAxMzQuNyAyMDQuNlExMzUuOSAyMDQuOSAxMzcuMCAyMDUuMlExMzguMSAyMDUuNCAxMzkuMiAyMDUuNVExNDAuMiAyMDUuNyAxNDEuMyAyMDUuN1ExNDIuNCAyMDUuOCAxNDMuNCAyMDUuOFExNDQuNSAyMDUuNyAxNDUuNiAyMDUuN1ExNDYuNyAyMDUuNiAxNDcuOSAyMDUuNlExNDkuMCAyMDUuNSAxNTAuMiAyMDUuNVExNTEuNCAyMDUuNiAxNTIuNiAyMDUuN1ExNTMuOCAyMDUuOSAxNTQuOSAyMDYuMlExNTYuMCAyMDYuNSAxNTcuMSAyMDcuMVExNTguMSAyMDcuNiAxNTkuMSAyMDguM1ExNjAuMCAyMDkuMSAxNjAuOCAyMTAuMFExNjEuNSAyMTAuOSAxNjIuMSAyMTEuOVExNjIuNyAyMTMuMCAxNjMuMSAyMTQuMVExNjMuNSAyMTUuMyAxNjMuOCAyMTYuNVExNjQuMCAyMTcuNyAxNjQuMiAyMTguOFExNjQuMyAyMjAuMCAxNjQuNCAyMjEuMVExNjQuNSAyMjIuMyAxNjQuNSAyMjMuM1ExNjQuNiAyMjQuNCAxNjQuNyAyMjUuNFExNjQuOCAyMjYuMyAxNjQuOSAyMjcuM1ExNjUuMSAyMjguMiAxNjUuMyAyMjkuMVExNjUuNiAyMzAuMCAxNjUuOSAyMzAuOVExNjYuMiAyMzEuNyAxNjYuNSAyMzIuN1ExNjYuOCAyMzMuNiAxNjcuMiAyMzQuNVExNjcuNSAyMzUuNCAxNjcuOCAyMzYuNFExNjguMCAyMzcuNCAxNjguMiAyMzguNFExNjguMyAyMzkuNCAxNjguMyAyNDAuNFExNjguNCAyNDEuNCAxNjguMiAyNDIuNFExNjguMCAyNDMuNCAxNjcuNiAyNDQuNFExNjcuMiAyNDUuMyAxNjYuNiAyNDYuMlExNjYuMSAyNDcuMCAxNjUuMyAyNDcuOFExNjQuNiAyNDguNSAxNjMuOCAyNDkuMVExNjIuOSAyNDkuNyAxNjIuMCAyNTAuMlExNjEuMSAyNTAuNyAxNjAuMiAyNTEuMVExNTkuMiAyNTEuNiAxNTguMyAyNTEuOVExNTcuNCAyNTIuMiAxNTYuNiAyNTIuNlExNTUuNyAyNTIuOSAxNTUuMCAyNTMuMlExNTQuMiAyNTMuNSAxNTMuNSAyNTMuOVExNTIuOCAyNTQuMiAxNTIuMSAyNTQuNlExNTEuNCAyNTUuMCAxNTAuOCAyNTUuNVExNTAuMiAyNTYuMCAxNDkuNSAyNTYuNVExNDguOSAyNTYuOSAxNDguMiAyNTcuNFExNDcuNSAyNTcuOSAxNDYuOCAyNTguNFExNDYuMSAyNTguOCAxNDUuMyAyNTkuMlExNDQuNSAyNTkuNSAxNDMuNyAyNTkuOFExNDIuOSAyNjAuMCAxNDIuMSAyNjAuMVExNDEuMiAyNjAuMiAxNDAuNCAyNjAuMVExMzkuNSAyNjAuMCAxMzguNyAyNTkuN1ExMzcuOSAyNTkuNCAxMzcuMSAyNTkuMFExMzYuMyAyNTguNiAxMzUuNiAyNTguMVExMzUuMCAyNTcuNSAxMzQuMyAyNTYuOVExMzMuNyAyNTYuMyAxMzMuMiAyNTUuN1ExMzIuNiAyNTUuMCAxMzIuMSAyNTQuNFExMzEuNiAyNTMuNyAxMzEuMiAyNTMuMVExMzAuNyAyNTIuNSAxMzAuMyAyNTIuMFExMjkuOSAyNTEuNSAxMjkuNCAyNTEuMFExMjkuMCAyNTAuNSAxMjguNSAyNTAuMVExMjguMCAyNDkuNiAxMjcuNSAyNDkuM1ExMjcuMCAyNDguOSAxMjYuNSAyNDguNVExMjUuOSAyNDguMSAxMjUuNCAyNDcuN1ExMjQuOSAyNDcuMiAxMjQuNCAyNDYuOFExMjMuOSAyNDYuMyAxMjMuNCAyNDUuOFExMjMuMCAyNDUuMyAxMjIuNiAyNDQuN1ExMjIuMyAyNDQuMSAxMjIuMCAyNDMuNVExMjEuOCAyNDIuOCAxMjEuNyAyNDIuMlExMjEuNiAyNDEuNSAxMjEuNiAyNDAuOFExMjEuNyAyNDAuMSAxMjEuOCAyMzkuNFExMjIuMCAyMzguNyAxMjIuMyAyMzguMFExMjIuNSAyMzcuNCAxMjIuOSAyMzYuOFExMjMuMiAyMzYuMSAxMjMuNiAyMzUuNlExMjQuMCAyMzUuMCAxMjQuNCAyMzQuNVExMjQuNyAyMzQuMCAxMjUuMSAyMzMuNVExMjUuNSAyMzMuMCAxMjUuOCAyMzIuNlExMjYuMSAyMzIuMSAxMjYuNCAyMzEuN1ExMjYuNiAyMzEuMiAxMjYuOCAyMzAuOFExMjcuMSAyMzAuNCAxMjcuMyAyMjkuOVExMjcuNSAyMjkuNCAxMjcuNiAyMjkuMFExMjcuOCAyMjguNSAxMjguMCAyMjguMFExMjguMiAyMjcuNiAxMjguNSAyMjcuMVExMjguNyAyMjYuNiAxMjkuMCAyMjYuMlExMjkuMyAyMjUuOCAxMjkuNyAyMjUuNFExMzAuMCAyMjUuMSAxMzAuNSAyMjQuOFExMzAuOSAyMjQuNSAxMzEuNCAyMjQuM1ExMzEuOSAyMjQuMSAxMzIuNCAyMjQuMFExMzIuOSAyMjMuOSAxMzMuNSAyMjMuOVExMzQuMCAyMjMuOSAxMzQuNiAyMjMuOVExMzUuMSAyMjQuMCAxMzUuNiAyMjQuMVExMzYuMSAyMjQuMyAxMzYuNiAyMjQuNFExMzcuMSAyMjQuNiAxMzcuNiAyMjQuOFExMzguMCAyMjUuMCAxMzguNCAyMjUuMlExMzguOCAyMjUuMyAxMzkuMiAyMjUuNVExMzkuNiAyMjUuNiAxNDAuMCAyMjUuN1ExNDAuMyAyMjUuOCAxNDAuNyAyMjUuOVExNDEuMCAyMjYuMCAxNDEuNCAyMjYuMVExNDEuNyAyMjYuMSAxNDIuMSAyMjYuMicvPjxwYXRoIGQ9J00xNDAgMzIyQzE0MCAzNTYgMTMwIDM4NiAxMTYgNDMwJy8+PHBhdGggZD0nTTEzNS4wIDM1Mi4wTDE0Ny4wIDM0Mi4wJy8+PHBhdGggZD0nTTEyNi4wIDM4Mi4wTDExNC4wIDM3Mi4wJy8+PHBhdGggZD0nTTExOC4wIDQwOC4wTDEzMC4wIDM5OC4wJy8+PHBhdGggZD0nTTE1OC4wIDMxNC4wUTE2OC4wIDMzMC4wIDE2MC4wIDM0NC4wJy8+PHBhdGggZD0nTTE0OS40IDMyNC40UTE1OS40IDM0MC40IDE1MS40IDM1NC40Jy8+PHBhdGggZD0nTTE0MC4wIDMyOC4wUTE1MC4wIDM0NC4wIDE0Mi4wIDM1OC4wJy8+PHBhdGggZD0nTTEzMC42IDMyNC40UTE0MC42IDM0MC40IDEzMi42IDM1NC40Jy8+PHBhdGggZD0nTTEyMi4wIDMxNC4wUTEzMi4wIDMzMC4wIDEyNC4wIDM0NC4wJy8+PHBhdGggZD0nTTEyOC4wIDM5Ni4wTDEzOS44IDQwMS41TDEzNS44IDM5OC44TDE0Ny4xIDQwMC40TDE0Mi40IDM5Ni43TDE1My4wIDM5Ny4yTDE0OC4xIDM5My4zTDE1OC4wIDM5Mi43TDE1My4zIDM4OS4xTDE2Mi40IDM4Ny40TDE1OC4yIDM4NC40TDE2Ni40IDM4MS40TDE2Mi44IDM3OS4zTDE3MC4zIDM3NS4yTDE2Ny4zIDM3NC4xTDE3NC4wIDM2OC44TDE3Ny43IDM2Mi40TDE3MC40IDM2My41TDE2My4xIDM2NC42TDE2Ni4wIDM2NS43TDE1NS45IDM2NS44TDE1OS41IDM2Ny45TDE0OC45IDM2Ny40TDE1My4xIDM3MC40TDE0Mi4zIDM2OS41TDE0Ni45IDM3My4xTDEzNi4yIDM3Mi40TDE0MS4wIDM3Ni40TDEzMS4wIDM3Ni43TDEzNS43IDM4MC40TDEyNy4zIDM4My4wTDEzMS4zIDM4NS43WicvPjxwYXRoIGQ9J00xMjguMCAzOTYuMEwxNzcuNyAzNjIuNCcvPjxwYXRoIGQ9J00xNDIuOSAzODUuOUwxNTQuOCAzOTIuOCcvPjxwYXRoIGQ9J00xNDIuOSAzODUuOUwxNDEuMCAzNzIuNCcvPjxwYXRoIGQ9J00xNTUuNCAzNzcuNUwxNjUuOSAzODIuNScvPjxwYXRoIGQ9J00xNTUuNCAzNzcuNUwxNTQuOCAzNjUuOScvPjxwYXRoIGQ9J00xNjYuOCAzNjkuOEwxNzQuNyAzNzAuOCcvPjxwYXRoIGQ9J00xNjYuOCAzNjkuOEwxNjguOSAzNjIuMicvPjxwYXRoIGQ9J00xMjAuMCA0MzIuMEwxMTguMyA0MjIuMUwxMTguNCA0MjUuOEwxMTQuNyA0MTguMkwxMTQuNCA0MjMuMEwxMTAuNCA0MTYuM0wxMTAuMSA0MjEuMkwxMDUuNyA0MTUuNkwxMDUuNSA0MjAuMkwxMDAuOCA0MTUuNkwxMDAuOCA0MTkuN0w5NS43IDQxNi4yTDk2LjAgNDE5LjRMOTAuNSA0MTcuMEw5MS4xIDQxOS40TDg1LjMgNDE4LjBMODAuMSA0MTkuMEw4My43IDQyMi45TDg3LjQgNDI2LjhMODYuOCA0MjQuNEw5MS4wIDQzMC41TDkwLjggNDI3LjNMOTQuOCA0MzQuMEw5NC44IDQyOS45TDk4LjggNDM2LjlMOTkuMCA0MzIuMkwxMDMuMCA0MzkuMUwxMDMuMyA0MzQuMUwxMDcuNiA0NDAuMEwxMDcuOCA0MzUuM0wxMTIuOCA0MzkuMUwxMTIuNyA0MzUuM1onLz48cGF0aCBkPSdNMTIwLjAgNDMyLjBMODAuMSA0MTkuMCcvPjxwYXRoIGQ9J00xMDguMCA0MjguMUwxMDcuMSA0MTcuNScvPjxwYXRoIGQ9J00xMDguMCA0MjguMUwxMDEuMCA0MzYuMicvPjxwYXRoIGQ9J005OC4wIDQyNC45TDk2LjUgNDE2LjAnLz48cGF0aCBkPSdNOTguMCA0MjQuOUw5MS42IDQzMS4yJy8+PHBhdGggZD0nTTg4LjggNDIxLjlMODYuMSA0MTYuNicvPjxwYXRoIGQ9J004OC44IDQyMS45TDgzLjYgNDI0LjUnLz48cGF0aCBkPSdNMTU0LjAgMzQwLjBMMTU5LjAgMzQ3LjBMMTU3LjUgMzQ0LjFMMTYzLjQgMzQ4LjZMMTYxLjkgMzQ0LjlMMTY3LjYgMzQ4LjZMMTY2LjEgMzQ0LjhMMTcxLjggMzQ3LjVMMTcwLjIgMzQzLjlMMTc1LjggMzQ1LjhMMTc0LjQgMzQyLjdMMTc5LjkgMzQzLjZMMTc4LjUgMzQxLjJMMTgzLjggMzQxLjFMMTgyLjUgMzM5LjZMMTg3LjggMzM4LjZMMTkxLjggMzM2LjBMMTg3LjQgMzM0LjRMMTgyLjkgMzMyLjdMMTg0LjMgMzM0LjNMMTc4LjUgMzMxLjFMMTc5LjkgMzMzLjVMMTc0LjIgMzI5LjhMMTc1LjYgMzMyLjlMMTY5LjggMzI4LjlMMTcxLjMgMzMyLjVMMTY1LjYgMzI4LjdMMTY3LjEgMzMyLjZMMTYxLjQgMzI5LjZMMTYyLjkgMzMzLjNMMTU3LjQgMzMyLjFMMTU4LjkgMzM1LjBaJy8+PHBhdGggZD0nTTE1NC4wIDM0MC4wTDE5MS44IDMzNi4wJy8+PHBhdGggZD0nTTE2NS4zIDMzOC44TDE3MC4wIDM0Ni42Jy8+PHBhdGggZD0nTTE2NS4zIDMzOC44TDE2OC4zIDMzMC4zJy8+PHBhdGggZD0nTTE3NC44IDMzNy44TDE3OS4zIDM0NC4wJy8+PHBhdGggZD0nTTE3NC44IDMzNy44TDE3Ny45IDMzMC44Jy8+PHBhdGggZD0nTTE4My41IDMzNi45TDE4Ny42IDMzOS45Jy8+PHBhdGggZD0nTTE4My41IDMzNi45TDE4Ni45IDMzMy4xJy8+PHBhdGggZD0nTTE5NiAyNTBDMjE0IDIzNiAyMjAgMjE0IDIxNCAxOTYnLz48cGF0aCBkPSdNMjIyLjYgMTk5LjFRMjIxLjYgMTk5LjQgMjIxLjEgMTk5LjZRMjIwLjYgMTk5LjggMjIwLjEgMjAwLjBRMjE5LjYgMjAwLjMgMjE5LjEgMjAwLjVRMjE4LjYgMjAwLjcgMjE4LjEgMjAwLjlRMjE3LjUgMjAxLjEgMjE3LjAgMjAxLjNRMjE2LjQgMjAxLjQgMjE1LjkgMjAxLjZRMjE1LjMgMjAxLjggMjE0LjcgMjAxLjlRMjE0LjEgMjAyLjAgMjEzLjUgMjAyLjBRMjEyLjkgMjAyLjEgMjEyLjMgMjAyLjFRMjExLjcgMjAyLjEgMjExLjEgMjAyLjBRMjEwLjUgMjAyLjAgMjA5LjkgMjAxLjhRMjA5LjQgMjAxLjcgMjA4LjggMjAxLjVRMjA4LjIgMjAxLjMgMjA3LjcgMjAxLjBRMjA3LjIgMjAwLjcgMjA2LjcgMjAwLjNRMjA2LjIgMjAwLjAgMjA1LjggMTk5LjZRMjA1LjMgMTk5LjIgMjA0LjkgMTk4LjdRMjA0LjUgMTk4LjIgMjA0LjIgMTk3LjdRMjAzLjggMTk3LjIgMjAzLjUgMTk2LjdRMjAzLjMgMTk2LjIgMjAzLjAgMTk1LjdRMjAyLjggMTk1LjEgMjAyLjYgMTk0LjZRMjAyLjMgMTk0LjEgMjAyLjIgMTkzLjVRMjAyLjAgMTkzLjAgMjAxLjggMTkyLjVRMjAxLjcgMTkyLjAgMjAxLjUgMTkxLjVRMjAxLjQgMTkxLjAgMjAxLjIgMTkwLjVRMjAxLjEgMTkwLjAgMjAwLjkgMTg5LjVRMjAwLjggMTg5LjAgMjAwLjYgMTg4LjZRMjAwLjUgMTg4LjEgMjAwLjMgMTg3LjdRMjAwLjIgMTg3LjIgMjAwLjAgMTg2LjhRMTk5LjggMTg2LjMgMTk5LjYgMTg1LjhRMTk5LjQgMTg1LjQgMTk5LjIgMTg0LjlRMTk5LjEgMTg0LjUgMTk4LjkgMTg0LjBRMTk4LjcgMTgzLjUgMTk4LjUgMTgzLjBRMTk4LjQgMTgyLjUgMTk4LjIgMTgyLjBRMTk4LjEgMTgxLjUgMTk4LjAgMTgwLjlRMTk3LjkgMTgwLjQgMTk3LjggMTc5LjlRMTk3LjggMTc5LjMgMTk3LjcgMTc4LjhRMTk3LjcgMTc4LjIgMTk3LjggMTc3LjdRMTk3LjkgMTc3LjEgMTk4LjAgMTc2LjZRMTk4LjEgMTc2LjEgMTk4LjMgMTc1LjZRMTk4LjUgMTc1LjAgMTk4LjggMTc0LjZRMTk5LjAgMTc0LjEgMTk5LjMgMTczLjZRMTk5LjcgMTczLjIgMjAwLjAgMTcyLjhRMjAwLjQgMTcyLjQgMjAwLjggMTcyLjBRMjAxLjIgMTcxLjcgMjAxLjcgMTcxLjRRMjAyLjEgMTcxLjAgMjAyLjYgMTcwLjhRMjAzLjEgMTcwLjUgMjAzLjYgMTcwLjNRMjA0LjAgMTcwLjEgMjA0LjUgMTY5LjlRMjA1LjAgMTY5LjcgMjA1LjUgMTY5LjVRMjA2LjAgMTY5LjQgMjA2LjUgMTY5LjJRMjA2LjkgMTY5LjEgMjA3LjQgMTY5LjBRMjA3LjggMTY4LjggMjA4LjMgMTY4LjdRMjA4LjcgMTY4LjYgMjA5LjIgMTY4LjRRMjA5LjYgMTY4LjMgMjEwLjAgMTY4LjJRMjEwLjQgMTY4LjAgMjEwLjggMTY3LjlRMjExLjIgMTY3LjcgMjExLjYgMTY3LjZRMjEyLjEgMTY3LjQgMjEyLjUgMTY3LjNRMjEyLjkgMTY3LjEgMjEzLjMgMTY2LjlRMjEzLjcgMTY2LjggMjE0LjIgMTY2LjZRMjE0LjYgMTY2LjUgMjE1LjAgMTY2LjNRMjE1LjUgMTY2LjIgMjE1LjkgMTY2LjBRMjE2LjQgMTY1LjkgMjE2LjkgMTY1LjhRMjE3LjQgMTY1LjcgMjE3LjggMTY1LjdRMjE4LjMgMTY1LjYgMjE4LjggMTY1LjZRMjE5LjMgMTY1LjYgMjE5LjggMTY1LjdRMjIwLjMgMTY1LjcgMjIwLjggMTY1LjhRMjIxLjIgMTY1LjkgMjIxLjcgMTY2LjFRMjIyLjIgMTY2LjMgMjIyLjYgMTY2LjVRMjIzLjAgMTY2LjcgMjIzLjQgMTY3LjBRMjIzLjggMTY3LjMgMjI0LjIgMTY3LjZRMjI0LjYgMTY4LjAgMjI0LjkgMTY4LjNRMjI1LjIgMTY4LjcgMjI1LjUgMTY5LjFRMjI1LjggMTY5LjUgMjI2LjAgMTY5LjlRMjI2LjIgMTcwLjQgMjI2LjQgMTcwLjhRMjI2LjYgMTcxLjIgMjI2LjggMTcxLjdRMjI3LjAgMTcyLjEgMjI3LjEgMTcyLjVRMjI3LjMgMTczLjAgMjI3LjQgMTczLjRRMjI3LjUgMTczLjggMjI3LjYgMTc0LjJRMjI3LjcgMTc0LjcgMjI3LjggMTc1LjBRMjI4LjAgMTc1LjQgMjI4LjEgMTc1LjhRMjI4LjIgMTc2LjIgMjI4LjMgMTc2LjZRMjI4LjQgMTc3LjAgMjI4LjUgMTc3LjNRMjI4LjcgMTc3LjcgMjI4LjggMTc4LjFRMjI4LjkgMTc4LjQgMjI5LjEgMTc4LjhRMjI5LjIgMTc5LjIgMjI5LjQgMTc5LjVRMjI5LjUgMTc5LjkgMjI5LjcgMTgwLjNRMjI5LjggMTgwLjcgMjI5LjkgMTgxLjFRMjMwLjEgMTgxLjUgMjMwLjIgMTgxLjlRMjMwLjMgMTgyLjMgMjMwLjQgMTgyLjdRMjMwLjQgMTgzLjEgMjMwLjUgMTgzLjZRMjMwLjUgMTg0LjAgMjMwLjUgMTg0LjRRMjMwLjUgMTg0LjkgMjMwLjUgMTg1LjNRMjMwLjQgMTg1LjcgMjMwLjMgMTg2LjJRMjMwLjIgMTg2LjYgMjMwLjEgMTg3LjBRMjI5LjkgMTg3LjQgMjI5LjcgMTg3LjhRMjI5LjUgMTg4LjIgMjI5LjMgMTg4LjVRMjI5LjAgMTg4LjkgMjI4LjcgMTg5LjJRMjI4LjQgMTg5LjUgMjI4LjEgMTg5LjhRMjI3LjggMTkwLjEgMjI3LjQgMTkwLjNRMjI3LjEgMTkwLjYgMjI2LjcgMTkwLjhRMjI2LjMgMTkxLjAgMjI1LjkgMTkxLjJRMjI1LjYgMTkxLjQgMjI1LjIgMTkxLjVRMjI0LjggMTkxLjYgMjI0LjQgMTkxLjhRMjI0LjAgMTkxLjkgMjIzLjYgMTkyLjBRMjIzLjMgMTkyLjEgMjIyLjkgMTkyLjJRMjIyLjUgMTkyLjMgMjIyLjIgMTkyLjRRMjIxLjggMTkyLjUgMjIxLjUgMTkyLjZRMjIxLjEgMTkyLjcgMjIwLjggMTkyLjhRMjIwLjUgMTkyLjkgMjIwLjEgMTkzLjBRMjE5LjggMTkzLjEgMjE5LjUgMTkzLjJRMjE5LjIgMTkzLjMgMjE4LjkgMTkzLjRRMjE4LjUgMTkzLjYgMjE4LjIgMTkzLjdRMjE3LjkgMTkzLjggMjE3LjUgMTkzLjlRMjE3LjIgMTk0LjAgMjE2LjkgMTk0LjJRMjE2LjUgMTk0LjMgMjE2LjIgMTk0LjRRMjE1LjggMTk0LjUgMjE1LjQgMTk0LjVRMjE1LjEgMTk0LjYgMjE0LjcgMTk0LjZRMjE0LjMgMTk0LjcgMjEzLjkgMTk0LjdRMjEzLjYgMTk0LjcgMjEzLjIgMTk0LjZRMjEyLjggMTk0LjYgMjEyLjQgMTk0LjVRMjEyLjEgMTk0LjQgMjExLjcgMTk0LjNRMjExLjQgMTk0LjIgMjExLjAgMTk0LjBRMjEwLjcgMTkzLjggMjEwLjQgMTkzLjZRMjEwLjEgMTkzLjQgMjA5LjggMTkzLjFRMjA5LjUgMTkyLjkgMjA5LjMgMTkyLjZRMjA5LjAgMTkyLjMgMjA4LjggMTkyLjBRMjA4LjYgMTkxLjcgMjA4LjQgMTkxLjNRMjA4LjIgMTkxLjAgMjA4LjEgMTkwLjdRMjA3LjkgMTkwLjMgMjA3LjggMTkwLjBRMjA3LjcgMTg5LjYgMjA3LjYgMTg5LjNRMjA3LjUgMTg5LjAgMjA3LjQgMTg4LjZRMjA3LjMgMTg4LjMgMjA3LjIgMTg4LjBRMjA3LjEgMTg3LjcgMjA3LjAgMTg3LjRRMjA3LjAgMTg3LjEgMjA2LjkgMTg2LjhRMjA2LjggMTg2LjUgMjA2LjcgMTg2LjJRMjA2LjcgMTg1LjkgMjA2LjYgMTg1LjZRMjA2LjUgMTg1LjMgMjA2LjQgMTg1LjFRMjA2LjMgMTg0LjggMjA2LjIgMTg0LjVRMjA2LjEgMTg0LjIgMjA2LjAgMTgzLjlRMjA1LjkgMTgzLjcgMjA1LjggMTgzLjRRMjA1LjcgMTgzLjEgMjA1LjYgMTgyLjhRMjA1LjUgMTgyLjUgMjA1LjQgMTgyLjJRMjA1LjQgMTgxLjkgMjA1LjMgMTgxLjZRMjA1LjIgMTgxLjMgMjA1LjIgMTgwLjlRMjA1LjIgMTgwLjYgMjA1LjIgMTgwLjNRMjA1LjIgMTgwLjAgMjA1LjIgMTc5LjdRMjA1LjMgMTc5LjMgMjA1LjMgMTc5LjBRMjA1LjQgMTc4LjcgMjA1LjUgMTc4LjRRMjA1LjYgMTc4LjEgMjA1LjggMTc3LjhRMjA1LjkgMTc3LjUgMjA2LjEgMTc3LjNRMjA2LjMgMTc3LjAgMjA2LjUgMTc2LjhRMjA2LjggMTc2LjUgMjA3LjAgMTc2LjNRMjA3LjIgMTc2LjEgMjA3LjUgMTc1LjlRMjA3LjggMTc1LjggMjA4LjEgMTc1LjZRMjA4LjMgMTc1LjUgMjA4LjYgMTc1LjNRMjA4LjkgMTc1LjIgMjA5LjIgMTc1LjFRMjA5LjUgMTc1LjAgMjA5LjggMTc0LjlRMjEwLjEgMTc0LjggMjEwLjQgMTc0LjdRMjEwLjYgMTc0LjcgMjEwLjkgMTc0LjZRMjExLjIgMTc0LjUgMjExLjQgMTc0LjVRMjExLjcgMTc0LjQgMjEyLjAgMTc0LjRRMjEyLjIgMTc0LjMgMjEyLjUgMTc0LjJRMjEyLjcgMTc0LjIgMjEyLjkgMTc0LjFRMjEzLjIgMTc0LjAgMjEzLjQgMTc0LjBRMjEzLjYgMTczLjkgMjEzLjkgMTczLjhRMjE0LjEgMTczLjcgMjE0LjMgMTczLjdRMjE0LjYgMTczLjYgMjE0LjggMTczLjVRMjE1LjEgMTczLjQgMjE1LjMgMTczLjRRMjE1LjUgMTczLjMgMjE1LjggMTczLjJRMjE2LjEgMTczLjIgMjE2LjMgMTczLjFRMjE2LjYgMTczLjEgMjE2LjggMTczLjFRMjE3LjEgMTczLjAgMjE3LjQgMTczLjBRMjE3LjYgMTczLjAgMjE3LjkgMTczLjFRMjE4LjIgMTczLjEgMjE4LjQgMTczLjJRMjE4LjcgMTczLjIgMjE4LjkgMTczLjNRMjE5LjIgMTczLjQgMjE5LjQgMTczLjZRMjE5LjYgMTczLjcgMjE5LjggMTczLjlRMjIwLjEgMTc0LjAgMjIwLjMgMTc0LjJRMjIwLjQgMTc0LjQgMjIwLjYgMTc0LjZRMjIwLjggMTc0LjggMjIwLjkgMTc1LjBRMjIxLjEgMTc1LjIgMjIxLjIgMTc1LjVRMjIxLjMgMTc1LjcgMjIxLjQgMTc1LjlRMjIxLjUgMTc2LjIgMjIxLjYgMTc2LjRRMjIxLjcgMTc2LjcgMjIxLjggMTc2LjlRMjIxLjggMTc3LjEgMjIxLjkgMTc3LjRRMjIxLjkgMTc3LjYgMjIyLjAgMTc3LjhRMjIyLjAgMTc4LjEgMjIyLjEgMTc4LjNRMjIyLjEgMTc4LjUgMjIyLjIgMTc4LjdRMjIyLjIgMTc4LjkgMjIyLjMgMTc5LjFRMjIyLjMgMTc5LjMgMjIyLjQgMTc5LjVRMjIyLjQgMTc5LjcgMjIyLjUgMTc5LjlRMjIyLjUgMTgwLjEgMjIyLjYgMTgwLjNRMjIyLjYgMTgwLjQgMjIyLjcgMTgwLjZRMjIyLjcgMTgwLjggMjIyLjggMTgxLjBRMjIyLjkgMTgxLjIgMjIyLjkgMTgxLjRRMjIzLjAgMTgxLjYgMjIzLjAgMTgxLjhRMjIzLjAgMTgyLjAgMjIzLjEgMTgyLjJRMjIzLjEgMTgyLjQgMjIzLjEgMTgyLjZRMjIzLjEgMTgyLjggMjIzLjEgMTgzLjBRMjIzLjEgMTgzLjMgMjIzLjEgMTgzLjVRMjIzLjAgMTgzLjcgMjIzLjAgMTgzLjlRMjIyLjkgMTg0LjEgMjIyLjggMTg0LjNRMjIyLjggMTg0LjUgMjIyLjcgMTg0LjZRMjIyLjUgMTg0LjggMjIyLjQgMTg1LjBRMjIyLjMgMTg1LjIgMjIyLjEgMTg1LjNRMjIyLjAgMTg1LjUgMjIxLjggMTg1LjZRMjIxLjcgMTg1LjcgMjIxLjUgMTg1LjhRMjIxLjMgMTg1LjkgMjIxLjEgMTg2LjBRMjIwLjkgMTg2LjEgMjIwLjcgMTg2LjJRMjIwLjUgMTg2LjMgMjIwLjMgMTg2LjNRMjIwLjIgMTg2LjQgMjIwLjAgMTg2LjRRMjE5LjggMTg2LjUgMjE5LjYgMTg2LjVRMjE5LjQgMTg2LjYgMjE5LjIgMTg2LjZRMjE5LjEgMTg2LjYgMjE4LjkgMTg2LjdRMjE4LjcgMTg2LjcgMjE4LjYgMTg2LjdRMjE4LjQgMTg2LjcgMjE4LjIgMTg2LjhRMjE4LjEgMTg2LjggMjE3LjkgMTg2LjhRMjE3LjggMTg2LjkgMjE3LjYgMTg2LjlRMjE3LjUgMTg2LjkgMjE3LjMgMTg3LjBRMjE3LjIgMTg3LjAgMjE3LjEgMTg3LjBRMjE2LjkgMTg3LjEgMjE2LjggMTg3LjFRMjE2LjYgMTg3LjEgMjE2LjUgMTg3LjJRMjE2LjMgMTg3LjIgMjE2LjIgMTg3LjJRMjE2LjAgMTg3LjIgMjE1LjkgMTg3LjNRMjE1LjcgMTg3LjMgMjE1LjYgMTg3LjNRMjE1LjQgMTg3LjMgMjE1LjMgMTg3LjNRMjE1LjEgMTg3LjIgMjE0LjkgMTg3LjJRMjE0LjggMTg3LjIgMjE0LjYgMTg3LjFRMjE0LjUgMTg3LjEgMjE0LjQgMTg3LjBRMjE0LjIgMTg2LjkgMjE0LjEgMTg2LjlRMjE0LjAgMTg2LjggMjEzLjggMTg2LjdRMjEzLjcgMTg2LjYgMjEzLjYgMTg2LjVRMjEzLjUgMTg2LjMgMjEzLjQgMTg2LjJRMjEzLjMgMTg2LjEgMjEzLjMgMTg2LjBRMjEzLjIgMTg1LjggMjEzLjEgMTg1LjdRMjEzLjEgMTg1LjUgMjEzLjAgMTg1LjRRMjEzLjAgMTg1LjIgMjEyLjkgMTg1LjFRMjEyLjkgMTg1LjAgMjEyLjkgMTg0LjhRMjEyLjggMTg0LjcgMjEyLjggMTg0LjVRMjEyLjggMTg0LjQgMjEyLjggMTg0LjNRMjEyLjggMTg0LjIgMjEyLjggMTg0LjBRMjEyLjggMTgzLjkgMjEyLjcgMTgzLjhRMjEyLjcgMTgzLjcgMjEyLjcgMTgzLjZRMjEyLjcgMTgzLjQgMjEyLjcgMTgzLjNRMjEyLjcgMTgzLjIgMjEyLjcgMTgzLjFRMjEyLjcgMTgzLjAgMjEyLjYgMTgyLjlRMjEyLjYgMTgyLjggMjEyLjYgMTgyLjdRMjEyLjYgMTgyLjYgMjEyLjYgMTgyLjVRMjEyLjYgMTgyLjQgMjEyLjYgMTgyLjNRMjEyLjYgMTgyLjIgMjEyLjYgMTgyLjFRMjEyLjUgMTgyLjAgMjEyLjYgMTgxLjlRMjEyLjYgMTgxLjggMjEyLjYgMTgxLjdRMjEyLjYgMTgxLjYgMjEyLjYgMTgxLjVRMjEyLjYgMTgxLjQgMjEyLjYgMTgxLjNRMjEyLjcgMTgxLjIgMjEyLjcgMTgxLjJRMjEyLjggMTgxLjEgMjEyLjggMTgxLjBRMjEyLjkgMTgwLjkgMjEyLjkgMTgwLjhRMjEzLjAgMTgwLjcgMjEzLjEgMTgwLjdRMjEzLjIgMTgwLjYgMjEzLjIgMTgwLjVRMjEzLjMgMTgwLjUgMjEzLjQgMTgwLjQnLz48L2c+PC9zdmc+&quot;) 100% 78%/560px auto no-repeat, linear-gradient(180deg, #090305 0%, #050203 100%);color:#F6E7DC">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -1212,7 +1358,7 @@
           <p class="g-geom">chamfer 12px · 1px rule</p>
           <p class="g-type">Chakra Petch · JetBrains Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">gothic</span><span class="g-tag">ornate</span><span class="g-tag">ritual</span></div>
+        <div class="g-meta"><span class="g-tag">editorial</span><span class="g-tag">portfolio</span></div>
         <div class="g-links">
           <a class="primary" href="kits/crimson-labyrinth/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -1221,7 +1367,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark outrun night retro-future neon holo">
+    <article class="g-card" data-tags="dark 1980s nostalgic loud dreamy marketing portfolio"
+      data-tone="dark"
+      data-era="1980s"
+      data-mood="nostalgic loud dreamy"
+      data-use="marketing portfolio">
       <div class="g-preview" style="background:radial-gradient(80% 60% at 63% 38%, #231040 0%, transparent 62%), radial-gradient(120% 70% at 14% 96%, #231040 0%, transparent 72%), repeating-linear-gradient(90deg, rgba(255,255,255,.028) 0 1px, transparent 1px 120px), repeating-linear-gradient(0deg, rgba(255,255,255,.024) 0 1px, transparent 1px 120px), url(&quot;data:image/svg+xml;utf8,&lt;svg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 240 150&#x27; preserveAspectRatio=&#x27;none&#x27;&gt;&lt;g fill=&#x27;none&#x27; stroke=&#x27;%23fff&#x27; stroke-opacity=&#x27;0.0495&#x27; stroke-width=&#x27;.7&#x27;&gt;&lt;path d=&#x27;M120 28L-60 150M120 28L20 150M120 28L60 150M120 28L100 150M120 28L120 150M120 28L140 150M120 28L180 150M120 28L220 150M120 28L300 150&#x27;/&gt;&lt;path d=&#x27;M0 42H240M0 52H240M0 66H240M0 84H240M0 108H240M0 138H240&#x27;/&gt;&lt;/g&gt;&lt;/svg&gt;&quot;) 50% 0/200% 100% no-repeat, linear-gradient(180deg, #0A0512 0%, #040208 100%);color:#FBEDFF">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -1241,7 +1391,7 @@
           <p class="g-geom">chamfer 18px · 1px rule</p>
           <p class="g-type">Chakra Petch · JetBrains Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">outrun</span><span class="g-tag">night</span><span class="g-tag">retro-future</span></div>
+        <div class="g-meta"><span class="g-tag">1980s</span><span class="g-tag">marketing</span><span class="g-tag">portfolio</span></div>
         <div class="g-links">
           <a class="primary" href="kits/sunset-boulevard/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -1250,7 +1400,11 @@
         </div>
       </div>
     </article>
-    <article class="g-card" data-tags="dark botanical matte nature calm">
+    <article class="g-card" data-tags="dark organic calm soft editorial portfolio"
+      data-tone="dark"
+      data-era=""
+      data-mood="organic calm soft"
+      data-use="editorial portfolio">
       <div class="g-preview" style="background:radial-gradient(80% 60% at 63% 38%, #16382B 0%, transparent 62%), radial-gradient(120% 70% at 14% 96%, #16382B 0%, transparent 72%), repeating-linear-gradient(90deg, rgba(255,255,255,.028) 0 1px, transparent 1px 120px), repeating-linear-gradient(0deg, rgba(255,255,255,.024) 0 1px, transparent 1px 120px), url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSczMDAnIGhlaWdodD0nNDQwJyB2aWV3Qm94PScwIDAgMzAwIDQ0MCc+PGcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZmZmJyBzdHJva2Utb3BhY2l0eT0nMC4wNDk1JyBzdHJva2Utd2lkdGg9JzEnPjxwYXRoIGQ9J00yNi4wIDQzNi4wQzMwLjMgNDI4LjcgNDQuNyA0MDguMCA1Mi4wIDM5Mi4wQzU5LjMgMzc2LjAgNjUuMyAzNTcuNyA3MC4wIDM0MC4wQzc0LjcgMzIyLjMgNzcuMyAzMDQuMCA4MC4wIDI4Ni4wQzgyLjcgMjY4LjAgODQuNyAyNDkuNyA4Ni4wIDIzMi4wQzg3LjMgMjE0LjMgODguNyAxOTYuNyA4OC4wIDE4MC4wQzg3LjMgMTYzLjMgODUuMCAxNDYuNyA4Mi4wIDEzMi4wQzc5LjAgMTE3LjMgNzUuMCAxMDQuMyA3MC4wIDkyLjBDNjUuMCA3OS43IDU1LjAgNjMuNyA1Mi4wIDU4LjAnLz48cGF0aCBkPSdNMzkuMCA0MTQuMFEyMC45IDM3MC45IC0yNS4zIDM2My44US03LjIgNDA2LjkgMzkuMCA0MTQuMFonLz48cGF0aCBkPSdNMzkuMCA0MTQuMEwtMjUuMyAzNjMuOCcvPjxwYXRoIGQ9J00xNS45IDM5NS45TC0yLjEgMzk1LjknLz48cGF0aCBkPSdNLTMuNCAzODAuOEwtMjEuNCAzODAuOCcvPjxwYXRoIGQ9J00zOS4wIDQxNC4wUTgyLjcgMzk3LjQgOTEuNSAzNTEuNVE0Ny43IDM2OC4xIDM5LjAgNDE0LjBaJy8+PHBhdGggZD0nTTM5LjAgNDE0LjBMOTEuNSAzNTEuNScvPjxwYXRoIGQ9J001Ny45IDM5MS41TDc1LjQgMzg3LjgnLz48cGF0aCBkPSdNNzMuNiAzNzIuN0w5MS4yIDM2OS4wJy8+PHBhdGggZD0nTTM5LjAgNDE0LjBRMjguMCAzNTUuNyAtMjcuNCAzMzQuNlEtMTYuNSAzOTIuOSAzOS4wIDQxNC4wWicvPjxwYXRoIGQ9J00zOS4wIDQxNC4wTC0yNy40IDMzNC42Jy8+PHBhdGggZD0nTTE1LjEgMzg1LjRMLTcuMiAzODAuNicvPjxwYXRoIGQ9J00tNC45IDM2MS42TC0yNy4xIDM1Ni44Jy8+PHBhdGggZD0nTTM5LjAgNDE0LjBROTcuNyA0MDUuMSAxMjAuNyAzNTAuNFE2Mi4wIDM1OS4zIDM5LjAgNDE0LjBaJy8+PHBhdGggZD0nTTM5LjAgNDE0LjBMMTIwLjcgMzUwLjQnLz48cGF0aCBkPSdNNjguNCAzOTEuMUw5MS4yIDM5MS4xJy8+PHBhdGggZD0nTTkyLjkgMzcyLjBMMTE1LjcgMzcyLjAnLz48cGF0aCBkPSdNNjEuMCAzNjYuMFEzOS42IDMzNS4zIDIuMiAzMzcuNlEyMy42IDM2OC4zIDYxLjAgMzY2LjBaJy8+PHBhdGggZD0nTTYxLjAgMzY2LjBMMi4yIDMzNy42Jy8+PHBhdGggZD0nTTM5LjggMzU1LjhMMjUuOCAzNTguOCcvPjxwYXRoIGQ9J00yMi4yIDM0Ny4yTDguMSAzNTAuMycvPjxwYXRoIGQ9J002MS4wIDM2Ni4wUTkyLjQgMzQ1LjYgOTEuNSAzMDguMlE2MC4xIDMyOC42IDYxLjAgMzY2LjBaJy8+PHBhdGggZD0nTTYxLjAgMzY2LjBMOTEuNSAzMDguMicvPjxwYXRoIGQ9J003Mi4wIDM0NS4yTDg1LjEgMzM5LjMnLz48cGF0aCBkPSdNODEuMSAzMjcuOUw5NC4yIDMyMi4wJy8+PHBhdGggZD0nTTc1LjAgMzEzLjBRNjUuMSAyODkuMiAzOS42IDI4NS4xUTQ5LjUgMzA5LjAgNzUuMCAzMTMuMFonLz48cGF0aCBkPSdNNzUuMCAzMTMuMEwzOS42IDI4NS4xJy8+PHBhdGggZD0nTTYyLjMgMzAzLjBMNTIuNCAzMDIuOScvPjxwYXRoIGQ9J001MS42IDI5NC42TDQxLjcgMjk0LjYnLz48cGF0aCBkPSdNNzUuMCAzMTMuMFE5OS4yIDMwNC4wIDEwNC4xIDI3OC42UTc5LjkgMjg3LjcgNzUuMCAzMTMuMFonLz48cGF0aCBkPSdNNzUuMCAzMTMuMEwxMDQuMSAyNzguNicvPjxwYXRoIGQ9J004NS41IDMwMC42TDk1LjIgMjk4LjYnLz48cGF0aCBkPSdNOTQuMiAyOTAuM0wxMDMuOSAyODguMycvPjxwYXRoIGQ9J003NS4wIDMxMy4wUTY3LjIgMjcyLjAgMjguMiAyNTcuMlEzNi4wIDI5OC4yIDc1LjAgMzEzLjBaJy8+PHBhdGggZD0nTTc1LjAgMzEzLjBMMjguMiAyNTcuMicvPjxwYXRoIGQ9J001OC4xIDI5Mi45TDQyLjUgMjg5LjYnLz48cGF0aCBkPSdNNDQuMSAyNzYuMkwyOC40IDI3Mi45Jy8+PHBhdGggZD0nTTc1LjAgMzEzLjBRMTE2LjIgMzA2LjYgMTMyLjQgMjY4LjFROTEuMSAyNzQuNSA3NS4wIDMxMy4wWicvPjxwYXRoIGQ9J003NS4wIDMxMy4wTDEzMi40IDI2OC4xJy8+PHBhdGggZD0nTTk1LjcgMjk2LjhMMTExLjcgMjk2LjgnLz48cGF0aCBkPSdNMTEyLjkgMjgzLjRMMTI4LjkgMjgzLjQnLz48cGF0aCBkPSdNODMuMCAyNTkuMFE1OC45IDIyNC43IDE3LjAgMjI3LjNRNDEuMSAyNjEuNiA4My4wIDI1OS4wWicvPjxwYXRoIGQ9J004My4wIDI1OS4wTDE3LjAgMjI3LjMnLz48cGF0aCBkPSdNNTkuMiAyNDcuNkw0My41IDI1MS4wJy8+PHBhdGggZD0nTTM5LjUgMjM4LjFMMjMuNyAyNDEuNScvPjxwYXRoIGQ9J004My4wIDI1OS4wUTExOC4yIDIzNi4xIDExNy4wIDE5NC4yUTgxLjkgMjE3LjEgODMuMCAyNTkuMFonLz48cGF0aCBkPSdNODMuMCAyNTkuMEwxMTcuMCAxOTQuMicvPjxwYXRoIGQ9J005NS4yIDIzNS43TDEwOS45IDIyOS4wJy8+PHBhdGggZD0nTTEwNS41IDIxNi4yTDEyMC4xIDIwOS42Jy8+PHBhdGggZD0nTTg3LjAgMjA2LjBRNzguNSAxODUuMSA1Ni4yIDE4MS41UTY0LjggMjAyLjQgODcuMCAyMDYuMFonLz48cGF0aCBkPSdNODcuMCAyMDYuMEw1Ni4yIDE4MS41Jy8+PHBhdGggZD0nTTc1LjkgMTk3LjJMNjcuMyAxOTcuMScvPjxwYXRoIGQ9J002Ni43IDE4OS45TDU4LjAgMTg5LjgnLz48cGF0aCBkPSdNODcuMCAyMDYuMFExMDguMSAxOTguMiAxMTIuNSAxNzYuMVE5MS40IDE4My45IDg3LjAgMjA2LjBaJy8+PHBhdGggZD0nTTg3LjAgMjA2LjBMMTEyLjUgMTc2LjEnLz48cGF0aCBkPSdNOTYuMiAxOTUuMkwxMDQuNyAxOTMuNScvPjxwYXRoIGQ9J00xMDMuOCAxODYuM0wxMTIuMyAxODQuNScvPjxwYXRoIGQ9J004Ny4wIDIwNi4wUTgzLjAgMTg1LjIgNjMuMSAxNzcuN1E2Ny4xIDE5OC41IDg3LjAgMjA2LjBaJy8+PHBhdGggZD0nTTg3LjAgMjA2LjBMNjMuMSAxNzcuNycvPjxwYXRoIGQ9J004Ny4wIDIwNi4wUTEwNy45IDIwMi43IDExNi4xIDE4My4xUTk1LjEgMTg2LjQgODcuMCAyMDYuMFonLz48cGF0aCBkPSdNODcuMCAyMDYuMEwxMTYuMSAxODMuMScvPjxwYXRoIGQ9J004NS4wIDE1Ni4wUTY2LjcgMTMwLjEgMzUuMSAxMzIuMVE1My40IDE1OC4wIDg1LjAgMTU2LjBaJy8+PHBhdGggZD0nTTg1LjAgMTU2LjBMMzUuMSAxMzIuMScvPjxwYXRoIGQ9J004NS4wIDE1Ni4wUTExMS41IDEzOC43IDExMC42IDEwNy4wUTg0LjEgMTI0LjMgODUuMCAxNTYuMFonLz48cGF0aCBkPSdNODUuMCAxNTYuMEwxMTAuNiAxMDcuMCcvPjxwYXRoIGQ9J003Ni4wIDExMi4wUTY2LjggODkuMyA0Mi42IDg1LjJRNTEuOCAxMDguMCA3Ni4wIDExMi4wWicvPjxwYXRoIGQ9J003Ni4wIDExMi4wTDQyLjYgODUuMicvPjxwYXRoIGQ9J003Ni4wIDExMi4wUTk5LjAgMTAzLjYgMTAzLjkgNzkuNlE4MC45IDg4LjAgNzYuMCAxMTIuMFonLz48cGF0aCBkPSdNNzYuMCAxMTIuMEwxMDMuOSA3OS42Jy8+PHBhdGggZD0nTTc2LjAgMTEyLjBRNzMuNiA5OS45IDYyLjEgOTUuNlE2NC40IDEwNy43IDc2LjAgMTEyLjBaJy8+PHBhdGggZD0nTTc2LjAgMTEyLjBMNjIuMSA5NS42Jy8+PHBhdGggZD0nTTc2LjAgMTEyLjBRODguMiAxMTAuMSA5Mi45IDk4LjZRODAuNyAxMDAuNiA3Ni4wIDExMi4wWicvPjxwYXRoIGQ9J003Ni4wIDExMi4wTDkyLjkgOTguNicvPjxwYXRoIGQ9J002MS4wIDc1LjBRNTIuMyA2Mi43IDM3LjMgNjMuN1E0Ni4wIDc2LjAgNjEuMCA3NS4wWicvPjxwYXRoIGQ9J002MS4wIDc1LjBMMzcuMyA2My43Jy8+PHBhdGggZD0nTTYxLjAgNzUuMFE3My42IDY2LjcgNzMuMSA1MS43UTYwLjUgNTkuOSA2MS4wIDc1LjBaJy8+PHBhdGggZD0nTTYxLjAgNzUuMEw3My4xIDUxLjcnLz48cGF0aCBkPSdNNjEuMCA3NS4wUTU0LjQgNTguNiAzNy4wIDU1LjZRNDMuNSA3Mi4wIDYxLjAgNzUuMFonLz48cGF0aCBkPSdNNjEuMCA3NS4wTDM3LjAgNTUuNicvPjxwYXRoIGQ9J002MS4wIDc1LjBRNzcuNyA2OS4wIDgxLjMgNTEuN1E2NC42IDU3LjcgNjEuMCA3NS4wWicvPjxwYXRoIGQ9J002MS4wIDc1LjBMODEuMyA1MS43Jy8+PHBhdGggZD0nTTE5Ni4wIDMwMC4wUTIwNy4wIDMxMy42IDIyNC4yIDMxMC4zUTIxMy4yIDI5Ni43IDE5Ni4wIDMwMC4wWicvPjxwYXRoIGQ9J00yMTQuMCAyMTQuMFEyMjguNiAyMTAuMSAyMzIuMSAxOTUuM1EyMTcuNCAxOTkuMiAyMTQuMCAyMTQuMFonLz48cGF0aCBkPSdNMTcyLjAgMzY4LjBRMTczLjIgMzgxLjkgMTg2LjEgMzg3LjRRMTg0LjkgMzczLjUgMTcyLjAgMzY4LjBaJy8+PC9nPjwvc3ZnPg==&quot;) 100% 86%/520px auto no-repeat, linear-gradient(180deg, #0A1512 0%, #050B08 100%);color:#EAF6F0">
         <div class="g-spec">
           <div class="g-spec-type">
@@ -1270,7 +1424,7 @@
           <p class="g-geom">radius 5px · 1px rule</p>
           <p class="g-type">Chakra Petch · JetBrains Mono</p>
         </div>
-        <div class="g-meta"><span class="g-tag mode-dark">dark</span><span class="g-tag">botanical</span><span class="g-tag">matte</span><span class="g-tag">nature</span></div>
+        <div class="g-meta"><span class="g-tag">editorial</span><span class="g-tag">portfolio</span></div>
         <div class="g-links">
           <a class="primary" href="kits/viridian-fields/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -1292,16 +1446,47 @@
   var grid = document.getElementById('grid');
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.g-card'));
   var chips = Array.prototype.slice.call(document.querySelectorAll('.g-chip'));
+  var count = document.getElementById('gcount');
+  // One active value per facet, and facets combine: tone AND era AND mood AND use. The old row was
+  // a single OR over 118 tags, so "dark" threw away every era you had just picked.
+  var state = { tone: null, era: null, mood: null, use: null };
+
+  function apply() {
+    var shown = 0;
+    cards.forEach(function (card) {
+      var ok = true;
+      Object.keys(state).forEach(function (facet) {
+        var want = state[facet];
+        if (!want) return;
+        var have = (card.dataset[facet] || '').split(' ');
+        if (have.indexOf(want) === -1) ok = false;
+      });
+      card.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    if (count) {
+      var total = cards.length;
+      count.textContent = shown === total ? total + ' kits' : shown + ' of ' + total + ' kits';
+    }
+  }
+
   chips.forEach(function (chip) {
     chip.addEventListener('click', function () {
-      var f = chip.dataset.filter;
-      chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c === chip)); });
-      cards.forEach(function (card) {
-        var tags = (card.dataset.tags || '').split(' ');
-        card.style.display = (f === 'all' || tags.indexOf(f) !== -1) ? '' : 'none';
+      var facet = chip.dataset.facet;
+      var value = chip.dataset.value;
+      state[facet] = (value === 'any' || state[facet] === value) ? null : value;
+      chips.forEach(function (c) {
+        if (c.dataset.facet !== facet) return;
+        var on = state[facet] ? c.dataset.value === state[facet] : c.dataset.value === 'any';
+        c.setAttribute('aria-pressed', String(on));
       });
+      apply();
     });
   });
+
+  // A kit link must survive a filter click, but the browser's back button returns to a filtered
+  // page with the state gone. Nothing to restore here on purpose: the filter is a browse aid, not
+  // state worth a URL.
 })();
 </script>
 </body>

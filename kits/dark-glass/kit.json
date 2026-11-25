@@ -6,10 +6,15 @@
   "fonts_label": "Sora · Inter · JetBrains Mono",
   "mode": "dark",
   "source": "original",
-  "tags": [
-    "dark",
-    "glass",
-    "soft",
-    "modern"
-  ]
+  "tags": {
+    "mood": [
+      "calm",
+      "soft",
+      "precise"
+    ],
+    "use": [
+      "app",
+      "dashboard"
+    ]
+  }
 }

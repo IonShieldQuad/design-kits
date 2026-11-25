@@ -51,10 +51,27 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "cool",
         "technical",
-        "bold"
+        "bold",
+        "precise",
+        "tool",
+        "dashboard"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [],
+        "mood": [
+          "technical",
+          "bold",
+          "precise"
+        ],
+        "use": [
+          "tool",
+          "dashboard"
+        ]
+      },
       "fonts": "Space Grotesk · Orbitron · Inter",
       "source": "derived from msubinarylily portfolio",
       "colors": {
@@ -93,10 +110,30 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "cool",
+        "future",
         "technical",
-        "hud"
+        "precise",
+        "cool",
+        "dashboard",
+        "tool"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [
+          "future"
+        ],
+        "mood": [
+          "technical",
+          "precise",
+          "cool"
+        ],
+        "use": [
+          "dashboard",
+          "tool"
+        ]
+      },
       "fonts": "Chakra Petch · Inter · JetBrains Mono",
       "source": "derived from resume site",
       "colors": {
@@ -136,10 +173,27 @@
       "mode": "dark",
       "tags": [
         "dark",
+        "calm",
+        "precise",
+        "soft",
         "app",
-        "minimal",
-        "soft"
+        "docs"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [],
+        "mood": [
+          "calm",
+          "precise",
+          "soft"
+        ],
+        "use": [
+          "app",
+          "docs"
+        ]
+      },
       "fonts": "Inter",
       "source": "derived from simple-website-test",
       "colors": {
@@ -176,10 +230,30 @@
       "mode": "dark",
       "tags": [
         "dark",
+        "1980s",
         "bold",
+        "loud",
         "technical",
-        "neon"
+        "marketing",
+        "game"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [
+          "1980s"
+        ],
+        "mood": [
+          "bold",
+          "loud",
+          "technical"
+        ],
+        "use": [
+          "marketing",
+          "game"
+        ]
+      },
       "fonts": "Oxanium · Inter · JetBrains Mono",
       "source": "original",
       "colors": {
@@ -227,11 +301,30 @@
       "mode": "light",
       "tags": [
         "light",
+        "1980s",
+        "nostalgic",
         "warm",
-        "retro",
         "bold",
-        "synthwave"
+        "marketing",
+        "editorial"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [
+          "1980s"
+        ],
+        "mood": [
+          "nostalgic",
+          "warm",
+          "bold"
+        ],
+        "use": [
+          "marketing",
+          "editorial"
+        ]
+      },
       "fonts": "Audiowide · Inter · Share Tech Mono",
       "source": "original",
       "colors": {
@@ -286,11 +379,28 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "metal",
-        "retro",
+        "1980s",
         "bold",
-        "chrome"
+        "loud",
+        "marketing",
+        "portfolio"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [
+          "1980s"
+        ],
+        "mood": [
+          "bold",
+          "loud"
+        ],
+        "use": [
+          "marketing",
+          "portfolio"
+        ]
+      },
       "fonts": "Orbitron · Inter · JetBrains Mono",
       "source": "original",
       "colors": {
@@ -341,11 +451,30 @@
       "mode": "light",
       "tags": [
         "light",
-        "sharp",
+        "2000s",
         "bold",
-        "holo",
-        "geometric"
+        "dreamy",
+        "loud",
+        "marketing",
+        "presentation"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [
+          "2000s"
+        ],
+        "mood": [
+          "bold",
+          "dreamy",
+          "loud"
+        ],
+        "use": [
+          "marketing",
+          "presentation"
+        ]
+      },
       "fonts": "Syncopate · Nova Flat · Montserrat",
       "source": "derived from the user's Figma file \"Marketplace-Cyber-Angel\" (page \"UI Kit\", frame \"Cyber Angel\")",
       "colors": {
@@ -397,10 +526,27 @@
       "mode": "light",
       "tags": [
         "light",
+        "precise",
         "bold",
-        "geometric",
-        "retro"
+        "calm",
+        "docs",
+        "tool"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [],
+        "mood": [
+          "precise",
+          "bold",
+          "calm"
+        ],
+        "use": [
+          "docs",
+          "tool"
+        ]
+      },
       "fonts": "Archivo Black · Inter · Space Mono",
       "source": "original",
       "colors": {
@@ -441,10 +587,27 @@
       "mode": "light",
       "tags": [
         "light",
+        "calm",
         "soft",
-        "modern",
-        "glass"
+        "precise",
+        "app",
+        "dashboard"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [],
+        "mood": [
+          "calm",
+          "soft",
+          "precise"
+        ],
+        "use": [
+          "app",
+          "dashboard"
+        ]
+      },
       "fonts": "Plus Jakarta Sans",
       "source": "original",
       "colors": {
@@ -492,10 +655,27 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "glass",
+        "calm",
         "soft",
-        "modern"
+        "precise",
+        "app",
+        "dashboard"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [],
+        "mood": [
+          "calm",
+          "soft",
+          "precise"
+        ],
+        "use": [
+          "app",
+          "dashboard"
+        ]
+      },
       "fonts": "Sora · Inter · JetBrains Mono",
       "source": "original",
       "colors": {
@@ -542,10 +722,26 @@
       "tags": [
         "dark",
         "technical",
-        "mono",
-        "industrial",
-        "textured"
+        "precise",
+        "loud",
+        "tool",
+        "docs"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [],
+        "mood": [
+          "technical",
+          "precise",
+          "loud"
+        ],
+        "use": [
+          "tool",
+          "docs"
+        ]
+      },
       "fonts": "IBM Plex Mono · IBM Plex Sans",
       "source": "original",
       "colors": {
@@ -582,11 +778,27 @@
       "mode": "light",
       "tags": [
         "light",
-        "calm",
-        "muted",
         "organic",
-        "minimal"
+        "calm",
+        "soft",
+        "editorial",
+        "docs"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [],
+        "mood": [
+          "organic",
+          "calm",
+          "soft"
+        ],
+        "use": [
+          "editorial",
+          "docs"
+        ]
+      },
       "fonts": "Source Serif 4 · Inter · IBM Plex Mono",
       "source": "original",
       "colors": {
@@ -635,10 +847,27 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "cosmic",
-        "glowing",
-        "spacious"
+        "calm",
+        "dreamy",
+        "cool",
+        "portfolio",
+        "presentation"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [],
+        "mood": [
+          "calm",
+          "dreamy",
+          "cool"
+        ],
+        "use": [
+          "portfolio",
+          "presentation"
+        ]
+      },
       "fonts": "Outfit · Inter · IBM Plex Mono",
       "source": "original",
       "colors": {
@@ -685,11 +914,30 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "kaleidoscope",
-        "faceted",
-        "multicolour",
-        "glossy"
+        "1970s",
+        "playful",
+        "loud",
+        "dreamy",
+        "marketing",
+        "portfolio"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [
+          "1970s"
+        ],
+        "mood": [
+          "playful",
+          "loud",
+          "dreamy"
+        ],
+        "use": [
+          "marketing",
+          "portfolio"
+        ]
+      },
       "fonts": "Sora · Inter · IBM Plex Mono",
       "source": "original",
       "colors": {
@@ -743,12 +991,30 @@
       "mode": "light",
       "tags": [
         "light",
-        "psychedelic",
+        "1970s",
+        "loud",
+        "playful",
         "organic",
-        "screen-print",
-        "retro",
-        "bold"
+        "marketing",
+        "portfolio"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [
+          "1970s"
+        ],
+        "mood": [
+          "loud",
+          "playful",
+          "organic"
+        ],
+        "use": [
+          "marketing",
+          "portfolio"
+        ]
+      },
       "fonts": "Bowlby One · DM Sans · Space Mono",
       "source": "original",
       "colors": {
@@ -802,11 +1068,27 @@
       "mode": "light",
       "tags": [
         "light",
-        "morning",
-        "fresh",
-        "bright",
-        "optimistic"
+        "warm",
+        "calm",
+        "soft",
+        "editorial",
+        "marketing"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [],
+        "mood": [
+          "warm",
+          "calm",
+          "soft"
+        ],
+        "use": [
+          "editorial",
+          "marketing"
+        ]
+      },
       "fonts": "Fraunces · Nunito Sans · DM Mono",
       "source": "original",
       "colors": {
@@ -865,11 +1147,30 @@
       "mode": "light",
       "tags": [
         "light",
+        "1980s",
+        "nostalgic",
         "warm",
-        "retro",
-        "hardware",
-        "analogue"
+        "bold",
+        "portfolio",
+        "editorial"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [
+          "1980s"
+        ],
+        "mood": [
+          "nostalgic",
+          "warm",
+          "bold"
+        ],
+        "use": [
+          "portfolio",
+          "editorial"
+        ]
+      },
       "fonts": "Overpass · Overpass Mono",
       "source": "original",
       "colors": {
@@ -910,12 +1211,27 @@
       "mode": "light",
       "tags": [
         "light",
-        "spring",
-        "floral",
-        "fresh",
-        "bright",
-        "colourful"
+        "soft",
+        "calm",
+        "warm",
+        "editorial",
+        "marketing"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [],
+        "mood": [
+          "soft",
+          "calm",
+          "warm"
+        ],
+        "use": [
+          "editorial",
+          "marketing"
+        ]
+      },
       "fonts": "Zen Kaku Gothic New · Karla · IBM Plex Mono",
       "source": "original",
       "colors": {
@@ -967,11 +1283,27 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "romantic",
         "ornate",
-        "feminine",
-        "velvet"
+        "dreamy",
+        "warm",
+        "editorial",
+        "portfolio"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [],
+        "mood": [
+          "ornate",
+          "dreamy",
+          "warm"
+        ],
+        "use": [
+          "editorial",
+          "portfolio"
+        ]
+      },
       "fonts": "Cormorant Garamond · Lora · Roboto Mono",
       "source": "original",
       "colors": {
@@ -1012,11 +1344,30 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "retro",
-        "neon",
-        "synthwave",
-        "city-pop"
+        "1980s",
+        "nostalgic",
+        "loud",
+        "dreamy",
+        "marketing",
+        "game"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [
+          "1980s"
+        ],
+        "mood": [
+          "nostalgic",
+          "loud",
+          "dreamy"
+        ],
+        "use": [
+          "marketing",
+          "game"
+        ]
+      },
       "fonts": "Audiowide · Rajdhani · Share Tech Mono",
       "source": "derived from five reference illustrations (city-pop / 80s key art / outrun sunset) supplied by the user; palette values are per-image median colour samples, not estimates",
       "colors": {
@@ -1053,12 +1404,30 @@
       "mode": "light",
       "tags": [
         "light",
-        "retro",
-        "city-pop",
-        "pastel",
-        "sunset",
-        "80s"
+        "1980s",
+        "nostalgic",
+        "playful",
+        "warm",
+        "marketing",
+        "editorial"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [
+          "1980s"
+        ],
+        "mood": [
+          "nostalgic",
+          "playful",
+          "warm"
+        ],
+        "use": [
+          "marketing",
+          "editorial"
+        ]
+      },
       "fonts": "Sora · Manrope · Space Mono",
       "source": "original (re-tuned from a twilight draft to the daytime register the brief asked for)",
       "colors": {
@@ -1096,13 +1465,30 @@
       "mode": "light",
       "tags": [
         "light",
-        "retro",
-        "windows",
-        "desktop",
-        "ui",
-        "pixel",
-        "90s"
+        "1990s",
+        "nostalgic",
+        "precise",
+        "playful",
+        "app",
+        "tool"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [
+          "1990s"
+        ],
+        "mood": [
+          "nostalgic",
+          "precise",
+          "playful"
+        ],
+        "use": [
+          "app",
+          "tool"
+        ]
+      },
       "fonts": "Silkscreen · Public Sans · VT323",
       "source": "original — the classic 16-colour Windows 95/98 UI palette (#c0c0c0 face, #000080 caption, #008080 desktop TEAL) reinterpreted as a modern token set",
       "colors": {
@@ -1143,12 +1529,30 @@
       "mode": "light",
       "tags": [
         "light",
-        "retro",
-        "pixel",
-        "gameboy",
-        "monochrome",
-        "arcade"
+        "1980s",
+        "nostalgic",
+        "playful",
+        "precise",
+        "game",
+        "portfolio"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [
+          "1980s"
+        ],
+        "mood": [
+          "nostalgic",
+          "playful",
+          "precise"
+        ],
+        "use": [
+          "game",
+          "portfolio"
+        ]
+      },
       "fonts": "Press Start 2P · Silkscreen · VT323",
       "source": "original — the palette is the Game Boy DMG's canonical four green shades (#0f380f #306230 #8bac0f #9bbc0f), extended one step at each end so WCAG-AA text can exist on a reflective LCD",
       "colors": {
@@ -1187,12 +1591,27 @@
       "mode": "light",
       "tags": [
         "light",
-        "warm",
-        "tropical",
         "playful",
-        "coastal",
-        "rounded"
+        "warm",
+        "soft",
+        "marketing",
+        "app"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [],
+        "mood": [
+          "playful",
+          "warm",
+          "soft"
+        ],
+        "use": [
+          "marketing",
+          "app"
+        ]
+      },
       "fonts": "Baloo 2 · Nunito · DM Mono",
       "source": "original",
       "colors": {
@@ -1234,12 +1653,30 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "mecha",
-        "hud",
-        "military",
-        "cockpit",
-        "instrumentation"
+        "future",
+        "technical",
+        "bold",
+        "precise",
+        "dashboard",
+        "game"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [
+          "future"
+        ],
+        "mood": [
+          "technical",
+          "bold",
+          "precise"
+        ],
+        "use": [
+          "dashboard",
+          "game"
+        ]
+      },
       "fonts": "Chakra Petch · Saira · Share Tech Mono",
       "source": "original",
       "colors": {
@@ -1276,12 +1713,27 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "sport",
-        "motorsport",
         "bold",
-        "geometric",
-        "high-contrast"
+        "loud",
+        "precise",
+        "marketing",
+        "dashboard"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [],
+        "mood": [
+          "bold",
+          "loud",
+          "precise"
+        ],
+        "use": [
+          "marketing",
+          "dashboard"
+        ]
+      },
       "fonts": "Saira · Inter · JetBrains Mono",
       "source": "original — palette, motifs and register authored for this kit; no reference images were sampled",
       "colors": {
@@ -1318,12 +1770,27 @@
       "mode": "light",
       "tags": [
         "light",
-        "pastel",
         "playful",
-        "cute",
-        "rounded",
-        "sticker"
+        "soft",
+        "warm",
+        "marketing",
+        "app"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [],
+        "mood": [
+          "playful",
+          "soft",
+          "warm"
+        ],
+        "use": [
+          "marketing",
+          "app"
+        ]
+      },
       "fonts": "Baloo 2 · Nunito · JetBrains Mono",
       "source": "original",
       "colors": {
@@ -1367,12 +1834,27 @@
       "mode": "light",
       "tags": [
         "light",
-        "industrial",
-        "hazard",
-        "technical",
         "clinical",
-        "toxic"
+        "loud",
+        "bold",
+        "dashboard",
+        "docs"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [],
+        "mood": [
+          "clinical",
+          "loud",
+          "bold"
+        ],
+        "use": [
+          "dashboard",
+          "docs"
+        ]
+      },
       "fonts": "Chakra Petch · Archivo · IBM Plex Mono",
       "source": "original",
       "colors": {
@@ -1411,12 +1893,30 @@
       "mode": "light",
       "tags": [
         "light",
-        "retro",
-        "anime",
-        "shoujo",
-        "celestial",
-        "pastel"
+        "1990s",
+        "dreamy",
+        "soft",
+        "nostalgic",
+        "editorial",
+        "marketing"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [
+          "1990s"
+        ],
+        "mood": [
+          "dreamy",
+          "soft",
+          "nostalgic"
+        ],
+        "use": [
+          "editorial",
+          "marketing"
+        ]
+      },
       "fonts": "Shippori Mincho · Nunito Sans · IBM Plex Mono",
       "source": "original — '90s shoujo magical-girl anime' as a design provenance (cel shading, high-key pastel key art, celestial iconography, gold trim), not any specific series, character, costume or logo",
       "colors": {
@@ -1459,12 +1959,30 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "retro",
-        "poster",
-        "noir",
-        "print",
-        "cinematic"
+        "1970s",
+        "bold",
+        "nostalgic",
+        "calm",
+        "editorial",
+        "portfolio"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [
+          "1970s"
+        ],
+        "mood": [
+          "bold",
+          "nostalgic",
+          "calm"
+        ],
+        "use": [
+          "editorial",
+          "portfolio"
+        ]
+      },
       "fonts": "Barlow Condensed · Barlow · Courier Prime",
       "source": "original — '90s space-noir anime' jazz-poster provenance (era design language only; no character, ship, logotype or trade dress reproduced)",
       "colors": {
@@ -1504,12 +2022,30 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "iridescent",
-        "prismatic",
-        "futuristic",
-        "chrome",
-        "glow"
+        "future",
+        "loud",
+        "dreamy",
+        "cool",
+        "marketing",
+        "presentation"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [
+          "future"
+        ],
+        "mood": [
+          "loud",
+          "dreamy",
+          "cool"
+        ],
+        "use": [
+          "marketing",
+          "presentation"
+        ]
+      },
       "fonts": "Gruppo · Space Grotesk · Space Mono",
       "source": "derived from the user's Figma reference (fileKey 4tEWhmZzpqWsjjwJrqS8lg, node 4:2 'Glowy stuff') — its gradient-stroked palette, aperture geometry and Gruppo type, re-expressed as hard-banded diffraction rather than soft neon glow",
       "colors": {
@@ -1549,12 +2085,30 @@
       "mode": "light",
       "tags": [
         "light",
-        "mission-control",
-        "engineering",
-        "console",
-        "telemetry",
-        "checklist"
+        "1970s",
+        "precise",
+        "technical",
+        "calm",
+        "docs",
+        "dashboard"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [
+          "1970s"
+        ],
+        "mood": [
+          "precise",
+          "technical",
+          "calm"
+        ],
+        "use": [
+          "docs",
+          "dashboard"
+        ]
+      },
       "fonts": "Big Shoulders Display · IBM Plex Sans · Overpass Mono",
       "source": "original",
       "colors": {
@@ -1594,12 +2148,30 @@
       "mode": "light",
       "tags": [
         "light",
-        "mineral",
-        "dusty",
-        "hard-shadow",
+        "1970s",
+        "precise",
         "technical",
-        "aerospace"
+        "calm",
+        "docs",
+        "dashboard"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [
+          "1970s"
+        ],
+        "mood": [
+          "precise",
+          "technical",
+          "calm"
+        ],
+        "use": [
+          "docs",
+          "dashboard"
+        ]
+      },
       "fonts": "Saira Condensed · Saira · Fira Mono",
       "source": "original — a lunar-surface register: regolith greys, hard sun and shadow, drawn dust. No agency, mission, rover or patch artwork is referenced or reproduced; the hardware motif is three primitives (a post, an arm, a box).",
       "colors": {
@@ -1640,12 +2212,30 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "sci-fi",
-        "holographic",
-        "translucent",
-        "luminous",
-        "screen"
+        "future",
+        "technical",
+        "precise",
+        "cool",
+        "dashboard",
+        "tool"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [
+          "future"
+        ],
+        "mood": [
+          "technical",
+          "precise",
+          "cool"
+        ],
+        "use": [
+          "dashboard",
+          "tool"
+        ]
+      },
       "fonts": "Genos · Rubik · Azeret Mono",
       "source": "derived from the user's Figma reference (fileKey 4tEWhmZzpqWsjjwJrqS8lg, node 4:2 \"Glowy stuff\") — the same node the holographic kit was taken from, read the other way: its measured light (a ~30% neutral film in multiply over the ground = ground x 0.88, a 1-3px saturated rim, inset 2px 4px 10px 4px inward bleed, 0 0 8px 4px outward bloom, a 14px honeycomb weave) is kept rather than re-expressed as hard-banded foil",
       "colors": {
@@ -1692,12 +2282,30 @@
       "mode": "light",
       "tags": [
         "light",
-        "glossy",
-        "translucent",
         "2000s",
-        "meadow",
-        "friendly"
+        "playful",
+        "soft",
+        "nostalgic",
+        "marketing",
+        "app"
       ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [
+          "2000s"
+        ],
+        "mood": [
+          "playful",
+          "soft",
+          "nostalgic"
+        ],
+        "use": [
+          "marketing",
+          "app"
+        ]
+      },
       "fonts": "Hind · IBM Plex Mono",
       "source": "original — the 2004–2013 consumer-tech register (sky above, mown green fields below, gloss over both), built with generic optics only; no Microsoft trade dress, and the display face is a Frutiger-adjacent free humanist sans because the real Frutiger is a commercial Linotype licence",
       "colors": {
@@ -1756,11 +2364,30 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "cold",
-        "geometric",
-        "instrument",
-        "hud"
+        "future",
+        "technical",
+        "precise",
+        "cool",
+        "dashboard",
+        "tool"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [
+          "future"
+        ],
+        "mood": [
+          "technical",
+          "precise",
+          "cool"
+        ],
+        "use": [
+          "dashboard",
+          "tool"
+        ]
+      },
       "fonts": "Chakra Petch · JetBrains Mono",
       "source": "derived from the user's bespoke-desktop Li//OS prototype (prototypes/v9-lilythium, place 01) — palette, panel construction and drawn motif taken from the prototype's own tokens",
       "colors": {
@@ -1800,11 +2427,30 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "terminal",
-        "monochrome",
-        "phosphor",
-        "technical"
+        "1970s",
+        "technical",
+        "precise",
+        "nostalgic",
+        "tool",
+        "docs"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [
+          "1970s"
+        ],
+        "mood": [
+          "technical",
+          "precise",
+          "nostalgic"
+        ],
+        "use": [
+          "tool",
+          "docs"
+        ]
+      },
       "fonts": "Chakra Petch · JetBrains Mono",
       "source": "derived from the user's bespoke-desktop Li//OS prototype (prototypes/v9-lilythium, place 02 \"Mainframe Access\") — palette, panel construction, holo pane and drawn motif taken from the prototype's own tokens, every value re-measured from the running page (getComputedStyle) rather than read from its stylesheet",
       "colors": {
@@ -1849,11 +2495,27 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "pastel",
         "dreamy",
         "soft",
-        "nocturnal"
+        "calm",
+        "marketing",
+        "app"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [],
+        "mood": [
+          "dreamy",
+          "soft",
+          "calm"
+        ],
+        "use": [
+          "marketing",
+          "app"
+        ]
+      },
       "fonts": "Chakra Petch · JetBrains Mono",
       "source": "derived from the user's bespoke-desktop Li//OS prototype (prototypes/v9-lilythium, place 05) — palette, panel construction and drawn motif taken from the prototype's own tokens",
       "colors": {
@@ -1898,11 +2560,27 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "gothic",
         "ornate",
-        "ritual",
-        "romantic"
+        "dreamy",
+        "bold",
+        "editorial",
+        "portfolio"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [],
+        "mood": [
+          "ornate",
+          "dreamy",
+          "bold"
+        ],
+        "use": [
+          "editorial",
+          "portfolio"
+        ]
+      },
       "fonts": "Chakra Petch · JetBrains Mono",
       "source": "derived from the user's bespoke-desktop Li//OS prototype (prototypes/v9-lilythium, place 06) — palette, panel construction and drawn motif taken from the prototype's own tokens",
       "colors": {
@@ -1944,12 +2622,30 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "outrun",
-        "night",
-        "retro-future",
-        "neon",
-        "holo"
+        "1980s",
+        "nostalgic",
+        "loud",
+        "dreamy",
+        "marketing",
+        "portfolio"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [
+          "1980s"
+        ],
+        "mood": [
+          "nostalgic",
+          "loud",
+          "dreamy"
+        ],
+        "use": [
+          "marketing",
+          "portfolio"
+        ]
+      },
       "fonts": "Chakra Petch · JetBrains Mono",
       "source": "derived from the user's bespoke-desktop Li//OS prototype (prototypes/v9-lilythium, place 07) — palette, panel construction and drawn motif taken from the prototype's own tokens",
       "colors": {
@@ -1994,11 +2690,27 @@
       "mode": "dark",
       "tags": [
         "dark",
-        "botanical",
-        "matte",
-        "nature",
-        "calm"
+        "organic",
+        "calm",
+        "soft",
+        "editorial",
+        "portfolio"
       ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [],
+        "mood": [
+          "organic",
+          "calm",
+          "soft"
+        ],
+        "use": [
+          "editorial",
+          "portfolio"
+        ]
+      },
       "fonts": "Chakra Petch · JetBrains Mono",
       "source": "derived from the user's bespoke-desktop Li//OS prototype (prototypes/v9-lilythium, place 08) — palette, panel construction and drawn motif taken from the prototype's own tokens",
       "colors": {

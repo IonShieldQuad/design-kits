@@ -6,11 +6,15 @@
   "fonts_label": "Orbitron · Inter · JetBrains Mono",
   "mode": "dark",
   "source": "original",
-  "tags": [
-    "dark",
-    "metal",
-    "retro",
-    "bold",
-    "chrome"
-  ]
+  "tags": {
+    "era": "1980s",
+    "mood": [
+      "bold",
+      "loud"
+    ],
+    "use": [
+      "marketing",
+      "portfolio"
+    ]
+  }
 }

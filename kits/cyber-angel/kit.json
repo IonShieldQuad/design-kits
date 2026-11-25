@@ -1,12 +1,32 @@
 {
   "name": "Cyber Angel",
   "tagline": "Chamfered light, holo cyan, unafraid",
-  "signature": ["--cyber-angel-holo", "--cyber-angel-holo-ink", "--cyber-angel-holo-ink-hover", "--cyber-angel-halo", "--cyber-angel-halo-ink", "--cyber-angel-slash", "--cyber-angel-canvas", "--cyber-angel-danger-panel"],
+  "signature": [
+    "--cyber-angel-holo",
+    "--cyber-angel-holo-ink",
+    "--cyber-angel-holo-ink-hover",
+    "--cyber-angel-halo",
+    "--cyber-angel-halo-ink",
+    "--cyber-angel-slash",
+    "--cyber-angel-canvas",
+    "--cyber-angel-danger-panel"
+  ],
   "order": 60,
   "fonts_url": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Nova+Flat&family=Syncopate:wght@400;700&display=swap",
   "fonts_label": "Syncopate · Nova Flat · Montserrat",
   "mode": "light",
   "source": "derived from the user's Figma file \"Marketplace-Cyber-Angel\" (page \"UI Kit\", frame \"Cyber Angel\")",
-  "tags": ["sharp", "bold", "holo", "geometric"],
+  "tags": {
+    "era": "2000s",
+    "mood": [
+      "bold",
+      "dreamy",
+      "loud"
+    ],
+    "use": [
+      "marketing",
+      "presentation"
+    ]
+  },
   "use_when": "hopeful product launches, AI/vision pages, bold light branding"
 }

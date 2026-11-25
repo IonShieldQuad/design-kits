@@ -11,6 +11,17 @@
   "fonts_label": "Chakra Petch · Saira · Share Tech Mono",
   "mode": "dark",
   "source": "original",
-  "tags": ["dark", "mecha", "hud", "military", "cockpit", "instrumentation"],
+  "tags": {
+    "era": "future",
+    "mood": [
+      "technical",
+      "bold",
+      "precise"
+    ],
+    "use": [
+      "dashboard",
+      "game"
+    ]
+  },
   "use_when": "military / flight HUD interfaces: sim and game UI, telemetry and mission consoles, weapon and sensor dashboards, anything that should read as a green instrument panel with a nominal/caution/critical ladder rather than a page"
 }

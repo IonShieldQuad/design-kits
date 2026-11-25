@@ -7,7 +7,18 @@
   "fonts_label": "Sora · Inter · IBM Plex Mono",
   "mode": "dark",
   "source": "original",
-  "tags": ["dark", "kaleidoscope", "faceted", "multicolour", "glossy"],
+  "tags": {
+    "era": "1970s",
+    "mood": [
+      "playful",
+      "loud",
+      "dreamy"
+    ],
+    "use": [
+      "marketing",
+      "portfolio"
+    ]
+  },
   "signature": [
     "--kaleidoscope-mandala",
     "--kaleidoscope-beam",

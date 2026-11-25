@@ -11,12 +11,16 @@
   "fonts_label": "IBM Plex Mono · IBM Plex Sans",
   "mode": "dark",
   "source": "original",
-  "tags": [
-    "dark",
-    "technical",
-    "mono",
-    "industrial",
-    "textured"
-  ],
+  "tags": {
+    "mood": [
+      "technical",
+      "precise",
+      "loud"
+    ],
+    "use": [
+      "tool",
+      "docs"
+    ]
+  },
   "use_when": "consoles, telemetry, firmware/device tooling, teardown docs, hardware dashboards"
 }

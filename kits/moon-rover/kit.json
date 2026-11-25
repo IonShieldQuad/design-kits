@@ -11,6 +11,17 @@
   "fonts_label": "Saira Condensed · Saira · Fira Mono",
   "mode": "light",
   "source": "original — a lunar-surface register: regolith greys, hard sun and shadow, drawn dust. No agency, mission, rover or patch artwork is referenced or reproduced; the hardware motif is three primitives (a post, an arm, a box).",
-  "tags": ["light", "mineral", "dusty", "hard-shadow", "technical", "aerospace"],
+  "tags": {
+    "era": "1970s",
+    "mood": [
+      "precise",
+      "technical",
+      "calm"
+    ],
+    "use": [
+      "docs",
+      "dashboard"
+    ]
+  },
   "use_when": "lunar and field-hardware pages, mission-ground products, anything that should feel like dust under one unfiltered sun rather than a view of space"
 }

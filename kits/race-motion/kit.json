@@ -11,6 +11,16 @@
   "fonts_label": "Saira · Inter · JetBrains Mono",
   "mode": "dark",
   "source": "original — palette, motifs and register authored for this kit; no reference images were sampled",
-  "tags": ["dark", "sport", "motorsport", "bold", "geometric", "high-contrast"],
+  "tags": {
+    "mood": [
+      "bold",
+      "loud",
+      "precise"
+    ],
+    "use": [
+      "marketing",
+      "dashboard"
+    ]
+  },
   "use_when": "speed, sport and competition: race and esports coverage, motorsport team pages, timing and telemetry dashboards, launch pages that need to feel loud and precise"
 }

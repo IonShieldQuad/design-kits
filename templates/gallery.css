@@ -39,15 +39,31 @@ header.g-hero p.lede { color: var(--g-muted); max-width: 68ch; margin: 0 0 1.4re
 .g-stats { display: flex; gap: 1.75rem; flex-wrap: wrap; font-family: ui-monospace, "JetBrains Mono", monospace; font-size: .76rem; color: var(--g-dim); }
 .g-stats b { color: var(--g-text); display: block; font-size: 1.35rem; font-weight: 600; }
 
-.g-filters { display: flex; gap: .5rem; flex-wrap: wrap; padding: 1.5rem 0 .5rem; }
+/* Faceted filters: four labelled rows instead of one flat OR over every tag ever written. The label
+   column is fixed so the chips of all four rows start on the same vertical, which is what turns a
+   pile of chips into a table you can scan. */
+.g-filters { display: grid; gap: .4rem; padding: 1.5rem 0 .6rem; }
+/* The label is a column, not the first item of a wrapping row: mood has fourteen values and wraps,
+   and a wrapped chip that starts under the label column reads as an unlabelled row. */
+.g-facet { display: grid; grid-template-columns: 2.6rem 1fr; align-items: start; }
+.g-facet-chips { display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; }
+.g-facet-label {
+  font-family: ui-monospace, monospace; font-size: .75rem; line-height: 1.9;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--g-dim);
+}
 .g-chip {
   padding: .3rem .7rem; font-size: .76rem; border-radius: 999px; cursor: pointer;
   background: var(--g-surface); border: 1px solid var(--g-border);
   color: var(--g-muted); font-family: ui-monospace, monospace;
   transition: all .16s ease;
 }
+.g-chip b { font-weight: 500; opacity: .55; margin-left: .1rem; }
 .g-chip:hover { border-color: var(--g-border-2); color: var(--g-text); }
 .g-chip[aria-pressed="true"] { background: rgba(122, 162, 255, .16); border-color: rgba(122, 162, 255, .45); color: var(--g-accent); }
+.g-chip[aria-pressed="true"] b { opacity: .8; }
+.g-count {
+  margin: 0 0 .2rem; font-family: ui-monospace, monospace; font-size: .75rem; color: var(--g-dim);
+}
 
 .g-grid { display: grid; gap: 1.1rem; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); padding: 1.5rem 0 4rem; }
 .g-card {
@@ -92,8 +108,6 @@ header.g-hero p.lede { color: var(--g-muted); max-width: 68ch; margin: 0 0 1.4re
   padding: .16rem .45rem; border-radius: 4px; background: var(--g-surface-2);
   border: 1px solid var(--g-border); color: var(--g-dim);
 }
-.g-tag.mode-dark { color: #9fb4ff; border-color: rgba(122, 162, 255, .3); }
-.g-tag.mode-light { color: #ffd08a; border-color: rgba(255, 208, 138, .3); }
 .g-links { display: flex; gap: .8rem; align-items: center; margin-top: .35rem; padding-top: .75rem; border-top: 1px solid var(--g-border); font-size: .78rem; }
 .g-links .spacer { flex: 1; }
 .g-links a.primary { font-weight: 600; }

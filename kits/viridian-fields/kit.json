@@ -13,11 +13,15 @@
   "fonts_label": "Chakra Petch · JetBrains Mono",
   "mode": "dark",
   "source": "derived from the user's bespoke-desktop Li//OS prototype (prototypes/v9-lilythium, place 08) — palette, panel construction and drawn motif taken from the prototype's own tokens",
-  "tags": [
-    "dark",
-    "botanical",
-    "matte",
-    "nature",
-    "calm"
-  ]
+  "tags": {
+    "mood": [
+      "organic",
+      "calm",
+      "soft"
+    ],
+    "use": [
+      "editorial",
+      "portfolio"
+    ]
+  }
 }

@@ -11,13 +11,17 @@
   "fonts_label": "Barlow Condensed · Barlow · Courier Prime",
   "mode": "dark",
   "source": "original — '90s space-noir anime' jazz-poster provenance (era design language only; no character, ship, logotype or trade dress reproduced)",
-  "tags": [
-    "dark",
-    "retro",
-    "poster",
-    "noir",
-    "print",
-    "cinematic"
-  ],
+  "tags": {
+    "era": "1970s",
+    "mood": [
+      "bold",
+      "nostalgic",
+      "calm"
+    ],
+    "use": [
+      "editorial",
+      "portfolio"
+    ]
+  },
   "use_when": "cinematic, adult, poster-grade branding — music and film pages, album and event covers, editorial features, anything that should feel like a printed 90s poster"
 }

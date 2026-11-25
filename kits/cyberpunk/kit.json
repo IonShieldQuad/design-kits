@@ -7,10 +7,16 @@
   "fonts_label": "Oxanium · Inter · JetBrains Mono",
   "mode": "dark",
   "source": "original",
-  "tags": [
-    "dark",
-    "bold",
-    "technical",
-    "neon"
-  ]
+  "tags": {
+    "era": "1980s",
+    "mood": [
+      "bold",
+      "loud",
+      "technical"
+    ],
+    "use": [
+      "marketing",
+      "game"
+    ]
+  }
 }

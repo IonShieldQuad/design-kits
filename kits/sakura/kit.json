@@ -7,6 +7,21 @@
   "fonts_label": "Zen Kaku Gothic New · Karla · IBM Plex Mono",
   "mode": "light",
   "source": "original",
-  "tags": ["light", "spring", "floral", "fresh", "bright", "colourful"],
-  "signature": ["--sakura-petal", "--sakura-blossom", "--sakura-ramp", "--sakura-fresh"]
+  "tags": {
+    "mood": [
+      "soft",
+      "calm",
+      "warm"
+    ],
+    "use": [
+      "editorial",
+      "marketing"
+    ]
+  },
+  "signature": [
+    "--sakura-petal",
+    "--sakura-blossom",
+    "--sakura-ramp",
+    "--sakura-fresh"
+  ]
 }

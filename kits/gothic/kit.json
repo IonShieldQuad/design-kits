@@ -7,7 +7,17 @@
   "fonts_label": "Cormorant Garamond · Lora · Roboto Mono",
   "mode": "dark",
   "source": "original",
-  "tags": ["dark", "romantic", "ornate", "feminine", "velvet"],
+  "tags": {
+    "mood": [
+      "ornate",
+      "dreamy",
+      "warm"
+    ],
+    "use": [
+      "editorial",
+      "portfolio"
+    ]
+  },
   "signature": [
     "--gothic-rose",
     "--gothic-lace",

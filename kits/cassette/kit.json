@@ -16,6 +16,17 @@
   "fonts_label": "Overpass · Overpass Mono",
   "mode": "light",
   "source": "original",
-  "tags": ["light", "warm", "retro", "hardware", "analogue"],
+  "tags": {
+    "era": "1980s",
+    "mood": [
+      "nostalgic",
+      "warm",
+      "bold"
+    ],
+    "use": [
+      "portfolio",
+      "editorial"
+    ]
+  },
   "use_when": "hardware, audio and device pages; anything that should feel like a physical panel rather than a screen"
 }

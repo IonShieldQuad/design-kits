@@ -11,6 +11,16 @@
   "fonts_label": "Chakra Petch · Archivo · IBM Plex Mono",
   "mode": "light",
   "source": "original",
-  "tags": ["light", "industrial", "hazard", "technical", "clinical", "toxic"],
+  "tags": {
+    "mood": [
+      "clinical",
+      "loud",
+      "bold"
+    ],
+    "use": [
+      "dashboard",
+      "docs"
+    ]
+  },
   "use_when": "institutional danger: industrial, safety, monitoring and telemetry dashboards, ops and incident UIs, science/medical tooling, anything that should feel like a controlled — not a cosy — environment"
 }

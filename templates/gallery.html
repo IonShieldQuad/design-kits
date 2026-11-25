@@ -34,6 +34,7 @@
   <div class="g-filters" role="group" aria-label="Filter kits">
   {{FILTERS}}
   </div>
+  <p class="g-count" id="gcount">{{KIT_COUNT}} kits</p>
 
   <div class="g-grid" id="grid">
 {{CARDS}}
@@ -50,16 +51,47 @@
   var grid = document.getElementById('grid');
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.g-card'));
   var chips = Array.prototype.slice.call(document.querySelectorAll('.g-chip'));
+  var count = document.getElementById('gcount');
+  // One active value per facet, and facets combine: tone AND era AND mood AND use. The old row was
+  // a single OR over 118 tags, so "dark" threw away every era you had just picked.
+  var state = { tone: null, era: null, mood: null, use: null };
+
+  function apply() {
+    var shown = 0;
+    cards.forEach(function (card) {
+      var ok = true;
+      Object.keys(state).forEach(function (facet) {
+        var want = state[facet];
+        if (!want) return;
+        var have = (card.dataset[facet] || '').split(' ');
+        if (have.indexOf(want) === -1) ok = false;
+      });
+      card.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    if (count) {
+      var total = cards.length;
+      count.textContent = shown === total ? total + ' kits' : shown + ' of ' + total + ' kits';
+    }
+  }
+
   chips.forEach(function (chip) {
     chip.addEventListener('click', function () {
-      var f = chip.dataset.filter;
-      chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c === chip)); });
-      cards.forEach(function (card) {
-        var tags = (card.dataset.tags || '').split(' ');
-        card.style.display = (f === 'all' || tags.indexOf(f) !== -1) ? '' : 'none';
+      var facet = chip.dataset.facet;
+      var value = chip.dataset.value;
+      state[facet] = (value === 'any' || state[facet] === value) ? null : value;
+      chips.forEach(function (c) {
+        if (c.dataset.facet !== facet) return;
+        var on = state[facet] ? c.dataset.value === state[facet] : c.dataset.value === 'any';
+        c.setAttribute('aria-pressed', String(on));
       });
+      apply();
     });
   });
+
+  // A kit link must survive a filter click, but the browser's back button returns to a filtered
+  // page with the state gone. Nothing to restore here on purpose: the filter is a browse aid, not
+  // state worth a URL.
 })();
 </script>
 </body>

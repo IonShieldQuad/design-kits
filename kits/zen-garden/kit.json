@@ -7,5 +7,15 @@
   "fonts_label": "Source Serif 4 · Inter · IBM Plex Mono",
   "mode": "light",
   "source": "original",
-  "tags": ["light", "calm", "muted", "organic", "minimal"]
+  "tags": {
+    "mood": [
+      "organic",
+      "calm",
+      "soft"
+    ],
+    "use": [
+      "editorial",
+      "docs"
+    ]
+  }
 }

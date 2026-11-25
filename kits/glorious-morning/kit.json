@@ -14,6 +14,16 @@
   "fonts_label": "Fraunces · Nunito Sans · DM Mono",
   "mode": "light",
   "source": "original",
-  "tags": ["light", "morning", "fresh", "bright", "optimistic"],
+  "tags": {
+    "mood": [
+      "warm",
+      "calm",
+      "soft"
+    ],
+    "use": [
+      "editorial",
+      "marketing"
+    ]
+  },
   "use_when": "morning-fresh product launches, wellness and productivity apps, children's and education products, anything that should feel like a clear start"
 }

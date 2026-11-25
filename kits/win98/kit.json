@@ -12,6 +12,17 @@
   "fonts_label": "Silkscreen · Public Sans · VT323",
   "mode": "light",
   "source": "original — the classic 16-colour Windows 95/98 UI palette (#c0c0c0 face, #000080 caption, #008080 desktop TEAL) reinterpreted as a modern token set",
-  "tags": ["light", "retro", "windows", "desktop", "ui", "pixel", "90s"],
+  "tags": {
+    "era": "1990s",
+    "mood": [
+      "nostalgic",
+      "precise",
+      "playful"
+    ],
+    "use": [
+      "app",
+      "tool"
+    ]
+  },
   "use_when": "a page that should FEEL like a 1998 desktop OS — nostalgic product pages, retro dev tools, easter-egg modes, anything that wants grey chrome and one navy title bar"
 }

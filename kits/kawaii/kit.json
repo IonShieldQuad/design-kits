@@ -11,6 +11,16 @@
   "fonts_label": "Baloo 2 · Nunito · JetBrains Mono",
   "mode": "light",
   "source": "original",
-  "tags": ["light", "pastel", "playful", "cute", "rounded", "sticker"],
+  "tags": {
+    "mood": [
+      "playful",
+      "soft",
+      "warm"
+    ],
+    "use": [
+      "marketing",
+      "app"
+    ]
+  },
   "use_when": "playful consumer and creator products — kids' and hobby apps, chat and community surfaces, sticker/emoji tooling, and landing pages that should feel fun rather than premium"
 }

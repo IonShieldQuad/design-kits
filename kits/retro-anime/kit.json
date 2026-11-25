@@ -12,13 +12,17 @@
   "fonts_label": "Shippori Mincho · Nunito Sans · IBM Plex Mono",
   "mode": "light",
   "source": "original — '90s shoujo magical-girl anime' as a design provenance (cel shading, high-key pastel key art, celestial iconography, gold trim), not any specific series, character, costume or logo",
-  "tags": [
-    "light",
-    "retro",
-    "anime",
-    "shoujo",
-    "celestial",
-    "pastel"
-  ],
+  "tags": {
+    "era": "1990s",
+    "mood": [
+      "dreamy",
+      "soft",
+      "nostalgic"
+    ],
+    "use": [
+      "editorial",
+      "marketing"
+    ]
+  },
   "use_when": "retro-romantic and magical: fan and fandom pages, game and visual-novel UI, zine and event branding, anything that should feel like a 90s shoujo title card"
 }

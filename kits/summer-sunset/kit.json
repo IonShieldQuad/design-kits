@@ -6,11 +6,16 @@
   "fonts_label": "Audiowide · Inter · Share Tech Mono",
   "mode": "light",
   "source": "original",
-  "tags": [
-    "light",
-    "warm",
-    "retro",
-    "bold",
-    "synthwave"
-  ]
+  "tags": {
+    "era": "1980s",
+    "mood": [
+      "nostalgic",
+      "warm",
+      "bold"
+    ],
+    "use": [
+      "marketing",
+      "editorial"
+    ]
+  }
 }

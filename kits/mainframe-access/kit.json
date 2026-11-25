@@ -12,11 +12,16 @@
   "fonts_label": "Chakra Petch · JetBrains Mono",
   "mode": "dark",
   "source": "derived from the user's bespoke-desktop Li//OS prototype (prototypes/v9-lilythium, place 02 \"Mainframe Access\") — palette, panel construction, holo pane and drawn motif taken from the prototype's own tokens, every value re-measured from the running page (getComputedStyle) rather than read from its stylesheet",
-  "tags": [
-    "dark",
-    "terminal",
-    "monochrome",
-    "phosphor",
-    "technical"
-  ]
+  "tags": {
+    "era": "1970s",
+    "mood": [
+      "technical",
+      "precise",
+      "nostalgic"
+    ],
+    "use": [
+      "tool",
+      "docs"
+    ]
+  }
 }

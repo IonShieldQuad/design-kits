@@ -6,7 +6,18 @@
   "fonts_label": "Bowlby One · DM Sans · Space Mono",
   "mode": "light",
   "source": "original",
-  "tags": ["light", "psychedelic", "organic", "screen-print", "retro", "bold"],
+  "tags": {
+    "era": "1970s",
+    "mood": [
+      "loud",
+      "playful",
+      "organic"
+    ],
+    "use": [
+      "marketing",
+      "portfolio"
+    ]
+  },
   "use_when": "gig and festival posters, album art and music brands, counterculture marketing, anything that should look screen-printed",
   "signature": [
     "--psychedelic-warp",

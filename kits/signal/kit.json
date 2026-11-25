@@ -7,10 +7,16 @@
   "fonts_label": "Chakra Petch · Inter · JetBrains Mono",
   "mode": "dark",
   "source": "derived from resume site",
-  "tags": [
-    "dark",
-    "cool",
-    "technical",
-    "hud"
-  ]
+  "tags": {
+    "era": "future",
+    "mood": [
+      "technical",
+      "precise",
+      "cool"
+    ],
+    "use": [
+      "dashboard",
+      "tool"
+    ]
+  }
 }

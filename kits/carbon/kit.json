@@ -7,10 +7,15 @@
   "fonts_label": "Space Grotesk · Orbitron · Inter",
   "mode": "dark",
   "source": "derived from msubinarylily portfolio",
-  "tags": [
-    "dark",
-    "cool",
-    "technical",
-    "bold"
-  ]
+  "tags": {
+    "mood": [
+      "technical",
+      "bold",
+      "precise"
+    ],
+    "use": [
+      "tool",
+      "dashboard"
+    ]
+  }
 }

@@ -6,10 +6,15 @@
   "fonts_label": "Archivo Black · Inter · Space Mono",
   "mode": "light",
   "source": "original",
-  "tags": [
-    "light",
-    "bold",
-    "geometric",
-    "retro"
-  ]
+  "tags": {
+    "mood": [
+      "precise",
+      "bold",
+      "calm"
+    ],
+    "use": [
+      "docs",
+      "tool"
+    ]
+  }
 }

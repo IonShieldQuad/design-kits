@@ -7,10 +7,15 @@
   "fonts_label": "Plus Jakarta Sans",
   "mode": "light",
   "source": "original",
-  "tags": [
-    "light",
-    "soft",
-    "modern",
-    "glass"
-  ]
+  "tags": {
+    "mood": [
+      "calm",
+      "soft",
+      "precise"
+    ],
+    "use": [
+      "app",
+      "dashboard"
+    ]
+  }
 }

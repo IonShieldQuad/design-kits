@@ -11,13 +11,17 @@
   "fonts_label": "Sora · Manrope · Space Mono",
   "mode": "light",
   "source": "original (re-tuned from a twilight draft to the daytime register the brief asked for)",
-  "tags": [
-    "light",
-    "retro",
-    "city-pop",
-    "pastel",
-    "sunset",
-    "80s"
-  ],
+  "tags": {
+    "era": "1980s",
+    "mood": [
+      "nostalgic",
+      "playful",
+      "warm"
+    ],
+    "use": [
+      "marketing",
+      "editorial"
+    ]
+  },
   "use_when": "daytime nostalgia for music, media and lifestyle pages: album and stream branding, editorial features, anything that should feel like a Tokyo bay in the afternoon"
 }

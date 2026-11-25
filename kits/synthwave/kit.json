@@ -12,12 +12,17 @@
   "fonts_label": "Audiowide · Rajdhani · Share Tech Mono",
   "mode": "dark",
   "source": "derived from five reference illustrations (city-pop / 80s key art / outrun sunset) supplied by the user; palette values are per-image median colour samples, not estimates",
-  "tags": [
-    "dark",
-    "retro",
-    "neon",
-    "synthwave",
-    "city-pop"
-  ],
+  "tags": {
+    "era": "1980s",
+    "mood": [
+      "nostalgic",
+      "loud",
+      "dreamy"
+    ],
+    "use": [
+      "marketing",
+      "game"
+    ]
+  },
   "use_when": "night-time nostalgia: music, media and game pages, event and stream branding, anything that should feel like 1987"
 }
