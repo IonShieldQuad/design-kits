@@ -821,18 +821,88 @@ class Kit:
             .replace("{{BODY}}", md_to_html(raw))
         )
 
-    def gallery_card(self) -> str:
-        bg = self.vars.get("--bg", "#0b0d12")
-        fg = self.vars.get("--text", "#e9edf5")
-        surf = self.vars.get("--surface", "transparent")
-        strip = "".join(
-            f'<i style="background:{html.escape(normalize_gradient(v), quote=True)}"></i>' for _, v in self.swatch_pairs[:6]
+    @property
+    def geometry_label(self) -> str:
+        """The shape fingerprint a tile can show: chamfer or radius, plus the rule weight.
+
+        A wall of 41 cards can be separated by hue in one glance and by nothing else, and the half of
+        a kit's identity that is NOT hue — does it cut its corners or round them, is it drawn with a
+        hairline or a 2px rule — was invisible in the gallery until the lab was opened.
+        """
+        def v(name: str, default: str = "") -> str:
+            return resolve_vars(self.vars.get(name) or default, self.vars)
+
+        cut = v("--cut", "0px").strip()
+        rad = v("--radius-md") or v("--radius") or "0"
+        bw = v("--border-w", "1px")
+        shape = f"chamfer {cut}" if cut not in ("0px", "0", "") else f"radius {rad}"
+        return f"{shape} · {bw} rule"
+
+    def specimen_chips(self) -> list[str]:
+        """Three colours worth showing on a tile: the two accents and the surface they sit on."""
+        pairs = {label: val for label, val in self.swatch_pairs}
+        out = [pairs[k] for k in ("accent", "accent 2", "surface") if k in pairs]
+        if len(out) < 3:                     # a kit with no --accent-2 falls back to its own order
+            for _, val in self.swatch_pairs:
+                if len(out) >= 3:
+                    break
+                if val not in out:
+                    out.append(val)
+        return out[:3]
+
+    def small_clip(self, clamp_px: float = 7.0) -> str:
+        """The kit's chamfer, scaled down to fit a 24px control.
+
+        A kit's `--clip` is authored for a card: carbon cuts 14px, azure 18px. Painted onto a 24px
+        button an 18px corner eats three quarters of each edge and the shape collapses into a sliver,
+        which reads as a rendering bug rather than as a chamfer. So every `Npx` in the polygon is
+        clamped: the shape keeps its structure — which corners are cut, in which direction — and loses
+        only its size. `calc(100% - 14px)` becomes `calc(100% - 7px)` by the same substitution, which is
+        what keeps the cut proportional rather than lopsided.
+        """
+        src = self.vars.get("--clip-btn") or self.vars.get("--clip-sm") or self.vars.get("--clip", "")
+        if not src:
+            return ""
+        poly = re.sub(r"\s+", " ", resolve_vars(src, self.vars)).strip()
+        return re.sub(
+            r"([\d.]+)px",
+            lambda m: f"{min(float(m.group(1)), clamp_px):g}px",
+            poly,
         )
+
+    def gallery_card(self) -> str:
+        def v(name: str, default: str = "") -> str:
+            return resolve_vars(self.vars.get(name) or default, self.vars)
+
+        bg = v("--bg", "#0b0d12")
+        fg = v("--text", "#e9edf5")
+        muted = v("--text-muted") or v("--text-dim") or fg
+        surf = self.vars.get("--surface", "transparent")
+        accent = v("--accent", fg)
+        invert = v("--text-invert") or bg
+        rad = v("--radius-md") or v("--radius-sm") or "0"
+        rad_sm = v("--radius-sm") or rad
+        bw = v("--border-w", "1px")
+        bd = v("--border", "rgba(255,255,255,.14)")
+        disp = v("--font-display", "inherit")
+        body = v("--font-body", "inherit")
+        track = v("--tracking-display", "-.01em")
+        # A chamfered kit must cut the sample control, not round it: the polygon is the kit's own,
+        # clamped so an 18px corner cannot swallow a 24px button (see small_clip).
+        clip = self.small_clip()
+        shape_css = (f"clip-path:{clip};border-radius:0;" if clip else f"border-radius:{rad};")
+        chip_rad = "0" if clip else rad_sm
+
         chips = "".join(
+            f'<i style="background:{html.escape(normalize_gradient(c), quote=True)};'
+            f'border-radius:{html.escape(chip_rad, quote=True)};border:{html.escape(bw, quote=True)} '
+            f'solid {html.escape(bd, quote=True)}"></i>'
+            for c in self.specimen_chips()
+        )
+        tag_chips = "".join(
             f'<span class="g-tag{" mode-" + self.mode if t == self.mode else ""}">{html.escape(t)}</span>'
             for t in self.tags[:4]
         )
-        font_chip = f'<span class="g-tag">{html.escape(self.fonts_label.split(" · ")[0])}</span>'
         # The preview must show the kit's OWN ground: for many kits the background IS the identity
         # (a sunset, a facet field, a grain) and a row of colour chips cannot carry it.
         #
@@ -854,16 +924,30 @@ class Kit:
                 f"{html.escape(self.vars.get('--accent-soft', 'transparent'), quote=True)} 0%,transparent 60%),"
                 f"linear-gradient(180deg,{html.escape(surf, quote=True)} 0%,transparent 100%);"
             )
+        # One specimen per tile, same words for every kit: a display line at 18px, a body line at 12px,
+        # the sample control in the kit's own shape language, and three colours. The tile has to answer
+        # "what would this look like as a screen" in a 118px strip, not "which hue is this".
         return f"""    <article class="g-card" data-tags="{html.escape(' '.join(self.tags))}">
       <div class="g-preview" style="{preview_bg}color:{html.escape(fg, quote=True)}">
-        <span class="aa" style="font-family:{html.escape(self.vars.get('--font-display', 'inherit'), quote=True)}">Aa</span>
-        <span class="swatchbar">{strip}</span>
+        <div class="g-spec">
+          <div class="g-spec-type">
+            <div class="g-spec-h" style="font-family:{html.escape(disp, quote=True)};letter-spacing:{html.escape(track, quote=True)}">Handgloves</div>
+            <div class="g-spec-b" style="font-family:{html.escape(body, quote=True)};color:{html.escape(muted, quote=True)}">Sphinx of black quartz</div>
+          </div>
+          <div class="g-spec-ctl">
+            <span class="g-spec-btn" style="background:{html.escape(accent, quote=True)};color:{html.escape(invert, quote=True)};{shape_css}font-family:{html.escape(body, quote=True)}">Open</span>
+            <span class="g-spec-chips">{chips}</span>
+          </div>
+        </div>
       </div>
       <div class="g-body">
         <div class="g-title"><span class="num">{html.escape(self.index_label)}</span><h3>{html.escape(self.name)}</h3></div>
         <p class="g-tagline">{html.escape(self.tagline)}</p>
-        <p class="g-desc">{html.escape(self.description)}</p>
-        <div class="g-meta">{chips}{font_chip}</div>
+        <div class="g-facts">
+          <p class="g-geom">{html.escape(self.geometry_label)}</p>
+          <p class="g-type">{html.escape(self.fonts_label)}</p>
+        </div>
+        <div class="g-meta">{tag_chips}</div>
         <div class="g-links">
           <a class="primary" href="kits/{self.slug}/index.html">Open lab →</a>
           <span class="spacer"></span>
@@ -1114,7 +1198,7 @@ def main() -> int:
         f'<link href="{k.fonts_url}" rel="stylesheet">' for k in kits if k.fonts_url
     )
     cards = "\n".join(k.gallery_card() for k in kits) or (
-        '    <p class="g-desc">No kits yet. Add <code>kits/&lt;slug&gt;/</code> '
+        '    <p class="g-tagline">No kits yet. Add <code>kits/&lt;slug&gt;/</code> '
         "with DESIGN.md + tokens.css and re-run <code>python tools/build.py</code>.</p>"
     )
     # filter chips are derived from the tags actually in use — a hardcoded list silently rots

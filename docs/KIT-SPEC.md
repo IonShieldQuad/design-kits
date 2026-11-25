@@ -115,6 +115,36 @@ kits identify by measure rather than material, and the build says so
 (`no signature tokens — rendering the Geometry specimen instead`). The fallback is shape rather than
 type because the lab already has a Typography section.
 
+## The gallery tile — what a card must prove
+
+`index.html` shows one card per kit, and the 118px strip at its top is the only place most people will
+ever judge the kit against its 40 neighbours. It is a **specimen, not a wallpaper**.
+
+The strip carries four things, in this order, over the kit's own ground: the word *Handgloves* in the
+kit's display face at 18px, the phrase *Sphinx of black quartz* in its body face at 12px, a 24px sample
+control in the kit's own button chrome, and three colour chips — the two accents and the surface they
+sit on. Nothing else varies: the same words in every tile, because the differences between kits are
+the subject and any second variable hides the first.
+
+Two details are load-bearing:
+
+- **The sample control wears the kit's shape, clamped.** A kit's `--clip` is authored for a card
+  (carbon 14px, azure 18px); at 24px tall an 18px corner eats three quarters of every edge and the
+  control collapses into a sliver, which reads as a rendering bug rather than as a chamfer. Every
+  `Npx` in the polygon is clamped to 7px, so the shape keeps its structure — which corners are cut, in
+  which direction — and loses only its size.
+- **The ground is the kit's own `--bg`, normalised.** A page ground is authored for a page height; in a
+  118px strip its first stop would be all you see, so `normalize_gradient` resamples percentage and px
+  stops down to the strip (preview only — the tooltip and `tokens.css` keep the authored value). Nothing
+  here is a colour chip of the theme: for the gradient and drawn-texture kits the ground *is* the
+  identity, and a row of swatches cannot carry it.
+
+Below the strip the card states the same two facts a designer would ask for first, in monospace, on
+their own lines: the **shape** (`chamfer 14px · 1px rule`) and the **type pair**. They replace the
+second paragraph of prose the card used to carry. A description told you what a kit felt like; these
+two lines tell you what it *is*, in the space one sentence took, and they line up between cards so the
+grid can be read down a column as well as across.
+
 ## Composition — the page fragment
 
 The lab ends with one page fragment: a hero, three feature cards and a footer, built only from the

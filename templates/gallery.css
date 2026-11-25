@@ -56,20 +56,37 @@ header.g-hero p.lede { color: var(--g-muted); max-width: 68ch; margin: 0 0 1.4re
   border-radius: var(--g-radius); transition: border-color .18s ease, transform .18s ease;
 }
 .g-card:hover { border-color: var(--g-border-2); transform: translateY(-2px); }
-.g-preview { height: 118px; position: relative; display: flex; align-items: center; justify-content: center; }
-.g-preview .swatchbar { position: absolute; bottom: 0; left: 0; right: 0; height: 10px; display: flex; }
-.g-preview .swatchbar i { flex: 1; }
-.g-preview .aa {
-  font-family: ui-monospace, monospace; font-size: 1.7rem; font-weight: 700; letter-spacing: -.02em;
-  padding: 0 1rem; text-align: center; line-height: 1.1;
+/* The preview is a specimen, not a wallpaper. One display line, one body line, the kit's own sample
+   control and three colours, over the kit's own ground. The words are identical in every tile: the
+   differences between kits are the subject, so nothing else in here may differ from one card to the
+   next. Reading order left to right — type, then shape, then colour. */
+.g-preview { height: 118px; position: relative; display: flex; align-items: center; padding: .75rem .95rem; }
+.g-spec { display: flex; align-items: center; justify-content: space-between; gap: .9rem; width: 100%; }
+.g-spec-type { min-width: 0; display: grid; gap: .25rem; }
+.g-spec-h {
+  font-size: 1.125rem; font-weight: 700; line-height: 1.05; letter-spacing: inherit;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
-.g-body { padding: 1rem 1.1rem 1.15rem; display: flex; flex-direction: column; gap: .5rem; flex: 1; }
+.g-spec-b { font-size: .75rem; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.g-spec-ctl { display: grid; gap: .45rem; justify-items: end; flex: none; }
+.g-spec-btn {
+  display: inline-flex; align-items: center; height: 24px; padding: 0 .7rem;
+  font-size: .75rem; font-weight: 600; line-height: 1; white-space: nowrap;
+}
+.g-spec-chips { display: flex; gap: 3px; }
+.g-spec-chips i { display: block; width: 14px; height: 14px; }
+.g-body { padding: 1rem 1.1rem 1.15rem; display: flex; flex-direction: column; gap: .45rem; flex: 1; }
 .g-title { display: flex; align-items: baseline; gap: .5rem; }
 .g-title h3 { margin: 0; font-size: 1.06rem; font-weight: 650; }
 .g-title .num { font-family: ui-monospace, monospace; font-size: .75rem; color: var(--g-dim); }
 .g-tagline { margin: 0; font-size: .9rem; color: var(--g-text); }
-.g-desc { margin: 0; font-size: .82rem; color: var(--g-muted); flex: 1; }
-.g-meta { display: flex; gap: .35rem; flex-wrap: wrap; }
+/* Structured meta replaces the second paragraph of prose. A description told you what a kit felt
+   like; these two lines tell you what it IS — its shape and its type — in the space one sentence
+   took, and they line up between cards so the grid can be read down a column. */
+.g-facts { display: grid; gap: .1rem; }
+.g-geom { margin: 0; font-family: ui-monospace, monospace; font-size: .75rem; color: var(--g-text); }
+.g-type { margin: 0; font-family: ui-monospace, monospace; font-size: .75rem; color: var(--g-muted); }
+.g-meta { display: flex; gap: .35rem; flex-wrap: wrap; margin-top: auto; }
 .g-tag {
   font-family: ui-monospace, monospace; font-size: .75rem; text-transform: uppercase; letter-spacing: .06em;
   padding: .16rem .45rem; border-radius: 4px; background: var(--g-surface-2);
