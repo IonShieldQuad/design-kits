@@ -1,0 +1,96 @@
+{
+  "theme": {
+    "extend": {
+      "colors": {
+        "primary": "#2563eb",
+        "primary-hover": "#1d4ed8",
+        "primary-ink": "#1d4ed8",
+        "primary-ink-hover": "#1e40af",
+        "secondary": "#4338ca",
+        "tertiary": "#5f6773",
+        "neutral": "#f7f8fa",
+        "surface": "#ffffff",
+        "surface-2": "#f2f4f7",
+        "text": "#111827",
+        "text-muted": "#4b5563",
+        "text-invert": "#ffffff",
+        "success": "#047451",
+        "warning": "#92400e",
+        "error": "#b91c1c"
+      },
+      "fontFamily": {
+        "display": [
+          "Inter"
+        ],
+        "heading": [
+          "Inter"
+        ],
+        "body": [
+          "Inter"
+        ],
+        "ui": [
+          "Inter"
+        ],
+        "label": [
+          "Inter"
+        ],
+        "data": [
+          "JetBrains Mono"
+        ]
+      },
+      "fontSize": {
+        "display": [
+          "2.05rem",
+          {
+            "letterSpacing": "-0.015em",
+            "fontWeight": "600"
+          }
+        ],
+        "heading": [
+          "1.05rem",
+          {
+            "letterSpacing": "-0.005em",
+            "fontWeight": "600"
+          }
+        ],
+        "body": [
+          "0.9375rem",
+          {
+            "fontWeight": "400"
+          }
+        ],
+        "ui": [
+          "0.875rem",
+          {
+            "fontWeight": "500"
+          }
+        ],
+        "label": [
+          "0.8125rem",
+          {
+            "fontWeight": "500"
+          }
+        ],
+        "data": [
+          "0.75rem",
+          {
+            "fontWeight": "400"
+          }
+        ]
+      },
+      "borderRadius": {
+        "sm": "6px",
+        "md": "8px",
+        "lg": "12px",
+        "pill": "999px"
+      },
+      "spacing": {
+        "xs": "4px",
+        "sm": "8px",
+        "md": "16px",
+        "lg": "24px",
+        "xl": "40px"
+      }
+    }
+  }
+}

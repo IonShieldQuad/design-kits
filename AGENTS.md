@@ -49,6 +49,10 @@ and read its spec.
 | [`crimson-labyrinth`](kits/crimson-labyrinth/DESIGN.md) | dark · ornate · dreamy · bold | dark romance and gothic editorial, nightlife and music, witchy or vampire branding, game UI that should feel ritual rather than tactical |
 | [`sunset-boulevard`](kits/sunset-boulevard/DESIGN.md) | dark · 1980s · nostalgic · loud · dreamy | night-time nostalgia: music, media and game pages, event and stream branding, anything that should feel like a city at 1987 midnight |
 | [`viridian-fields`](kits/viridian-fields/DESIGN.md) | dark · organic · calm · soft | calm and natural products, long-reading interfaces, landscape and field-work tools, anything that should feel grown rather than lit |
+| [`ledger`](kits/ledger/DESIGN.md) | light · precise · calm | financial, legal, consulting and B2B pages; reports, specs and documentation reviewed by a board |
+| [`standard`](kits/standard/DESIGN.md) | light · cool · calm · precise | SaaS marketing and pricing pages, admin consoles, client work that must not look opinionated |
+| [`keynote`](kits/keynote/DESIGN.md) | dark · bold · precise · calm | product launches, keynote-style landing pages, investor and premium B2B decks |
+| [`letterhead`](kits/letterhead/DESIGN.md) | light · warm · precise · calm | proposals, annual reports, law, consulting and heritage brand pages |
 <!-- END KITS -->
 
 ## Rules

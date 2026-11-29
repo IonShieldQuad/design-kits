@@ -1,0 +1,22 @@
+{
+  "name": "Standard",
+  "tagline": "The default product look, done carefully",
+  "use_when": "SaaS marketing and pricing pages, admin consoles, client work that must not look opinionated",
+  "order": 240,
+  "fonts_url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
+  "fonts_label": "Inter · JetBrains Mono",
+  "mode": "light",
+  "source": "original",
+  "tags": {
+    "mood": [
+      "cool",
+      "calm",
+      "precise"
+    ],
+    "use": [
+      "marketing",
+      "dashboard",
+      "app"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+/* ============================================================================
+   Standard — design kit tokens
+   The default product look, done carefully: gray-50 page, white cards, one
+   hairline, 6-12px radii, one blue. Nothing translucent, nothing decorated.
+   DESIGN.md holds the normative values; README.md explains every derivation
+   and the measured contrast of each ink.
+   ========================================================================== */
+
+:root {
+  /* --------------------------------------------------------------- surfaces */
+  --bg: #f7f8fa;                          /* the gray-50 page: one flat stop, no gradient to resolve */
+  --bg-2: #ffffff;                        /* the ground lifted to white — the card tone, same as --surface */
+  --surface: #ffffff;                     /* cards, nav, anything that sits ON the page */
+  --surface-2: #f2f4f7;                   /* inputs, badges, alerts, code: one visible step down */
+  --overlay: rgba(17, 24, 39, .45);       /* the text ink as a scrim; 45% leaves the page legible behind */
+
+  /* ------------------------------------------------------------------- text */
+  --text: #111827;                        /* 17.74:1 on white, 16.69:1 on the ground */
+  --text-muted: #4b5563;                  /* 6.86:1 on --surface-2 — body copy, labels, table cells */
+  --text-dim: #5f6773;                    /* 5.19:1 on --surface-2; darkened from #646c7a, which measured 4.31 on the tinted ground */
+  --text-invert: #ffffff;                 /* 5.17:1 on --accent — the primary label, measured, not assumed */
+
+  /* ------------------------------------------------------------------ brand */
+  --accent: #2563eb;                      /* the one blue: a fill, a focus ring, a rule */
+  --accent-hover: #1d4ed8;                /* one step down the same ramp; the button changes colour, not shape */
+  --accent-ink: #1d4ed8;                  /* the accent AS TEXT: links, eyebrows, active nav — 5.46:1 on its own 8% tint over --surface-2 */
+  --accent-ink-hover: #1e40af;            /* link and secondary-label hover; darker, never lighter */
+  --accent-2: #4338ca;                    /* the far stop of the media plate only — never a second call to action */
+  --accent-soft: rgba(37, 99, 235, .08);  /* an 8% tint of --accent: badge plate, nav current, focus halo */
+
+  /* ----------------------------------------------------------------- status */
+  --ok: #047451;                          /* darkened from #047857 (4.47:1); 5.26:1 on --surface-2, 4.72 on its tint */
+  --warn: #92400e;                        /* 6.43:1 on --surface-2 */
+  --danger: #b91c1c;                      /* 5.87:1 on --surface-2 */
+  --info: #0d6f8a;                        /* darkened from #0e7490 (4.36:1); 5.21:1 on --surface-2, 4.68 on its tint */
+
+  /* ------------------------------------------------------------------ lines */
+  --border: #e3e6eb;                      /* the hairline that does most of this kit's hierarchy */
+  --border-strong: #cdd3dc;               /* the two row-holding rules: table heads, an unvarianted button rim */
+  --border-w: 1px;                        /* one weight everywhere — every edge in the lab reads it */
+  --focus-ring: #2563eb;                  /* 4.86:1 on the ground, 5.17 on white; a 2px outline, never a glow */
+
+  /* ------------------------------------------------------------------ shape */
+  --radius-sm: 6px;                       /* small buttons, nav items, square badges, inline code */
+  --radius-md: 8px;                       /* buttons, inputs, alerts, code blocks, media plates */
+  --radius-lg: 12px;                      /* cards and the page frame — the largest corner in the kit */
+  --radius-pill: 999px;                   /* badges, progress bar, avatar, toggle */
+  --cut: 0px;                             /* nothing is chamfered; a cut corner is another kit's signature */
+
+  /* ------------------------------------------------------------------- type */
+  --font-display: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --tracking-caps: .04em;                 /* mono labels and table heads: enough to separate, not enough to style */
+  --tracking-display: -.015em;            /* Inter at 600 needs a hair less; more reads as a fashion choice */
+  --weight-display: 600;                  /* display is weight, not size — the h1 is only 2.05rem */
+  --mast-h1: 2.05rem;                     /* small and tight on purpose: hierarchy here is rule weight and space */
+
+  /* ------------------------------------------------------------------ depth */
+  --shadow-1: 0 1px 2px rgba(16, 24, 40, .06);   /* the card edge: a hairline that casts a hairline */
+  --shadow-2: 0 12px 32px rgba(16, 24, 40, .12); /* floating surfaces only — menus, modals. Nothing else. */
+  --glow: none;                           /* nothing in this kit emits light */
+  --blur: none;                           /* nothing in this kit is frosted or translucent */
+
+  /* ----------------------------------------------------------------- motion */
+  --dur: .15s;                            /* fast enough to feel immediate on a hover, slow enough to read */
+  --ease: ease;                           /* the browser default curve; a custom one would be a statement */
+
+  /* --------------------------------------------------------------- lab hooks */
+  --wash: transparent;                    /* the masthead is the page plus a hairline — no bloom behind it */
+  --media-bg: linear-gradient(135deg, #2563eb 0%, #4338ca 100%); /* the kit's one ramp: the media plate, accent to accent-2 */
+  --media-op: 1;                          /* opaque: the plate is a surface, never a veil */
+  --fill-bg: var(--accent);               /* progress and avatar are one colour, not a two-stop ramp */
+}

@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Standard — design spec</title>
+<meta name="description" content="Normative design tokens and rationale for the Standard kit.">
+<link rel="icon" href="../../templates/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../templates/gallery.css">
+<style>
+  .spec-wrap { max-width: 78ch; margin: 0 auto; padding: 2rem 1.25rem 5rem; }
+  .spec-top { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap;
+              font-family: var(--font-mono, ui-monospace, monospace); font-size: .74rem; }
+  .spec-top a { color: var(--muted, #98a2b3); text-decoration: none; }
+  .spec-top a:hover { color: var(--fg, #e9edf5); }
+  .spec-h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 1.1rem 0 .35rem; letter-spacing: -.01em; }
+  .spec-sub { color: var(--muted, #98a2b3); margin: 0 0 2rem; }
+  .spec-body h2 { margin: 2.4rem 0 .7rem; font-size: 1.18rem; }
+  .spec-body h3 { margin: 1.8rem 0 .5rem; font-size: 1.02rem; }
+  .spec-body p, .spec-body li { line-height: 1.65; }
+  .spec-body code { font-family: var(--font-mono, ui-monospace, monospace); font-size: .86em;
+                    background: rgba(127,127,127,.16); padding: .1em .35em; border-radius: 4px; }
+  .spec-body pre { background: rgba(127,127,127,.12); padding: .9rem 1rem; border-radius: 8px;
+                   overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .spec-body pre code { background: none; padding: 0; font-size: .84em; }
+  .spec-body table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .9rem; }
+  .spec-body th, .spec-body td { text-align: left; padding: .45rem .6rem;
+                                 border-bottom: 1px solid rgba(127,127,127,.28); vertical-align: top; }
+  .spec-body th { font-weight: 600; }
+  .spec-fm { margin: 0 0 2rem; }
+  .spec-note { color: var(--muted, #98a2b3); font-size: .88rem; }
+  .spec-foot { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid rgba(127,127,127,.28);
+               color: var(--muted, #98a2b3); font-size: .82rem; }
+</style>
+</head>
+<body>
+<div class="spec-wrap">
+  <nav class="spec-top">
+    <a href="../../index.html">← all themes</a>
+    <span>·</span>
+    <a href="index.html">live lab</a>
+    <span>·</span>
+    <a href="tokens.css">tokens.css</a>
+    <span>·</span>
+    <a href="DESIGN.md">raw markdown</a>
+  </nav>
+  <h1 class="spec-h1">Standard</h1>
+  <p class="spec-sub">The default product look, done carefully</p>
+  <article class="spec-body">
+<section class="spec-fm"><h2>Front matter &mdash; the normative values</h2><p class="spec-note">This block is the machine-readable half of the spec: another agent can read these token names and values directly.</p><pre><code>version: alpha
+name: Standard
+description: The default product look, done carefully — gray-50 ground, white cards, one hairline, 6-12px radii, one blue, and two almost-invisible shadows.
+colors:
+  primary: &quot;#2563eb&quot;
+  primary-hover: &quot;#1d4ed8&quot;
+  primary-ink: &quot;#1d4ed8&quot;
+  primary-ink-hover: &quot;#1e40af&quot;
+  secondary: &quot;#4338ca&quot;
+  tertiary: &quot;#5f6773&quot;
+  neutral: &quot;#f7f8fa&quot;
+  surface: &quot;#ffffff&quot;
+  surface-2: &quot;#f2f4f7&quot;
+  text: &quot;#111827&quot;
+  text-muted: &quot;#4b5563&quot;
+  text-invert: &quot;#ffffff&quot;
+  success: &quot;#047451&quot;
+  warning: &quot;#92400e&quot;
+  error: &quot;#b91c1c&quot;
+typography:
+  display:
+    fontFamily: Inter
+    fontSize: 2.05rem
+    fontWeight: 600
+    lineHeight: 1.12
+    letterSpacing: &quot;-0.015em&quot;
+  heading:
+    fontFamily: Inter
+    fontSize: 1.05rem
+    fontWeight: 600
+    lineHeight: 1.3
+    letterSpacing: &quot;-0.005em&quot;
+  body:
+    fontFamily: Inter
+    fontSize: 0.9375rem
+    fontWeight: 400
+    lineHeight: 1.55
+  ui:
+    fontFamily: Inter
+    fontSize: 0.875rem
+    fontWeight: 500
+    lineHeight: 1.2
+  label:
+    fontFamily: Inter
+    fontSize: 0.8125rem
+    fontWeight: 500
+    lineHeight: 1.35
+  data:
+    fontFamily: &#x27;JetBrains Mono&#x27;
+    fontSize: 0.75rem
+    fontWeight: 400
+    lineHeight: 1.5
+    fontFeature: &#x27;&quot;tnum&quot;&#x27;
+rounded:
+  sm: 6px
+  md: 8px
+  lg: 12px
+  pill: 999px
+spacing:
+  xs: 4px
+  sm: 8px
+  md: 16px
+  lg: 24px
+  xl: 40px
+components:
+  button-primary:
+    backgroundColor: &quot;{colors.primary}&quot;
+    textColor: &quot;{colors.text-invert}&quot;
+    typography: &quot;{typography.ui}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: 10px
+  button-primary-hover:
+    backgroundColor: &quot;{colors.primary-hover}&quot;
+    textColor: &quot;{colors.text-invert}&quot;
+    typography: &quot;{typography.ui}&quot;
+    rounded: &quot;{rounded.md}&quot;
+  button-secondary:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.primary-ink}&quot;
+    typography: &quot;{typography.ui}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: 10px
+  button-secondary-hover:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.primary-ink-hover}&quot;
+    typography: &quot;{typography.ui}&quot;
+    rounded: &quot;{rounded.md}&quot;
+  button-ghost:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.text-muted}&quot;
+    typography: &quot;{typography.ui}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: 10px
+  button-danger:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.error}&quot;
+    typography: &quot;{typography.ui}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: 10px
+  link:
+    textColor: &quot;{colors.primary-ink}&quot;
+    typography: &quot;{typography.body}&quot;
+  card:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.text}&quot;
+    rounded: &quot;{rounded.lg}&quot;
+    padding: 20px
+  card-title:
+    textColor: &quot;{colors.text}&quot;
+    typography: &quot;{typography.heading}&quot;
+  card-body:
+    textColor: &quot;{colors.text-muted}&quot;
+    typography: &quot;{typography.body}&quot;
+  card-media:
+    backgroundColor: &quot;{colors.primary}&quot;
+    rounded: &quot;{rounded.md}&quot;
+  card-media-2:
+    backgroundColor: &quot;{colors.secondary}&quot;
+    rounded: &quot;{rounded.md}&quot;
+  input:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.text}&quot;
+    typography: &quot;{typography.ui}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: 8px
+  input-focus:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.text}&quot;
+    rounded: &quot;{rounded.md}&quot;
+  caption:
+    textColor: &quot;{colors.tertiary}&quot;
+    typography: &quot;{typography.label}&quot;
+  table-header:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.tertiary}&quot;
+    typography: &quot;{typography.data}&quot;
+  table-cell:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.text-muted}&quot;
+    typography: &quot;{typography.body}&quot;
+  badge:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.text-muted}&quot;
+    typography: &quot;{typography.data}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+    padding: 4px
+  badge-accent:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.primary-ink}&quot;
+    typography: &quot;{typography.data}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+  badge-success:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.success}&quot;
+    typography: &quot;{typography.data}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+  badge-warning:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.warning}&quot;
+    typography: &quot;{typography.data}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+  badge-danger:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.error}&quot;
+    typography: &quot;{typography.data}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+  alert:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.text-muted}&quot;
+    typography: &quot;{typography.ui}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: 12px
+  nav:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.text-muted}&quot;
+    rounded: &quot;{rounded.md}&quot;
+  nav-item-current:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.primary-ink}&quot;
+    typography: &quot;{typography.ui}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+  code:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.text}&quot;
+    typography: &quot;{typography.data}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: 12px
+  progress:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+    height: 8px
+  avatar:
+    backgroundColor: &quot;{colors.primary}&quot;
+    textColor: &quot;{colors.text-invert}&quot;
+    typography: &quot;{typography.ui}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+    size: 35px
+  toggle:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    rounded: &quot;{rounded.pill}&quot;</code></pre></section>
+<h3 id="overview">Overview</h3>
+<p>Standard is the product surface that is not supposed to be noticed. It is the kit for the work where the design must not become the subject: SaaS pricing and marketing pages, admin consoles, client projects in which the client's own brand is the only colour worth arguing about.</p>
+<p>Every value is the default value, decided once and measured: a gray-50 ground, white cards, a 1px hairline at <code>#e3e6eb</code>, corners between 6px and 12px, one blue at <code>#2563eb</code>, and two shadows that are barely shadows. There is no gradient on the page ground, nothing is translucent, nothing glows, no corner is cut. If someone calls it "a nice theme", the kit has overshot; the correct reaction is none at all.</p>
+<p>Hierarchy is bought with three things only — rule weight, a small type step, and space. The display face is set at 2.05rem and 600 because a landing headline that shouts is already a design opinion. Structure comes from the hairline: the section rule, the card edge, the table row, the input rim are all one weight of the same idea.</p>
+<h3 id="colors">Colors</h3>
+<ul><li><strong>Primary <code>#2563eb</code></strong> — the one blue. It appears as a <strong>fill</strong>: the primary button, the focus ring, the active tab's underline, the progress fill, the avatar. As a label it is never used directly; that is what <code>primary-ink</code> is for. White on this fill measures <strong>5.17:1</strong>.</li><li><strong>Primary-hover <code>#1d4ed8</code></strong> — one step down the same ramp. A hover changes the colour of the plate and nothing else; the button does not lift, grow or glow.</li><li><strong>Primary-ink <code>#1d4ed8</code></strong> — the accent as <strong>text</strong>: links, eyebrows, active nav, secondary button labels, accent badge labels. <strong>6.08:1</strong> on <code>surface-2</code>, <strong>5.46:1</strong> on the 8% accent tint it sits on inside a badge. A fill colour that is legible as a 300px plate is not automatically legible as a 13px label, so the two roles are two tokens.</li><li><strong>Primary-ink-hover <code>#1e40af</code></strong> — the hover step for accent <em>text</em>. It goes darker, because on a white page a hover that lightens text is a hover that lowers contrast.</li><li><strong>Secondary <code>#4338ca</code></strong> — one job only: the far stop of the media plate's two-stop ramp. It is not a second call to action. A screen with two blues competing for the click has one too many.</li><li><strong>Tertiary <code>#5f6773</code></strong> — the third ink, <code>--text-dim</code> in <code>tokens.css</code>: table heads, captions, hints, footnotes. <strong>5.19:1</strong> on <code>surface-2</code>. It started at <code>#646c7a</code>, which measures 4.80:1 on a solid ground but <strong>4.31:1</strong> once the 8% accent tint is composited behind it; it was darkened until the worst ground cleared 4.55:1.</li><li><strong>Neutral <code>#f7f8fa</code></strong> — the page. One flat stop: there is no gradient ground to resolve, which is what makes the page cheap to match and impossible to get wrong.</li><li><strong>Surface <code>#ffffff</code> / surface-2 <code>#f2f4f7</code></strong> — white cards on the gray page, then exactly one step down for anything recessed: fields, badges, alerts, code. Two tiers is the whole stack; a third would read as decoration.</li><li><strong>Text <code>#111827</code></strong> — <strong>17.74:1</strong> on white, 16.69:1 on the ground. Near-black rather than black: pure black on white is a contrast statement, and this kit is not making one.</li><li><strong>Text-muted <code>#4b5563</code></strong> — body copy, table cells, labels. <strong>6.86:1</strong> on <code>surface-2</code>, which is deliberately generous: most of this kit's copy <em>is</em> secondary, and greying it out is what makes a dense console tiring to read.</li><li><strong>Text-invert <code>#ffffff</code></strong> — only ever on the accent fill: the primary button label, the toggle knob, the avatar initials. <strong>5.17:1</strong>, measured on the label colour that actually renders.</li><li><strong>Success <code>#047451</code>, warning <code>#92400e</code>, error <code>#b91c1c</code></strong> — status, as ink on <code>surface-2</code>: 5.26:1, 6.43:1, 5.87:1. Success and info were darkened from <code>#047857</code> and <code>#0e7490</code> (4.47:1 and 4.36:1 on the tinted ground) — the hue is unchanged, only the value moved far enough to pass.</li></ul>
+<p>Three colours in <code>tokens.css</code> are not in the map above, on purpose: <code>--border #e3e6eb</code>, <code>--border-strong #cdd3dc</code> and <code>--info #0d6f8a</code>. The component schema has no <code>borderColor</code> key, and info only ever paints the 3px left rule of an alert — listing either would be a token with no consumer. <code>--accent-soft</code> is the same case from the other side: it is an <code>rgba(.08)</code> tint, not a hex, and the components that use it declare the solid ground it is composited over.</p>
+<h3 id="typography">Typography</h3>
+<p>One family and one monospace.</p>
+<ul><li><strong>Inter, 400–700</strong> — display, headings, body and UI labels. The differences between them are size and weight, not another face: 2.05rem/600 display at 1.12, 1.05rem/600 section heads, 0.9375rem/400 body at 1.55, 0.875rem/500 UI, 0.8125rem/500 labels.</li><li><strong>JetBrains Mono, 400–500</strong> — figures, table heads, badges, token names, code. Tabular figures are on so a column of numbers does not shimmer as it updates.</li></ul>
+<p>Display tracking is <code>-0.015em</code>: Inter at 600 needs a hair less than its default, and anything tighter starts reading as a stylistic decision. <code>--tracking-caps: .04em</code> is the whole of the uppercase treatment — mono labels and table heads get 4% air, not 18% theatre.</p>
+<p>The display size is the point of the kit: <strong>2.05rem</strong>, the low end of the masthead band, at weight 600. This register does not buy hierarchy with scale, and a 4rem headline would immediately make the page a designed object rather than a product's page.</p>
+<p>Inter is shared with <code>letterhead</code> on purpose — the two kits are meant to be distinguishable by ground, rule and warmth, not by their body face.</p>
+<h3 id="layout">Layout</h3>
+<p>A single centred measure of 1040px. Cards sit on a grid that collapses to one column below 230px per cell, so the same markup works at 1440px and at 390px without a second layout.</p>
+<p>Rhythm is owned by the shell's 4px scale and this kit does not touch it: 20px of card padding, 4px between a field's label and its input, 12px inside a card foot, 36px between sections, and a 1px rule between all of them. Density is created by the rule and by white cards on gray — never by tightening the space. A cramped version of this kit reads as a wireframe; a loose one reads as unfinished. Both are worse than the middle.</p>
+<p>Nothing is sticky, nothing scrolls horizontally except the data table, and nothing is wider than the measure.</p>
+<h3 id="elevation-depth">Elevation &amp; Depth</h3>
+<p>Two shadows, and that is the entire depth model:</p>
+<ul><li><code>--shadow-1: 0 1px 2px rgba(16, 24, 40, .06)</code> — the card edge. One pixel of offset and two of blur at 6%: on a near-white page it is closer to a hunch than to a shadow, which is exactly the intent. It exists so a white card separates from a #f7f8fa ground without needing a heavier border.</li><li><code>--shadow-2: 0 12px 32px rgba(16, 24, 40, .12)</code> — genuinely floating surfaces only: menus, popovers, modals. Nothing inline and nothing hovered ever gets it.</li></ul>
+<p><code>--glow: none</code> and <code>--blur: none</code> are hard zeros. There is no second shadow, no inset well, no frosted panel and no coloured halo anywhere in the kit. When a component needs to be noticed it gets the accent or a stronger hairline — never elevation.</p>
+<h3 id="shapes">Shapes</h3>
+<p><code>--radius-sm: 6px</code>, <code>--radius-md: 8px</code>, <code>--radius-lg: 12px</code>, <code>--radius-pill: 999px</code>, <code>--cut: 0px</code>.</p>
+<p>Buttons, fields, alerts and media plates take 8px; cards and the page frame take 12px, the largest corner in the system; badges, the progress bar, the toggle and the avatar are true pills. There is no 20px "soft card" and no fully-round button.</p>
+<p>One border weight — <code>--border-w: 1px</code> — on every edge in the lab, so a button, a card and an input seated next to each other cannot disagree about how thick a rule is. Two line colours, and only two: <code>--border #e3e6eb</code> draws every structural edge (cards, inputs, alerts, tabs, the page frame), and <code>--border-strong #cdd3dc</code> carries the two rules that have to hold a row — the table-head underline and the rim of an unvarianted button.</p>
+<h3 id="components">Components</h3>
+<ul><li><strong>button-primary</strong> — a flat blue plate at 8px with a white 0.875rem/500 label. No shadow, no gradient, no border. Hover moves one step down the ramp and nothing else.</li><li><strong>button-secondary</strong> — the card's white as a plate, an accent-ink label, and a rim at 45% of the accent. It is the "there is another option" button, so it carries the accent as text rather than as fill.</li><li><strong>button-ghost / button-link</strong> — the page ground and an accent-ink label. The link variant gets an underline that solidifies on hover, because a boxed label is not a link.</li><li><strong>card</strong> — white on gray-50, a 12px corner, a 1px <code>#e3e6eb</code> hairline and <code>shadow-1</code>. Body copy is <code>text-muted</code> at 0.875rem; the title is the display face at 1.05rem/600. Elevated cards step the fill down to <code>surface-2</code> and take <code>shadow-2</code> — they do not gain a coloured border. The media plate is the kit's only ramp (<code>#2563eb</code> to <code>#4338ca</code>, 135°, opaque, inset at 8px) and it stands in for a product screenshot: the one place two colours interpolate, and it is content, not chrome.</li><li><strong>input</strong> — <code>surface-2</code> fill, a <code>--border</code> hairline rim, 8px. Focus turns the rim to the accent and adds a 3px accent-soft halo: the only place in the kit where a translucent layer is used, and it is a focus indicator rather than a surface.</li><li><strong>badge</strong> — a pill in mono at 0.75rem/600 uppercase: neutral by default, <code>badge-accent</code> on the 8% accent tint with <code>accent-ink</code> as its label, and status variants that are ink-only on <code>surface-2</code> so a row of them stays quiet.</li><li><strong>table</strong> — mono uppercase heads in <code>tertiary</code> over a <code>border-strong</code> underline, body cells in <code>text-muted</code>, hover rows on <code>surface-2</code>. No zebra striping: the hairline already separates.</li><li><strong>alert</strong> — <code>surface-2</code> with a 3px left rule in the status colour. The text stays <code>text-muted</code> and the title stays <code>text</code>; status is carried by one rule, not by a tinted panel.</li><li><strong>nav / tabs</strong> — the current item is an accent-soft plate with <code>accent-ink</code> (nav) or a 2px accent underline sitting exactly on the 1px rail (tabs). No pill, no shadow, no indicator dot.</li><li><strong>progress / avatar</strong> — one colour, not a ramp: the accent at 8px, and the accent behind white initials at 2.2rem.</li></ul>
+<h3 id="do-s-and-don-ts">Do's and Don'ts</h3>
+<ul><li><strong>Do</strong> put hierarchy in space and rule weight first. A hairline and 8px of air will do what a colour change would do elsewhere.</li><li><strong>Do</strong> keep the display face small (2.05rem) and the tracking at <code>-0.015em</code>. The register is quiet confidence, not a pitch.</li><li><strong>Do</strong> use <code>accent-ink</code> for any text in the accent family, and <code>--accent</code> only as a fill.</li><li><strong>Do</strong> measure the ink against the composited ground — the 8% accent tint is what makes a "passing" caption fail.</li><li><strong>Don't</strong> add a gradient, a glow, a third surface tone or a second shadow. There is no version of this kit where one more layer helps.</li><li><strong>Don't</strong> colour a headline, a body paragraph or a label. Type here is ink only; the single blue belongs to the action, the link and the rule.</li><li><strong>Don't</strong> open the corners past 12px or round a button fully. 6–12px is the kit's whole shape argument.</li><li><strong>Don't</strong> introduce a second accent family. <code>#4338ca</code> exists for one media ramp and never for a second button.</li></ul>
+  </article>
+  <p class="spec-foot">
+    Generated from <code>DESIGN.md</code> by <code>tools/build.py</code> — edit the markdown, not
+    this page. Contract: <a href="../../docs/KIT-SPEC.html">KIT-SPEC</a>.
+  </p>
+</div>
+</body>
+</html>

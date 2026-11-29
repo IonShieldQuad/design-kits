@@ -1,0 +1,24 @@
+{
+  "name": "Ledger",
+  "tagline": "Ink on paper — hairlines, small type, no colour",
+  "use_when": "financial, legal, consulting and B2B pages; reports, specs and documentation reviewed by a board",
+  "order": 235,
+  "signature": [
+    "--ledger-rules",
+    "--ledger-total-rule"
+  ],
+  "fonts_url": "https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap",
+  "fonts_label": "Archivo · Inter · JetBrains Mono",
+  "mode": "light",
+  "source": "original",
+  "tags": {
+    "mood": [
+      "precise",
+      "calm"
+    ],
+    "use": [
+      "docs",
+      "marketing"
+    ]
+  }
+}

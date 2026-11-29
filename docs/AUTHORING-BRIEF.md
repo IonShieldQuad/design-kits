@@ -50,8 +50,16 @@ Inside `kits/<slug>/` only. Touch nothing else in the repo.
 cd /h/Work/design-kits && python tools/build.py --only <slug> --no-export --no-lint
 
 # render it in a real headless browser and assert on computed styles
-cd /h/Work/design-kits && KIT_SHOTS="$LOCALAPPDATA/Temp/<slug>-shots" node tools/verify-lab.cjs <slug>
+cd /h/Work/design-kits && PLAYWRIGHT_CORE="C:/Users/Lily/node_modules/playwright-core" \
+  KIT_SHOTS="$LOCALAPPDATA/Temp/<slug>-shots" node tools/verify-lab.cjs <slug>
+
+# grade every text pair against every ground the kit can put it on
+cd /h/Work/design-kits && python tools/contrast-audit.py kits/<slug>
 ```
+
+`PLAYWRIGHT_CORE` is required on this machine (the harness's first candidate path does not
+exist). Run both bare in the foreground — piping through `tail` or redirecting kills them with
+`stdin is not a tty`.
 
 `verify-lab.cjs` must end with `PASS  <slug>`. It reads computed styles, so it catches tokens that
 silently fall back, and it samples the real rendered pixel behind text to grade contrast.
@@ -169,10 +177,23 @@ declare `primary-ink`, not `primary`.
 ```json
 { "name": "…", "tagline": "…", "signature": ["--slug-a", "--slug-b"],
   "order": 000, "fonts_url": "https://fonts.googleapis.com/css2?…", "fonts_label": "A · B · C",
-  "mode": "light|dark", "source": "original", "tags": ["…"], "use_when": "…" }
+  "mode": "light|dark", "source": "original", "tags": { "era": "1980s", "mood": [], "use": [] },
+  "use_when": "…" }
 ```
 
-Tags: include the mode plus 3–6 descriptive, lowercase, hyphenated tags.
+`tags` is **facets, not a flat list.** The gallery filters by four closed vocabularies, one row
+each, and they AND together. A word outside these lists becomes a chip nobody can trust or find:
+
+- `mode` (the tone row) — `dark` | `light`. Not repeated in `tags`.
+- `tags.era` — **optional**: `1970s` | `1980s` | `1990s` | `2000s` | `future`. A kit that is not
+  quoting a period carries no `era`; an empty value beats a wrong decade.
+- `tags.mood` — 2–3 of: `bold`, `calm`, `clinical`, `cool`, `dreamy`, `loud`, `nostalgic`,
+  `organic`, `ornate`, `playful`, `precise`, `soft`, `technical`, `warm`.
+- `tags.use` — 1–3 of: `app`, `dashboard`, `docs`, `editorial`, `game`, `marketing`, `portfolio`,
+  `presentation`, `tool`.
+
+A bare list is still parsed (and lands entirely in `mood`), which is why writing one fails
+silently: the build accepts it, the gallery files your kit under nothing you can filter by.
 
 ## Report back
 
@@ -183,3 +204,43 @@ Tags: include the mode plus 3–6 descriptive, lowercase, hyphenated tags.
 5. anything you could not express with tokens — say so honestly rather than faking it.
 
 Do not claim a number you did not measure.
+
+## This batch: the corporate register
+
+Four kits, authored in parallel, that deliberately give the library something it does not have:
+the **safe, marketable, nothing-to-object-to** register. Every rule above still applies; these
+four constraints are additional and they are the ones a tasteful author will want to break.
+
+**Mandatory for all four**
+
+- **No hue on type.** Headlines, body and labels are the kit's ink, never a colour. The one
+  accent appears as a *fill* (primary button, focus, one rule, one chart series) and as
+  `--accent-ink` for links and eyebrows only.
+- **No texture, no glow, no chamfer, no blur.** `--glow: none`, `--blur: none`, `--cut: 0px`,
+  no drawn artwork in any token. These kits are identified by rule weight, type size, ink and
+  one accent — that is the whole brief.
+- **Radius ≤ 6px** on `--radius-sm` (pills may stay pill). Nothing here is a bubble.
+- **Hierarchy from space and rule weight, not from size or colour.** Display type is *small and
+  tight*: declare `--mast-h1` in the low 2rem band unless your per-kit delta says otherwise.
+
+**Additions are the failure mode.** If you find yourself reaching for a gradient, a second
+shadow, a decorative rule or an extra accent to make the kit "feel finished", you have left the
+register. Ask instead whether a hairline, a weight step or 8px more space does the job.
+
+**The four, and what separates them**
+
+| Slug | Order | Pass/fail sentence | Not to be confused with |
+|---|---|---|---|
+| `ledger` | 235 | Reads like a printed stock document — ink on paper, hairline rules, type as the only ornament. | `letterhead` is the warm serif sibling; `geometric-dimensions` is bold Bauhaus with hard shadows. |
+| `standard` | 240 | Reads like a well-made default product site — deliberately undesigned, so no one can object to it. | `glass` is translucent over pastel; this is opaque, neutral, gray-and-one-blue. `quiet` is the same idea at night and in app chrome. |
+| `keynote` | 245 | Reads like a launch-event stage — near-black, small white type, huge margins, one thin accent line. | `carbon` is engineered neon with chamfers; `keynote` never glows and never cuts a corner. |
+| `letterhead` | 250 | Reads like a firm's letterhead or an annual-report cover — bone paper, serif display, one oxblood. | `ledger`: same grammar, sans and cold. Serif plus warmth is the tell. |
+
+**Two of these declare no signature tokens on purpose** (`standard`, `keynote`). The lab then
+renders the **Geometry** specimen instead, which is a documented outcome, not a failure: a kit
+that identifies by measure carries its identity in radii, border weight and elevation. Do **not**
+invent a motif to fill the strip — a decorative token in this register is the defect.
+
+**Type pairings are set** per kit and must not be substituted: the four kits are meant to be
+distinguishable at thumbnail size by face as well as by ground. `standard` and `letterhead`
+sharing Inter as their *body* face is intentional — say so in both READMEs.

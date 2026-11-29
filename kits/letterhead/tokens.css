@@ -1,0 +1,125 @@
+/* ============================================================================
+   Letterhead — design kit tokens
+   A firm's letterhead: bone paper, a serif display voice, hairline rules, one
+   oxblood. Original palette.
+
+   The register is deliberate: no hue on type, no texture, no glow, no blur, no
+   chamfer. Hierarchy comes from space and rule weight. Every value below is
+   commented with its job and, where it is a text colour, with the contrast it
+   was measured at (README.md carries the full table).
+   ========================================================================== */
+
+:root {
+  /* --------------------------------------------------------------- surfaces */
+  --bg: #f7f3ec;                    /* bone paper — the page itself */
+  --bg-2: #fdfaf5;                  /* a sheet lifted off the desk; the palest ground in the kit */
+  --surface: #fdfaf5;               /* cards and panels: a fresh sheet laid on the paper */
+  --surface-2: #f1ebe1;             /* inputs, nested panels, badge fills: the paper one shade down */
+  --overlay: rgba(33, 29, 23, .5);  /* the ink (#211d17) at half, for modal scrims */
+
+  /* ------------------------------------------------------------------- text */
+  --text: #211d17;                  /* warm near-black ink; 12.6:1 on the worst ground */
+  --text-muted: #4f483d;            /* secondary ink, still a body colour; 6.8:1 worst */
+  --text-dim: #675d4e;              /* captions, hints, placeholders; 4.84:1 worst. The brief's
+                                       #6b6152 measured 4.56:1 on --surface-2 + the accent tint —
+                                       0.01 over the floor — so it was darkened one step. */
+  --text-invert: #fbf7f0;           /* cream, NOT white: 8.97:1 on --accent, where white would glare */
+
+  /* ------------------------------------------------------------------ brand */
+  --accent: #7a2a2a;                /* oxblood — the single accent, and it appears as a FILL */
+  --accent-hover: #8f3333;          /* the same oxblood one step up: a fill hover, not a new hue */
+  --accent-2: #34534a;              /* deep green: the second chart series and nothing else */
+  --accent-soft: rgba(122, 42, 42, .07); /* a 7% oxblood wash; composites to #f4ebe7 on --surface */
+  --accent-ink: #7a2a2a;            /* the accent as TEXT (links, eyebrows, active nav): 7.19:1 worst,
+                                       including on its own 7% tint */
+  --accent-ink-hover: #6a2222;      /* 8.45:1 worst — a fill hover (#8f3333) is too light to read */
+
+  /* ----------------------------------------------------------------- status */
+  --ok: #2c6a4a;                    /* 4.82:1 — the lowest of the four, and still AA */
+  --warn: #7a5300;                  /* 5.14:1 — amber pressed dark enough to sit on paper */
+  --danger: #8f2f22;                /* 6.07:1 */
+  --info: #2f4f7a;                  /* 6.25:1 */
+
+  /* ------------------------------------------------------------------ lines */
+  --border: #ddd4c4;                /* the hairline: a warm grey rule, readable but never a frame */
+  --border-strong: #b9ac97;         /* the same rule, one step firmer — input rims and table heads */
+  --border-w: 1px;                  /* one weight for the whole kit; rule weight is this kit's depth */
+  --focus-ring: #7a2a2a;            /* 8.66:1 on --bg, past the 3:1 floor for non-text marks */
+
+  /* ------------------------------------------------------------------ shape */
+  --radius-sm: 2px;                 /* chips, small controls, inline code */
+  --radius-md: 3px;                 /* buttons, inputs, nav — a printed box, never a bubble */
+  --radius-lg: 4px;                 /* cards; the largest corner the kit owns */
+  --radius-pill: 999px;             /* badges only: a status chip is a label, not a surface */
+  --check-radius: 2px;              /* squares the native checkbox/radio to the kit */
+  --cut: 0px;                       /* nothing here cuts a corner */
+
+  /* ------------------------------------------------------------------- type */
+  --font-display: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --tracking-display: -.01em;       /* a serif close-up: tight, not squeezed */
+  --tracking-caps: .1em;            /* eyebrows and table heads, set in the mono */
+  --weight-display: 600;            /* semibold, not bold: a firm signs in weight 600 */
+  --mast-h1: 2.2rem;                /* display type is small and tight in this register */
+
+  /* ------------------------------------------------------------------ depth */
+  --shadow-1: 0 1px 2px rgba(33, 29, 23, .05);    /* a sheet, not an object */
+  --shadow-2: 0 14px 36px rgba(33, 29, 23, .12);  /* modals only */
+  --glow: none;                     /* nothing in this kit emits light */
+  --blur: none;                     /* nothing in this kit frosts */
+
+  /* ----------------------------------------------------------------- motion */
+  --dur: .16s;                      /* a paper's worth of movement: colour, never travel */
+  --ease: ease;
+
+  /* ------------------------------------------------------- optional hooks */
+  --media-bg: var(--letterhead-sheet);   /* the card media panel is a ruled sheet sample */
+  --media-op: 1;                          /* the sheet is paper, not a wash: no fade over it */
+  --wash: var(--letterhead-deboss);        /* the masthead is the sheet's head: paper, and the
+                                            kit's one pressed head rule in its top margin */
+  --fill-bg: var(--accent);               /* progress + avatar: one flat accent, no two-stop ramp */
+  --input-inset:                          /* letterpress on every field: a 1px highlight over a
+                                             faint shadow, so a box is pressed INTO the sheet */
+    inset 0 1px 0 rgba(255, 253, 248, .9),
+    inset 0 2px 4px rgba(33, 29, 23, .05);
+  --check-appearance: none;               /* native controls ignore border-radius; square them */
+  --check-bg: var(--surface);              /* an empty box is a sheet under the rule */
+  --check-border: var(--border-w) solid var(--border-strong);
+  --check-checked: var(--accent);          /* checked is a filled box, in the one accent */
+
+  /* ------------------------------------------------------- signature material
+     Two structural gestures, no artwork. Both are physical facts about paper:
+     a sheet that has been ruled, and ink that has been pressed into it. */
+
+  /* THE WRITING SHEET — a margin rule at 18% from the left edge and rulings on a
+     26px pitch, in a warm ink at very low alpha, over the paper base. Measured on
+     the lab's own signature band (1038x166): luma std-dev 5.66 at DPR 1 and 5.63 at
+     DPR 2 — a flat plate measures 0.4. Pitch and line width checked at page scale:
+     one pixel wide, 26px apart, identical value on every rule row (226.97, against
+     250.28 paper), so it cannot shimmer; the margin rule lands at 17.9%. */
+  --letterhead-sheet:
+    linear-gradient(to right,
+      transparent 0 calc(18% - 1px),
+      rgba(140, 74, 48, .30) calc(18% - 1px) 18%,
+      transparent 18%),
+    repeating-linear-gradient(to bottom,
+      rgba(140, 74, 48, .14) 0 1px,
+      transparent 1px 26px),
+    #fdfaf5;                                /* the paper the rules are printed on */
+
+  /* LETTERPRESS — the head rule: a 1px paper highlight sitting directly on a 1px
+     pressed line, doubled the way a letterhead rules under a firm's name, set 18px
+     down from the top of whatever surface it lands on so it reads as a rule inside
+     the sheet's top margin rather than as that surface's border. A 2px penumbra is
+     what the type block actually leaves. Expressed as background layers, so it can
+     be assigned to any surface — it is the masthead's `--wash`. Measured on the
+     lab's own chip (193x70): luma std-dev 15.71 at DPR 1 and 15.73 at DPR 2. */
+  --letterhead-deboss:
+    linear-gradient(to bottom, rgba(255, 253, 248, .98) 0 1px, transparent 1px) 0 18px / 100% 1px no-repeat,
+    linear-gradient(to bottom, rgba(122, 64, 42, .50) 0 1px, transparent 1px) 0 19px / 100% 1px no-repeat,
+    linear-gradient(to bottom, rgba(255, 253, 248, .98) 0 1px, transparent 1px) 0 25px / 100% 1px no-repeat,
+    linear-gradient(to bottom, rgba(122, 64, 42, .50) 0 1px, transparent 1px) 0 26px / 100% 1px no-repeat,
+    linear-gradient(to bottom, rgba(122, 64, 42, .14) 0 2px, transparent 2px) 0 27px / 100% 2px no-repeat,
+    #fdfaf5;                                /* the sheet the mark is pressed into */
+}

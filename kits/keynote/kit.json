@@ -1,0 +1,21 @@
+{
+  "name": "Keynote",
+  "tagline": "A black stage with small white type",
+  "use_when": "product launches, keynote-style landing pages, investor and premium B2B decks",
+  "order": 245,
+  "fonts_url": "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
+  "fonts_label": "Instrument Sans · JetBrains Mono",
+  "mode": "dark",
+  "source": "original",
+  "tags": {
+    "mood": [
+      "bold",
+      "precise",
+      "calm"
+    ],
+    "use": [
+      "marketing",
+      "presentation"
+    ]
+  }
+}

@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keynote — design spec</title>
+<meta name="description" content="Normative design tokens and rationale for the Keynote kit.">
+<link rel="icon" href="../../templates/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../templates/gallery.css">
+<style>
+  .spec-wrap { max-width: 78ch; margin: 0 auto; padding: 2rem 1.25rem 5rem; }
+  .spec-top { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap;
+              font-family: var(--font-mono, ui-monospace, monospace); font-size: .74rem; }
+  .spec-top a { color: var(--muted, #98a2b3); text-decoration: none; }
+  .spec-top a:hover { color: var(--fg, #e9edf5); }
+  .spec-h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 1.1rem 0 .35rem; letter-spacing: -.01em; }
+  .spec-sub { color: var(--muted, #98a2b3); margin: 0 0 2rem; }
+  .spec-body h2 { margin: 2.4rem 0 .7rem; font-size: 1.18rem; }
+  .spec-body h3 { margin: 1.8rem 0 .5rem; font-size: 1.02rem; }
+  .spec-body p, .spec-body li { line-height: 1.65; }
+  .spec-body code { font-family: var(--font-mono, ui-monospace, monospace); font-size: .86em;
+                    background: rgba(127,127,127,.16); padding: .1em .35em; border-radius: 4px; }
+  .spec-body pre { background: rgba(127,127,127,.12); padding: .9rem 1rem; border-radius: 8px;
+                   overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .spec-body pre code { background: none; padding: 0; font-size: .84em; }
+  .spec-body table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .9rem; }
+  .spec-body th, .spec-body td { text-align: left; padding: .45rem .6rem;
+                                 border-bottom: 1px solid rgba(127,127,127,.28); vertical-align: top; }
+  .spec-body th { font-weight: 600; }
+  .spec-fm { margin: 0 0 2rem; }
+  .spec-note { color: var(--muted, #98a2b3); font-size: .88rem; }
+  .spec-foot { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid rgba(127,127,127,.28);
+               color: var(--muted, #98a2b3); font-size: .82rem; }
+</style>
+</head>
+<body>
+<div class="spec-wrap">
+  <nav class="spec-top">
+    <a href="../../index.html">← all themes</a>
+    <span>·</span>
+    <a href="index.html">live lab</a>
+    <span>·</span>
+    <a href="tokens.css">tokens.css</a>
+    <span>·</span>
+    <a href="DESIGN.md">raw markdown</a>
+  </nav>
+  <h1 class="spec-h1">Keynote</h1>
+  <p class="spec-sub">A black stage with small white type</p>
+  <article class="spec-body">
+<section class="spec-fm"><h2>Front matter &mdash; the normative values</h2><p class="spec-note">This block is the machine-readable half of the spec: another agent can read these token names and values directly.</p><pre><code>version: alpha
+name: Keynote
+description: A launch-event stage — near-black falloff ground, small white type, generous margins, one thin amber rule, and a white action button with a near-black label. No glow, no blur, no chamfer, no texture.
+colors:
+  primary: &quot;#f5f5f7&quot;
+  primary-hover: &quot;#ffffff&quot;
+  primary-ink: &quot;#0a0a0b&quot;
+  accent-ink: &quot;#dcdce3&quot;
+  accent-ink-hover: &quot;#ffffff&quot;
+  secondary: &quot;#e0a95a&quot;
+  tertiary: &quot;#93a7d4&quot;
+  neutral: &quot;#08080a&quot;
+  stage-top: &quot;#1a1a1e&quot;
+  stage-mid: &quot;#0e0e11&quot;
+  ground-2: &quot;#101013&quot;
+  surface: &quot;#131316&quot;
+  surface-2: &quot;#1b1b1f&quot;
+  text: &quot;#f5f5f7&quot;
+  text-muted: &quot;#a9a9b3&quot;
+  text-dim: &quot;#92929c&quot;
+  ok: &quot;#4ec98f&quot;
+  warn: &quot;#e8b552&quot;
+  danger: &quot;#ff8a85&quot;
+  border: &quot;#2a2a30&quot;
+  border-strong: &quot;#3f3f47&quot;
+typography:
+  display:
+    fontFamily: Instrument Sans
+    fontSize: 1.95rem
+    fontWeight: 600
+    lineHeight: 1.1
+    letterSpacing: &quot;-0.025em&quot;
+  heading:
+    fontFamily: Instrument Sans
+    fontSize: 1.3rem
+    fontWeight: 600
+    lineHeight: 1.25
+    letterSpacing: &quot;-0.015em&quot;
+  body:
+    fontFamily: Instrument Sans
+    fontSize: 0.95rem
+    fontWeight: 400
+    lineHeight: 1.6
+  small:
+    fontFamily: Instrument Sans
+    fontSize: 0.875rem
+    fontWeight: 400
+    lineHeight: 1.55
+  label:
+    fontFamily: JetBrains Mono
+    fontSize: 0.75rem
+    fontWeight: 500
+    lineHeight: 1
+    letterSpacing: &quot;0.12em&quot;
+  data:
+    fontFamily: JetBrains Mono
+    fontSize: 0.8125rem
+    fontWeight: 400
+    lineHeight: 1.5
+    fontFeature: &#x27;&quot;tnum&quot;&#x27;
+rounded:
+  sm: &quot;4px&quot;
+  md: &quot;8px&quot;
+  lg: &quot;12px&quot;
+  pill: &quot;999px&quot;
+spacing:
+  xs: &quot;4px&quot;
+  sm: &quot;8px&quot;
+  md: &quot;16px&quot;
+  lg: &quot;32px&quot;
+  xl: &quot;48px&quot;
+components:
+  page:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.text}&quot;
+  page-stage-top:
+    backgroundColor: &quot;{colors.stage-top}&quot;
+    textColor: &quot;{colors.text}&quot;
+  page-stage-mid:
+    backgroundColor: &quot;{colors.stage-mid}&quot;
+    textColor: &quot;{colors.text}&quot;
+  page-solid:
+    backgroundColor: &quot;{colors.ground-2}&quot;
+    textColor: &quot;{colors.text}&quot;
+  card:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.text}&quot;
+    rounded: &quot;{rounded.lg}&quot;
+    padding: &quot;24px&quot;
+  card-elevated:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.text}&quot;
+    rounded: &quot;{rounded.lg}&quot;
+    padding: &quot;24px&quot;
+  card-title:
+    textColor: &quot;{colors.text}&quot;
+    typography: &quot;{typography.heading}&quot;
+  card-body:
+    textColor: &quot;{colors.text-muted}&quot;
+    typography: &quot;{typography.body}&quot;
+  card-caption:
+    textColor: &quot;{colors.text-dim}&quot;
+    typography: &quot;{typography.small}&quot;
+  button-primary:
+    backgroundColor: &quot;{colors.primary}&quot;
+    textColor: &quot;{colors.primary-ink}&quot;
+    typography: &quot;{typography.small}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: &quot;9px 16px&quot;
+  button-primary-hover:
+    backgroundColor: &quot;{colors.primary-hover}&quot;
+    textColor: &quot;{colors.primary-ink}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: &quot;9px 16px&quot;
+  button-secondary:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.accent-ink}&quot;
+    typography: &quot;{typography.small}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: &quot;9px 16px&quot;
+  button-secondary-hover:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.accent-ink-hover}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: &quot;9px 16px&quot;
+  link:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.accent-ink}&quot;
+  eyebrow:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.accent-ink}&quot;
+    typography: &quot;{typography.label}&quot;
+  input:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.text}&quot;
+    typography: &quot;{typography.body}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: &quot;8px 12px&quot;
+  input-placeholder:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.text-dim}&quot;
+    typography: &quot;{typography.body}&quot;
+  input-rim:
+    backgroundColor: &quot;{colors.border-strong}&quot;
+    height: &quot;1px&quot;
+  badge:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.text-muted}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+    padding: &quot;4px 8px&quot;
+  badge-accent:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.accent-ink}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+    padding: &quot;4px 8px&quot;
+  badge-ok:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.ok}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+    padding: &quot;4px 8px&quot;
+  badge-warn:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.warn}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+    padding: &quot;4px 8px&quot;
+  badge-danger:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.danger}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+    padding: &quot;4px 8px&quot;
+  badge-info:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.tertiary}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+    padding: &quot;4px 8px&quot;
+  nav:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.text-muted}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: &quot;4px&quot;
+  nav-item-active:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.accent-ink}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+  divider:
+    backgroundColor: &quot;{colors.border}&quot;
+    height: &quot;1px&quot;
+  rule-accent:
+    backgroundColor: &quot;{colors.secondary}&quot;
+    height: &quot;1px&quot;
+  card-media:
+    backgroundColor: &quot;{colors.secondary}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    height: &quot;96px&quot;</code></pre></section>
+<h3 id="overview">Overview</h3>
+<p>Keynote is a launch-event stage: the room is dark, the screen is small type on black, and one warm hairline is the only thing that is not white, grey or black. It is built for the moment a product is announced — a keynote landing page, an investor deck cover, a premium B2B page that has to look expensive without looking engineered.</p>
+<p>The register is subtraction, and the kit has four moves only:</p>
+<p>1. a <strong>near-black ground with a barely-there falloff</strong> at the top — the light above the stage, gone by the fold; 2. <strong>small white type</strong> at generous measure, so the space around the words does the shouting; 3. <strong>one white action button</strong> with a near-black label — the primary gesture, and the reason <code>--accent</code> and <code>--text</code> are the same colour; 4. <strong>one thin amber rule</strong> — a 1px line in the media panel, a chart series, a divider accent. It never becomes a fill behind type and never becomes a glow.</p>
+<p>Nothing glows, nothing is cut, nothing is textured. There is no signature motif, and the lab renders the Geometry specimen instead: this kit's identity is measure — 1px rules, 4/8/12px radii, one 1px top catch of light — not material.</p>
+<p>One sentence: <em>a black stage, white type set small, and one amber line.</em></p>
+<h3 id="colors">Colors</h3>
+<ul><li><strong>Primary (#f5f5f7) / primary-hover (#ffffff):</strong> the action. A white plate, not a coloured one — on a dark stage the brightest thing in the room is the thing you are meant to press. Hover is one step brighter, and that is the entire hover language.</li><li><strong>Primary-ink (#0a0a0b):</strong> the label on that plate. Near-black rather than pure <code>#000</code>, so the button keeps a visible edge against the ground and does not read as a hole. It measures 18.18:1 on the white fill.</li><li><strong>Accent-ink (#dcdce3) / accent-ink-hover (#ffffff):</strong> the accent as <em>text</em> — links, eyebrows, secondary-button labels, the active nav item. It is a light grey rather than the white fill: white text everywhere would make the action indistinguishable from a label.</li><li><strong>Secondary (#e0a95a):</strong> the one warm accent. One 1px rule, the media panel's hairline, one chart series. It is deliberately dark enough to sit on black as a line and never as a field.</li><li><strong>Tertiary (#93a7d4):</strong> the single cool status, used for informational badges. Cool is rare here on purpose — a second cool accent would turn a stage into a dashboard.</li><li><strong>Neutral (#08080a) / stage-top (#1a1a1e) / stage-mid (#0e0e11) / ground-2 (#101013):</strong> the page. These are not four surfaces, they are one ground described as a gradient: a radial falloff from <code>#1a1a1e</code> at the top centre to <code>#08080a</code> at the foot. The gradient itself cannot be declared in this file (front-matter colours are hex only), so it lives in <code>tokens.css</code> as <code>radial-gradient(120% 90% at 50% 0%, #1a1a1e 0%, #0e0e11 55%, #08080a 100%)</code> and these four keys are its stops plus one flat equivalent (<code>ground-2</code>) for anything that needs a solid.</li><li><strong>Surface (#131316) / surface-2 (#1b1b1f):</strong> cards sit one notch above the mid ground; inputs and badges sit one notch above that. <code>surface-2</code> is the brightest ground in the kit, and it is the one that binds <code>--text-dim</code> — a caption has to clear 4.55:1 on <code>#1b1b1f</code> <em>and</em> on the badge tint that sits over it, which is why the dim grey is <code>#92929c</code> rather than the <code>#8b8b95</code> it started at.</li><li><strong>Text (#f5f5f7) / text-muted (#a9a9b3) / text-dim (#92929c):</strong> three greys. <code>text</code> is headline and card-title ink; <code>text-muted</code> is body copy; <code>text-dim</code> is captions, hints and placeholders only. The dim grey is lifted until it clears the tinted ground, not until it <em>looks</em> right — see the README's measured table.</li><li><strong>Ok / warn / danger (#4ec98f / #e8b552 / #ff8a85):</strong> status inks, all muted to the same saturation as the stage. <code>warn</code> sits deliberately close to <code>secondary</code> so a warning reads as a second warm line rather than a new colour family; <code>danger</code> is a soft red because a hard one would be the loudest element in a quiet room.</li><li><strong>Border (#2a2a30) / border-strong (#3f3f47):</strong> one hairline at two strengths. <code>border</code> on <code>--surface</code> separates two adjacent panels without drawing a line you can see across a room; <code>border-strong</code> is the input rim, where the field has to be findable.</li><li><strong>Focus (#dcdce3)</strong> is the same value as <code>accent-ink</code> and is declared as <code>--focus-ring</code>: a keyboard ring should be visible, not pretty, and the light grey clears 3:1 on every ground.</li></ul>
+<p>No texture enters the palette. There is no drawn artwork in any token and no image layer on <code>--bg</code> — the falloff is three stops and nothing else.</p>
+<h3 id="typography">Typography</h3>
+<p><strong>One family, plus a mono, and that is the whole system.</strong> Instrument Sans (500/600/700) sets everything — display, headings, body, buttons. JetBrains Mono (400/500) sets eyebrows, labels, badges and figures. The single family is deliberate: at the sizes this kit uses, a second display face would read as decoration, and a keynote's confidence comes from one voice saying less.</p>
+<ul><li><strong>Display — 1.95rem / 600 / -0.025em.</strong> Small display is the register. The lab would size this tagline's masthead at 2.35rem from its length band; <code>--mast-h1: 1.95rem</code> overrides it, because a stage headline is set at the size a person would speak it, not at the size a poster needs. Semibold rather than bold: at 1.95rem, 700 closes the tight tracking into a block.</li><li><strong>Heading — 1.3rem / 600</strong>, body <strong>0.95rem / 400 at 1.6</strong>, small <strong>0.875rem / 400</strong>.</li><li><strong>Label — JetBrains Mono 0.75rem / 500 / 0.12em, uppercase.</strong> Eyebrows, badges, nav labels, meta lines. At 12px, wide mono capitals read as <em>labels</em> — the crew's handwriting on the stage — where a 12px sans label reads as a caption. The 12px floor is a hard floor: nothing in the chrome goes below it.</li><li><strong>Data — JetBrains Mono 0.8125rem with tabular figures</strong>, so a column of figures in a spec table does not shimmer.</li></ul>
+<p><code>--tracking-display: -.025em</code> is about as tight as Instrument Sans tolerates at 1.95rem; the mono labels go the other way at <code>+.12em</code>.</p>
+<h3 id="layout">Layout</h3>
+<p>A single centred column, 1040px at its widest, with margins that are the point. Sections are separated by a 1px <code>--border</code> rule and 36px padding — the rule carries the structure, the space carries the hierarchy, and neither is loud.</p>
+<p>The masthead is copy plus a specimen rail: copy on the left at a readable measure, the kit's own colours on the right as a legend. Below 880px the rail stacks under the copy. Cards are a responsive grid that collapses to one column on a phone.</p>
+<p>Two consequences of the register worth stating:</p>
+<ul><li><strong>The falloff is authored for a page, not a card.</strong> Its stops are percentages, so it survives being resampled into the gallery's 118px preview tile; that is why the ground is written in <code>%</code> while the rest of the library's gradients tend to use px.</li><li><strong>Space is the only density control.</strong> <code>--sp-*</code> is shell-owned and this kit does not touch it; the airiness comes from type size (small) and from the kit's own generous padding inside cards and sections.</li></ul>
+<h3 id="elevation-depth">Elevation &amp; Depth</h3>
+<p>There is almost none, and what exists is <em>light</em>, not shadow.</p>
+<ul><li><strong><code>--shadow-1: 0 1px 0 rgba(255,255,255,.05)</code></strong> — a 1px catch along the top edge of a card. On a stage, a plate catches the light along its upper edge; that single pixel is the whole elevation system for the kit. It is a zero-blur highlight, not a drop shadow.</li><li><strong><code>--shadow-2: 0 30px 80px rgba(0,0,0,.65)</code></strong> — modals only. A surface that leaves the stage is the one surface allowed a heavy shadow, because it is genuinely floating above it.</li><li><strong><code>--glow: none</code>, <code>--blur: none</code>, <code>--wash: none</code>.</strong> Hard zeros. Nothing emits light, nothing is frosted, and the masthead gets no radial bloom: the falloff already lives in <code>--bg</code>, and a second radial over it would be the doubling this kit is most likely to suffer from.</li></ul>
+<p>If something needs attention it gets the white action or the amber rule — never a glow.</p>
+<h3 id="shapes">Shapes</h3>
+<p>Small, and one weight. <code>--radius-sm: 4px</code> for chips and small controls, <code>--radius-md: 8px</code> for buttons and fields, <code>--radius-lg: 12px</code> for cards. <code>--radius-pill</code> is declared because native badges and the toggle are pills, and the badges <em>are</em> pills — a launch label reads as a tag. <code>--cut: 0px</code>: no corner is cut anywhere, and no <code>--clip</code> is declared. The chamfer is Carbon's signature; a keynote does not cut a corner, it leaves a margin.</p>
+<p><code>--border-w: 1px</code> everywhere — cards, buttons, inputs, dividers, the amber rule. Hierarchy comes from space and from one 12px radius step, not from a heavier line.</p>
+<h3 id="components">Components</h3>
+<ul><li><strong>button-primary</strong> — a white plate, a near-black label, a 1px transparent edge, 8px corners. No shadow, no glow, no gradient. This is the kit's one loud element and it is loud by being the brightest thing on a black page. Hover steps to pure white; the button does not move.</li><li><strong>button-primary-hover</strong> — the same plate at <code>#ffffff</code>. A 1/255 step is enough on this ground.</li><li><strong>button-secondary</strong> — the ground with a light-grey label and a rim mixed from the accent at 45%. On a dark stage the quiet button is the one that disappears into it, which is correct.</li><li><strong>card</strong> — <code>--surface</code>, 12px radius, 1px <code>--border</code>, and the 1px top catch. <code>card-elevated</code> steps the fill up to <code>--surface-2</code> and takes <code>--shadow-2</code>, for the one panel meant to float.</li><li><strong>input</strong> — <code>--surface-2</code> fill, <code>--border</code> hairline, 8px corners, <code>--text</code> ink. Focus takes the accent border and a 6% accent-soft ring: a ring, not a halo.</li><li><strong>badge</strong> — a pill in JetBrains Mono caps. Soft default (<code>--surface-2</code>, muted ink); <code>badge-accent</code> is the accent-soft tint with <code>accent-ink</code> on it — 10.76:1 measured on the composited tint over <code>surface-2</code>, which is the pair that most often fails in this library.</li><li><strong>rule-accent / divider</strong> — a 1px amber line and a 1px grey line. They are the same component with different ink, and between them they carry every "section break" in the kit.</li><li><strong>card-media</strong> — a dark neutral ramp (<code>#131316 → #1b1b1f → #101013</code>) with <strong>one hard amber hairline</strong> at 58% of its height, painted at full opacity. It is a line on a plate, not a gradient panel: the ramp exists only so the line has somewhere to sit.</li></ul>
+<h3 id="do-s-and-don-ts">Do's and Don'ts</h3>
+<ul><li><strong>Do</strong> set display type small and tight. If the headline is the biggest thing on the page by a wide margin, the kit has left its register.</li><li><strong>Do</strong> let the empty black margin carry the hierarchy. Adding a section is usually the wrong answer; adding space is usually the right one.</li><li><strong>Do</strong> make the primary action white. It is the only fill on the page and that is the point.</li><li><strong>Do</strong> keep the amber to a 1px rule or a single series. Two amber fields make a different kit.</li><li><strong>Do</strong> put eyebrows, badges and figures in JetBrains Mono capitals; it is how the chrome is distinguished from the copy without changing size.</li><li><strong>Don't</strong> add a glow, a bloom, a second radial over the masthead, or a blurred shadow. The kit fails the moment anything on it emits light.</li><li><strong>Don't</strong> cut a corner, add a texture, or borrow a chamfer from Carbon.</li><li><strong>Don't</strong> use <code>--accent</code> (the white fill) as a text colour — links and eyebrows take <code>--accent-ink</code>, which is a grey, so a link is never mistaken for a button.</li><li><strong>Don't</strong> introduce a second display family. One voice, one mono, nothing else.</li></ul>
+  </article>
+  <p class="spec-foot">
+    Generated from <code>DESIGN.md</code> by <code>tools/build.py</code> — edit the markdown, not
+    this page. Contract: <a href="../../docs/KIT-SPEC.html">KIT-SPEC</a>.
+  </p>
+</div>
+</body>
+</html>

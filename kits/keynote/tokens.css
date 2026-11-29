@@ -1,0 +1,81 @@
+/* ============================================================================
+   Keynote — design kit tokens
+   Original. A launch-event stage: near-black ground, small white type, generous
+   margins, one thin amber line. Nothing glows, nothing is cut, nothing is
+   textured. The identity is the white action button, the small type and the
+   empty black margin.
+   DESIGN.md holds the normative values; README.md explains every derivation.
+   ========================================================================== */
+
+:root {
+  /* --------------------------------------------------------------- surfaces */
+  /* The ground is a STAGE FALLOFF, not a flat fill: a barely-there lift at the
+     top of the page (the light above the stage) that is gone by the fold. Stops
+     are written in PERCENTAGES because the gallery renders this token into a
+     118px card — a px stop would clamp at its first stop and the card would read
+     as a flat plate instead of a lit stage.
+     #1a1a1e (top) → #0e0e11 (mid) → #08080a (foot). */
+  --bg: radial-gradient(120% 90% at 50% 0%, #1a1a1e 0%, #0e0e11 55%, #08080a 100%);
+  --bg-2: #101013;                        /* a literal hex, never a stop: the contrast audit resolves it as the page's own ground */
+  --surface: #131316;                     /* cards and panels — one notch above the mid ground, not a plate that floats */
+  --surface-2: #1b1b1f;                   /* inputs, badges, nested panels — the brightest ground in the kit, and the one that binds --text-dim */
+  --overlay: rgba(6, 6, 7, .72);          /* the foot of the stage as a scrim; 72% keeps the page legible under a modal */
+
+  /* ------------------------------------------------------------------- text */
+  --text: #f5f5f7;                        /* the same white as --accent: on this stage, ink and action are one colour */
+  --text-muted: #a9a9b3;                  /* body copy and card text — a grey that sits with the white rather than beneath it */
+  --text-dim: #92929c;                    /* captions, hints, placeholders. #8b8b95 measured 4.35:1 on the badge tint over --surface-2, so it was lifted; this clears the tint too */
+  --text-invert: #0a0a0b;                 /* the label ON the white action button — near-black, not pure #000, so the plate keeps an edge */
+
+  /* ------------------------------------------------------------------ brand */
+  --accent: #f5f5f7;                      /* the action is a WHITE button with a near-black label; that is the keynote gesture */
+  --accent-hover: #ffffff;                /* one step brighter — the only hover state the kit needs */
+  --accent-2: #e0a95a;                    /* ONE warm accent: the thin rule, one chart series, the media ramp. Never type, never a fill behind text */
+  --accent-soft: rgba(245, 245, 247, .06);/* 6% of the white accent — a badge tint, never a glow; low enough to read as surface, not light */
+  --accent-ink: #dcdce3;                  /* the accent as TEXT: links, eyebrows, secondary labels, active nav. Not the white fill — that belongs to the button */
+  --accent-ink-hover: #ffffff;            /* the link hover step; --accent-hover is a fill hover and a 1:1 step of the fill is unreadable */
+
+  /* ----------------------------------------------------------------- status */
+  --ok: #4ec98f;                          /* status inks only; the one accent stays amber */
+  --warn: #e8b552;                        /* deliberately adjacent to --accent-2 so a warning reads as a second warm line, not a new colour family */
+  --danger: #ff8a85;                      /* a soft red — a hard #ff0000 would be the loudest thing on a quiet stage */
+  --info: #93a7d4;                        /* the one cool status: this kit needs exactly one */
+
+  /* ------------------------------------------------------------------ lines */
+  --border: #2a2a30;                      /* the default hairline; on #131316 it separates without drawing attention */
+  --border-strong: #3f3f47;               /* input rims and emphasised dividers — the same line, one step up */
+  --border-w:      1px;                   /* one weight for the whole kit; hierarchy comes from space, not from heavier rules */
+  --focus-ring: #dcdce3;                  /* keyboard focus takes the light grey so it never out-shouts the white action */
+
+  /* ------------------------------------------------------------------ shape */
+  --radius-sm: 4px;                       /* chips and small controls — barely rounded, never a bubble */
+  --radius-md: 8px;                       /* buttons and fields */
+  --radius-lg: 12px;                      /* cards; the largest corner in the system */
+  --radius-pill: 999px;                   /* badges and the toggle only */
+  --cut: 0px;                             /* this kit never cuts a corner — the chamfer belongs to carbon */
+
+  /* ------------------------------------------------------------------- type */
+  --font-display: "Instrument Sans", "Segoe UI", system-ui, -apple-system, sans-serif; /* one family for the whole kit, see README */
+  --font-body: "Instrument Sans", "Segoe UI", system-ui, -apple-system, sans-serif;    /* same stack as display: a single family is deliberate */
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;   /* eyebrows, labels, figures — the stage crew's voice */
+  --tracking-caps: .12em;                 /* mono labels need air; at 12px this is what makes them read as labels, not abbreviations */
+  --tracking-display: -.025em;            /* tight, because the display is small: at 1.95rem loose tracking makes a headline look unset */
+  --weight-display: 600;                  /* semibold, not bold — the display is sized down, so 700 would close the tracking up */
+  --mast-h1: 1.95rem;                     /* small display is the register; the build's length band would set this tagline at 2.35rem */
+
+  /* ------------------------------------------------------------------ depth */
+  --shadow-1: 0 1px 0 rgba(255, 255, 255, .05); /* a 1px top catch, not a drop shadow: the card sits on the lit stage and holds a lit edge */
+  --shadow-2: 0 30px 80px rgba(0, 0, 0, .65);   /* modals only — the one place a surface is allowed to leave the stage */
+  --glow: none;                           /* nothing on this stage glows */
+  --blur: none;                           /* nothing is frosted; every surface is opaque */
+
+  /* ----------------------------------------------------------------- motion */
+  --dur: .18s;                            /* fast enough to feel like a state change, slow enough to see */
+  --ease: cubic-bezier(.2, .6, .2, 1);    /* a decisive start and a soft landing — no bounce, nothing playful */
+
+  /* -------------------------------------------------- optional lab capabilities */
+  --wash: none;                           /* the falloff already lives in --bg; the lab's radial bloom would double it */
+  --media-bg: linear-gradient(180deg, #131316 0%, #1b1b1f 58%, #e0a95a 58% 59%, #101013 59%); /* the media panel's ramp, carrying ONE hard amber hairline — a line, not a glow */
+  --media-op: 1;                          /* the default .85 would grey the hairline; the panel is opaque, so it is set to 1 */
+  --fill-bg: var(--accent);               /* the lab's default is an accent→accent-2 gradient; flattened to the white action, the bar and avatar stay one colour */
+}

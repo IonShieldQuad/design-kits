@@ -1,7 +1,7 @@
 {
   "generated_by": "tools/build.py",
   "contract_version": 1,
-  "kit_count": 41,
+  "kit_count": 45,
   "required_tokens": [
     "--bg",
     "--bg-2",
@@ -2743,6 +2743,253 @@
         "tokens": "kits/viridian-fields/tokens.css",
         "lab": "kits/viridian-fields/index.html",
         "readme": "kits/viridian-fields/README.md"
+      },
+      "warnings": []
+    },
+    {
+      "slug": "ledger",
+      "name": "Ledger",
+      "tagline": "Ink on paper — hairlines, small type, no colour",
+      "description": "A printed stock document — ink on paper, hairline rules, small tight type, zero radius, and no colour on the page.",
+      "index": "42",
+      "order": 235,
+      "mode": "light",
+      "tags": [
+        "light",
+        "precise",
+        "calm",
+        "docs",
+        "marketing"
+      ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [],
+        "mood": [
+          "precise",
+          "calm"
+        ],
+        "use": [
+          "docs",
+          "marketing"
+        ]
+      },
+      "fonts": "Archivo · Inter · JetBrains Mono",
+      "source": "original",
+      "colors": {
+        "primary": "#12120f",
+        "primary-hover": "#2e2e28",
+        "primary-ink": "#12120f",
+        "on-primary": "#ffffff",
+        "secondary": "#6b6b64",
+        "tertiary": "#2f4f7a",
+        "neutral": "#f6f6f4",
+        "surface": "#ffffff",
+        "surface-2": "#f2f2ef",
+        "text": "#12120f",
+        "text-muted": "#4a4a45",
+        "success": "#1f6b47",
+        "warning": "#7a5300",
+        "error": "#a52a1f"
+      },
+      "files": {
+        "design": "kits/ledger/DESIGN.md",
+        "design_html": "kits/ledger/DESIGN.html",
+        "tokens": "kits/ledger/tokens.css",
+        "lab": "kits/ledger/index.html",
+        "readme": "kits/ledger/README.md"
+      },
+      "warnings": []
+    },
+    {
+      "slug": "standard",
+      "name": "Standard",
+      "tagline": "The default product look, done carefully",
+      "description": "The default product look, done carefully — gray-50 ground, white cards, one hairline, 6-12px radii, one blue, and two almost-invisible shadows.",
+      "index": "43",
+      "order": 240,
+      "mode": "light",
+      "tags": [
+        "light",
+        "cool",
+        "calm",
+        "precise",
+        "marketing",
+        "dashboard",
+        "app"
+      ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [],
+        "mood": [
+          "cool",
+          "calm",
+          "precise"
+        ],
+        "use": [
+          "marketing",
+          "dashboard",
+          "app"
+        ]
+      },
+      "fonts": "Inter · JetBrains Mono",
+      "source": "original",
+      "colors": {
+        "primary": "#2563eb",
+        "primary-hover": "#1d4ed8",
+        "primary-ink": "#1d4ed8",
+        "primary-ink-hover": "#1e40af",
+        "secondary": "#4338ca",
+        "tertiary": "#5f6773",
+        "neutral": "#f7f8fa",
+        "surface": "#ffffff",
+        "surface-2": "#f2f4f7",
+        "text": "#111827",
+        "text-muted": "#4b5563",
+        "text-invert": "#ffffff",
+        "success": "#047451",
+        "warning": "#92400e",
+        "error": "#b91c1c"
+      },
+      "files": {
+        "design": "kits/standard/DESIGN.md",
+        "design_html": "kits/standard/DESIGN.html",
+        "tokens": "kits/standard/tokens.css",
+        "lab": "kits/standard/index.html",
+        "readme": "kits/standard/README.md"
+      },
+      "warnings": [
+        "no signature tokens — rendering the Geometry specimen instead"
+      ]
+    },
+    {
+      "slug": "keynote",
+      "name": "Keynote",
+      "tagline": "A black stage with small white type",
+      "description": "A launch-event stage — near-black falloff ground, small white type, generous margins, one thin amber rule, and a white action button with a near-black label. No glow, no blur, no chamfer, no texture.",
+      "index": "44",
+      "order": 245,
+      "mode": "dark",
+      "tags": [
+        "dark",
+        "bold",
+        "precise",
+        "calm",
+        "marketing",
+        "presentation"
+      ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [],
+        "mood": [
+          "bold",
+          "precise",
+          "calm"
+        ],
+        "use": [
+          "marketing",
+          "presentation"
+        ]
+      },
+      "fonts": "Instrument Sans · JetBrains Mono",
+      "source": "original",
+      "colors": {
+        "primary": "#f5f5f7",
+        "primary-hover": "#ffffff",
+        "primary-ink": "#0a0a0b",
+        "accent-ink": "#dcdce3",
+        "accent-ink-hover": "#ffffff",
+        "secondary": "#e0a95a",
+        "tertiary": "#93a7d4",
+        "neutral": "#08080a",
+        "stage-top": "#1a1a1e",
+        "stage-mid": "#0e0e11",
+        "ground-2": "#101013",
+        "surface": "#131316",
+        "surface-2": "#1b1b1f",
+        "text": "#f5f5f7",
+        "text-muted": "#a9a9b3",
+        "text-dim": "#92929c",
+        "ok": "#4ec98f",
+        "warn": "#e8b552",
+        "danger": "#ff8a85",
+        "border": "#2a2a30",
+        "border-strong": "#3f3f47"
+      },
+      "files": {
+        "design": "kits/keynote/DESIGN.md",
+        "design_html": "kits/keynote/DESIGN.html",
+        "tokens": "kits/keynote/tokens.css",
+        "lab": "kits/keynote/index.html",
+        "readme": "kits/keynote/README.md"
+      },
+      "warnings": [
+        "no signature tokens — rendering the Geometry specimen instead"
+      ]
+    },
+    {
+      "slug": "letterhead",
+      "name": "Letterhead",
+      "tagline": "Bone paper, serif display, one oxblood accent",
+      "description": "Bone paper, a serif display voice at 600, hairline rules and one oxblood — the kit for proposals, reports and anything a firm signs.",
+      "index": "45",
+      "order": 250,
+      "mode": "light",
+      "tags": [
+        "light",
+        "warm",
+        "precise",
+        "calm",
+        "marketing",
+        "docs",
+        "presentation"
+      ],
+      "facets": {
+        "tone": [
+          "light"
+        ],
+        "era": [],
+        "mood": [
+          "warm",
+          "precise",
+          "calm"
+        ],
+        "use": [
+          "marketing",
+          "docs",
+          "presentation"
+        ]
+      },
+      "fonts": "Source Serif 4 · Inter · IBM Plex Mono",
+      "source": "original",
+      "colors": {
+        "primary": "#7a2a2a",
+        "primary-hover": "#8f3333",
+        "primary-ink": "#7a2a2a",
+        "secondary": "#34534a",
+        "tertiary": "#2f4f7a",
+        "neutral": "#f7f3ec",
+        "surface": "#fdfaf5",
+        "surface-2": "#f1ebe1",
+        "tint": "#f4ebe7",
+        "on-primary": "#fbf7f0",
+        "text": "#211d17",
+        "text-muted": "#4f483d",
+        "success": "#2c6a4a",
+        "warning": "#7a5300",
+        "error": "#8f2f22"
+      },
+      "files": {
+        "design": "kits/letterhead/DESIGN.md",
+        "design_html": "kits/letterhead/DESIGN.html",
+        "tokens": "kits/letterhead/tokens.css",
+        "lab": "kits/letterhead/index.html",
+        "readme": "kits/letterhead/README.md"
       },
       "warnings": []
     }

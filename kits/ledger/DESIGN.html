@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledger — design spec</title>
+<meta name="description" content="Normative design tokens and rationale for the Ledger kit.">
+<link rel="icon" href="../../templates/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../templates/gallery.css">
+<style>
+  .spec-wrap { max-width: 78ch; margin: 0 auto; padding: 2rem 1.25rem 5rem; }
+  .spec-top { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap;
+              font-family: var(--font-mono, ui-monospace, monospace); font-size: .74rem; }
+  .spec-top a { color: var(--muted, #98a2b3); text-decoration: none; }
+  .spec-top a:hover { color: var(--fg, #e9edf5); }
+  .spec-h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 1.1rem 0 .35rem; letter-spacing: -.01em; }
+  .spec-sub { color: var(--muted, #98a2b3); margin: 0 0 2rem; }
+  .spec-body h2 { margin: 2.4rem 0 .7rem; font-size: 1.18rem; }
+  .spec-body h3 { margin: 1.8rem 0 .5rem; font-size: 1.02rem; }
+  .spec-body p, .spec-body li { line-height: 1.65; }
+  .spec-body code { font-family: var(--font-mono, ui-monospace, monospace); font-size: .86em;
+                    background: rgba(127,127,127,.16); padding: .1em .35em; border-radius: 4px; }
+  .spec-body pre { background: rgba(127,127,127,.12); padding: .9rem 1rem; border-radius: 8px;
+                   overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .spec-body pre code { background: none; padding: 0; font-size: .84em; }
+  .spec-body table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .9rem; }
+  .spec-body th, .spec-body td { text-align: left; padding: .45rem .6rem;
+                                 border-bottom: 1px solid rgba(127,127,127,.28); vertical-align: top; }
+  .spec-body th { font-weight: 600; }
+  .spec-fm { margin: 0 0 2rem; }
+  .spec-note { color: var(--muted, #98a2b3); font-size: .88rem; }
+  .spec-foot { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid rgba(127,127,127,.28);
+               color: var(--muted, #98a2b3); font-size: .82rem; }
+</style>
+</head>
+<body>
+<div class="spec-wrap">
+  <nav class="spec-top">
+    <a href="../../index.html">← all themes</a>
+    <span>·</span>
+    <a href="index.html">live lab</a>
+    <span>·</span>
+    <a href="tokens.css">tokens.css</a>
+    <span>·</span>
+    <a href="DESIGN.md">raw markdown</a>
+  </nav>
+  <h1 class="spec-h1">Ledger</h1>
+  <p class="spec-sub">Ink on paper — hairlines, small type, no colour</p>
+  <article class="spec-body">
+<section class="spec-fm"><h2>Front matter &mdash; the normative values</h2><p class="spec-note">This block is the machine-readable half of the spec: another agent can read these token names and values directly.</p><pre><code>version: alpha
+name: Ledger
+description: A printed stock document — ink on paper, hairline rules, small tight type, zero radius, and no colour on the page.
+colors:
+  primary: &quot;#12120f&quot;
+  primary-hover: &quot;#2e2e28&quot;
+  primary-ink: &quot;#12120f&quot;
+  on-primary: &quot;#ffffff&quot;
+  secondary: &quot;#6b6b64&quot;
+  tertiary: &quot;#2f4f7a&quot;
+  neutral: &quot;#f6f6f4&quot;
+  surface: &quot;#ffffff&quot;
+  surface-2: &quot;#f2f2ef&quot;
+  text: &quot;#12120f&quot;
+  text-muted: &quot;#4a4a45&quot;
+  success: &quot;#1f6b47&quot;
+  warning: &quot;#7a5300&quot;
+  error: &quot;#a52a1f&quot;
+typography:
+  display:
+    fontFamily: Archivo
+    fontSize: 1.9rem
+    fontWeight: 700
+    lineHeight: 1.14
+    letterSpacing: &quot;-0.02em&quot;
+  heading:
+    fontFamily: Archivo
+    fontSize: 1.22rem
+    fontWeight: 600
+    lineHeight: 1.25
+    letterSpacing: &quot;-0.01em&quot;
+  body:
+    fontFamily: Inter
+    fontSize: 0.95rem
+    fontWeight: 400
+    lineHeight: 1.6
+  label:
+    fontFamily: Inter
+    fontSize: 0.78rem
+    fontWeight: 600
+    lineHeight: 1.4
+    letterSpacing: &quot;0.08em&quot;
+  data:
+    fontFamily: JetBrains Mono
+    fontSize: 0.8rem
+    fontWeight: 400
+    lineHeight: 1.5
+    fontFeature: &#x27;&quot;tnum&quot;&#x27;
+rounded:
+  sm: 0px
+  md: 0px
+  lg: 0px
+  pill: 0px
+spacing:
+  xs: 4px
+  sm: 8px
+  md: 12px
+  lg: 16px
+  xl: 24px
+  xxl: 40px
+components:
+  button-primary:
+    backgroundColor: &quot;{colors.primary}&quot;
+    textColor: &quot;{colors.on-primary}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+    padding: 16px
+    height: 42px
+  button-primary-hover:
+    backgroundColor: &quot;{colors.primary-hover}&quot;
+    textColor: &quot;{colors.on-primary}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+    height: 42px
+  button-secondary:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.primary-ink}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+    padding: 16px
+    height: 42px
+  button-secondary-hover:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.primary-ink}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+  button-danger:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.error}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+    padding: 16px
+    height: 42px
+  card:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.text}&quot;
+    rounded: &quot;{rounded.lg}&quot;
+    padding: 20px
+  card-elevated:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.text}&quot;
+    typography: &quot;{typography.body}&quot;
+    rounded: &quot;{rounded.lg}&quot;
+  card-title:
+    textColor: &quot;{colors.text}&quot;
+    typography: &quot;{typography.heading}&quot;
+  card-media:
+    backgroundColor: &quot;{colors.secondary}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+    height: 96px
+  input:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.text}&quot;
+    typography: &quot;{typography.body}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+    padding: 12px
+    height: 38px
+  badge:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.text-muted}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+    padding: 8px
+  badge-accent:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.primary-ink}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+  badge-success:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.success}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+  badge-warning:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.warning}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+  badge-danger:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.error}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+  alert-info:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.tertiary}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+    padding: 16px
+  alert-ok:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.success}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+    padding: 16px
+  alert-error:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.error}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+    padding: 16px
+  table-header:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.text-muted}&quot;
+    typography: &quot;{typography.label}&quot;
+  table-cell:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.text-muted}&quot;
+    typography: &quot;{typography.body}&quot;
+    padding: 12px
+  link:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.primary-ink}&quot;
+    typography: &quot;{typography.body}&quot;</code></pre></section>
+<h3 id="overview">Overview</h3>
+<p>Ledger is a printed stock document. Off-white paper, ink, hairline rules, small tight type, and nothing else: no radius, no shadow, no gradient, no colour on any letter. It is the register a board reads a report in, not the one a launch is announced in.</p>
+<p>The method is subtraction taken one step further than a quiet product site. A stock document has no second accent to spend, so hierarchy has to come from three cheap things: <strong>rule weight</strong> (hairline for structure, full ink for a strong division), <strong>type size and weight</strong> (small display, heavy but small), and <strong>space</strong>. Everything that reads as design in this kit is one of those three.</p>
+<p>One sentence: <em>ink on paper — hairlines, small type, no colour.</em></p>
+<h3 id="colors">Colors</h3>
+<ul><li><strong>Primary (#12120f):</strong> the action plate, and the ink generally. The primary button is black with a white label because a coloured action button would put a hue on a page that has none — and the eye would then read the button as a <em>different kind of object</em> rather than as the next instruction.</li><li><strong>Primary hover (#2e2e28):</strong> the plate under the pointer. Ink lifted toward grey: the state change is weight, not colour.</li><li><strong>Primary ink (#12120f):</strong> links, eyebrows and secondary-button labels. Links keep their ink and carry an underline — the underline is the affordance, so the kit never needs a hue to say "clickable".</li><li><strong>On-primary (#ffffff):</strong> the label on the black plate. 18.8:1.</li><li><strong>Secondary (#6b6b64):</strong> mid grey. The second chart series, progress fills and the lower half of the media plate. It is a tone of the ink, not a second brand colour.</li><li><strong>Tertiary (#2f4f7a):</strong> the stamp-pad blue, used only for informational status.</li><li><strong>Neutral (#f6f6f4):</strong> the paper stack. Slightly warm off-white, not white: white is the sheet, paper is the ground, and that one step is what makes a card look <em>placed</em>.</li><li><strong>Surface (#ffffff) / surface-2 (#f2f2ef):</strong> the sheet, and the sheet one shade down for table stripes and wells.</li><li><strong>Text (#12120f) / text-muted (#4a4a45):</strong> ink, and a step of grey between ink and the caption tone. Both are guaranteed ≥ 7:1 on every ground.</li><li><strong>Success (#1f6b47) / warning (#7a5300) / error (#a52a1f):</strong> stamp green, ochre and oxblood — each clears 4.5:1 on the 6% ink wash over surface-2, which is the worst ground this kit can produce (5.12, 5.43 and 5.64:1 respectively). Status hues are the only colours on the page besides ink and paper.</li></ul>
+<p><code>--text-dim: #5f5f58</code> and <code>--border: #dcdcd6</code> live in <code>tokens.css</code> but not in the <code>colors</code> map: the DESIGN.md component schema has no property that can reference a line colour, and a caption asserts no contrast floor of its own.</p>
+<h3 id="typography">Typography</h3>
+<p>Three faces, three jobs, and not one of them is a serif.</p>
+<ul><li><strong>Archivo (display, 500–700)</strong> — headings and the masthead. A grotesque cut with plate-like counters, which is what a printed title looks like when it is set by a machine rather than a calligrapher. It is set <em>small</em> (1.9rem) and tight (-0.02em).</li><li><strong>Inter (body, 400–600)</strong> — body copy, labels, table text. Chosen for its numeral set and for being invisible at 13–15px, which is where most of this kit's words live.</li><li><strong>JetBrains Mono (400–500)</strong> — figures, IDs, code, table heads. Monospaced, so columns of amounts align without any feature flag.</li></ul>
+<p>Display type is small on purpose. A stock document does not shout its title across a page; the title sits in the corner of the sheet at roughly twice body size and the <em>rules</em> do the framing. That is why this kit declares <code>--mast-h1: 1.9rem</code> against a library band that would otherwise give it 2.35rem.</p>
+<p>Eyebrows and table heads track out to <code>.08em</code> in caps — the only air in an otherwise tight page, and the only place the kit spends letter-space instead of rule.</p>
+<h3 id="layout">Layout</h3>
+<p>One centred measure, a 1040px column, and a grid that collapses without changing type size. The rhythm is the library's own 4px scale; the kit contributes no spacing of its own, because density is not what identifies this register — the rule weight is.</p>
+<p>What the layout does differently is <em>bracket</em> rather than pad. A block opens with a rule and a small caps head, content sits under it, and the next rule closes the section. Padding is modest (16–20px); the separation comes from the rule, which is cheaper than 40px of paper and reads as structure rather than as air.</p>
+<p>Tables are the native case: a full-ink header rule, hairline row rules, and monospaced figures. This kit expects to be read down columns.</p>
+<h3 id="elevation-depth">Elevation &amp; Depth</h3>
+<p>There is no elevation. <code>--shadow-1: none</code> is a declaration, not an omission: a sheet of paper laid on a desk does not cast a shadow you can see, and a card that floats contradicts the premise.</p>
+<p>The one exception is <code>--shadow-2: 0 1px 0 rgba(18,18,15,.08)</code> — a single pixel of ink <em>under</em> a genuinely floating surface (a menu, a modal). It has no blur, because a blur is a light source and this page has none. <code>--glow: none</code> and <code>--blur: none</code> are the same statement twice.</p>
+<p><code>--wash: none</code> removes the masthead's radial bloom. The opening of a printed document is the same paper as the rest of it.</p>
+<h3 id="shapes">Shapes</h3>
+<p>Zero. <code>--radius-sm</code>, <code>--radius-md</code>, <code>--radius-lg</code> and <code>--radius-pill</code> are all <code>0px</code>, <code>--cut</code> is <code>0px</code>, and the native checkbox and radio are squared with <code>--check-appearance: none</code> plus an ink rim and an ink fill when checked — they ignore <code>border-radius</code>, so without that the kit's only absolute rule would be visibly false on the one control everyone looks at.</p>
+<p>A corner in this kit is a guillotine cut, not a rounding. Nothing here is a bubble, a chip or a pill; a badge is a small rectangle with a hairline and a caps label, which is what a stamp looks like.</p>
+<h3 id="components">Components</h3>
+<ul><li><strong>button-primary</strong> — a black plate, zero radius, white 13px caps label. No shadow, no gradient, no hover lift: only the plate's tone moves.</li><li><strong>button-primary-hover</strong> — the same plate at #2e2e28. The state change is one step of ink.</li><li><strong>button-secondary</strong> — transparent on the paper with an ink label and an ink hairline rim, so it reads as a boxed instruction rather than a second filled button.</li><li><strong>card</strong> — white sheet, hairline, 20px padding, no shadow. <code>card-elevated</code> steps <em>down</em> to surface-2 rather than up; nesting is expressed by tone, never by elevation.</li><li><strong>input</strong> — white fill, hairline, square. Focus is a 2px ink ring, not a coloured halo.</li><li><strong>badge</strong> — a small square stamp: surface-2 fill, hairline, 12px caps in mono. Status variants change only the label's ink.</li><li><strong>table-header</strong> — caps mono at 12px in <code>--text-dim</code>, sitting on a full-ink bottom rule. The strong rule is the header, which is the whole trick: weight, not fill.</li></ul>
+<h3 id="do-s-and-don-ts">Do's and Don'ts</h3>
+<ul><li><strong>Do</strong> express hierarchy with a rule before you reach for size, and with size before you reach for weight.</li><li><strong>Do</strong> keep the display voice small. 1.9rem is the ceiling; the page is a document, not a poster.</li><li><strong>Do</strong> put figures in JetBrains Mono so columns align by themselves.</li><li><strong>Do</strong> let the strong rule be full ink. A grey "emphasis" line is a compromise nobody reads.</li><li><strong>Don't</strong> colour type. Not links, not eyebrows, not prices, not warnings-as-headlines. Ink.</li><li><strong>Don't</strong> add radius. Zero is the kit's only absolute rule and one rounded corner breaks it.</li><li><strong>Don't</strong> add a shadow, a glow, a blur or a gradient. <code>--shadow-2</code> is a 1px offset because that is the physical truth of a sheet on a sheet.</li><li><strong>Don't</strong> invent a second accent. Grey is the second voice; the status hues are the only colour.</li></ul>
+  </article>
+  <p class="spec-foot">
+    Generated from <code>DESIGN.md</code> by <code>tools/build.py</code> — edit the markdown, not
+    this page. Contract: <a href="../../docs/KIT-SPEC.html">KIT-SPEC</a>.
+  </p>
+</div>
+</body>
+</html>

@@ -1,0 +1,115 @@
+/* ============================================================================
+   Ledger — design kit tokens
+   A printed stock document: ink on paper, hairline rules, small tight type,
+   no colour, no radius, no shadow, no gradient on the page.
+   Every value carries a comment. DESIGN.md holds the normative table; README.md
+   states which half of the ledger/letterhead pair this kit keeps and why the
+   action button is black.
+   ========================================================================== */
+
+:root {
+  /* --------------------------------------------------------------- surfaces */
+  /* A flat hex, not a layer list: the whole register depends on the page being
+     one uninterrupted sheet of paper, and --bg is also the ground the contrast
+     audit resolves. A gradient here would be a sheen, a hue and a lie. */
+  --bg: #f6f6f4;                          /* the paper stack: page ground, flat */
+  --bg-2: #ffffff;                        /* MUST stay a literal hex (the audit resolves it as a ground); the sheet white */
+  --surface: #ffffff;                     /* the sheet: cards, panels, code blocks */
+  --surface-2: #f2f2ef;                   /* table stripes and wells: paper one shade down */
+  --overlay: rgba(18, 18, 15, .55);       /* the scrim — ink at 55%, never a blue-tinted black */
+
+  /* ------------------------------------------------------------------- text */
+  --text: #12120f;                        /* ink: 17.34:1 on the paper, 14.87:1 on the darkest ground (--surface-2 + 6% ink) */
+  --text-muted: #4a4a45;                  /* body copy that is not a headline: 7.1:1 at worst */
+  --text-dim: #5f5f58;                    /* captions, hints, placeholders: 5.10:1 measured on --surface-2 + 6% ink */
+  --text-invert: #ffffff;                 /* the label on the action plate: 18.8:1 on --accent */
+
+  /* ------------------------------------------------------------------ brand */
+  /* There is no brand colour. The accent IS the ink, and ink is the action:
+     a black plate with a white label. A hue here would be the only colour on a
+     page that has none, and it would read as a second voice. */
+  --accent: #12120f;                      /* the primary action plate — the ink itself */
+  --accent-hover: #2e2e28;                /* the plate under the pointer: ink lifted toward grey, 13.7:1 with white on it */
+  --accent-ink: #12120f;                  /* links and eyebrows are ink WITH an underline — the underline carries the affordance, not a hue */
+  --accent-ink-hover: #2e2e28;            /* the underline darkens with the ink; it never changes colour */
+  --accent-2: #6b6b64;                    /* mid grey: the second chart series, progress, media plates — 4.96:1 on the paper */
+  --accent-soft: rgba(18, 18, 15, .06);   /* a 6% ink wash: active nav item, inline code, secondary-button hover */
+
+  /* ----------------------------------------------------------------- status */
+  /* Four hues, all darkened to clear 4.5:1 on every ground this kit can put
+     them on — including the 6% ink wash over --surface-2 (the worst ground). */
+  --ok: #1f6b47;                          /* 5.12:1 at worst — a stamp green, not a signal green */
+  --warn: #7a5300;                        /* 5.43:1 at worst — ochre, the colour of an overdue stamp */
+  --danger: #a52a1f;                      /* 5.64:1 at worst — oxblood ink, sampled for this kit */
+  --info: #2f4f7a;                        /* 6.60:1 at worst — the blue of a stamp pad */
+
+  /* ------------------------------------------------------------------ lines */
+  --border: #dcdcd6;                      /* the default hairline: 1.27:1 against the paper — a guide, not a boundary */
+  --border-strong: #12120f;               /* a STRONG rule is full ink. That is the ledger gesture, not a thicker grey */
+  --border-w:      1px;                   /* one hairline everywhere; weight is expressed by ink, never by width */
+  --focus-ring: #12120f;                  /* keyboard focus is ink: 17.3:1 on the paper, and never a hue */
+
+  /* ------------------------------------------------------------------ shape */
+  /* Zero is the kit's one absolute rule. Native checkbox/radio ignore
+     border-radius, so they are squared with --check-* below. */
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-pill: 0px;                     /* a stamp is perforated, not a pill */
+  --cut: 0px;                             /* no chamfer: a stock document is cut square, by a guillotine */
+
+  /* ------------------------------------------------------------------- type */
+  /* Archivo is a grotesque with a plate-like cut at 600-700; Inter carries the
+     body at reading sizes; JetBrains Mono prints the figures. Nothing is set
+     in a serif — that is letterhead's half of the pair. */
+  --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --tracking-caps: .08em;                 /* eyebrows and table heads track out; the only air in a tight page */
+  --tracking-display: -.02em;             /* display type is small, so it is also tight — a printed title, not a poster */
+  --weight-display: 700;                  /* headings carry hierarchy by weight, never by colour */
+  --mast-h1: 1.9rem;                      /* the display voice is deliberately SMALL; the brief's 2rem band, at its floor */
+
+  /* ------------------------------------------------------------------ depth */
+  --shadow-1: none;                       /* a sheet is flat. A card sits on the paper, it does not hover */
+  --shadow-2: 0 1px 0 rgba(18, 18, 15, .08); /* one pixel of ink UNDER a floating sheet: an offset, not a blur */
+  --glow: none;                           /* nothing in this kit emits light */
+  --blur: none;                           /* nothing in this kit frosts */
+  --wash: none;                           /* the masthead is the paper, uninterrupted — a radial bloom over paper breaks the brief */
+
+  /* ----------------------------------------------------------------- motion */
+  --dur: .1s;                             /* a state change is a mark being made, not a transition to watch */
+  --ease: cubic-bezier(.2, .6, .2, 1);    /* fast out, settled in — no bounce, nothing overshoots */
+
+  /* --------------------------------------------------- opt-in lab capabilities */
+  /* Declared because the lab's fallbacks are smooth two-stop gradients, and a
+     gradient anywhere on this page would falsify its own one-line premise. */
+  --fill-bg: var(--accent);               /* progress + avatar: a solid ink block, not an ink→grey ramp */
+  --media-bg: linear-gradient(180deg, #12120f 0 55%, #6b6b64 55% 100%); /* a grey plate with a HARD stop — no fade */
+  --media-op: 1;                          /* opaque: a printed plate does not show what is behind it */
+  --check-appearance: none;               /* square the native controls (they ignore border-radius) */
+  --check-bg: #ffffff;                    /* an empty box is a white box with an ink rim */
+  --check-border: 1px solid #12120f;      /* the rim is ink: the only 1px the checkbox is allowed */
+  --check-checked: #12120f;               /* checked is a filled ink box — no tick, no glyph, no colour */
+  --check-radius: 0px;                    /* its own hook: badges are square too, but the control must not follow a pill */
+
+  /* ------------------------------------------------ signature: exactly two rules */
+  /* Both motifs are the same device the kit is built from — a rule — and both are
+     structural. No artwork, no sheen, no colour: if one of them needed a hue it
+     would not belong in this register. */
+  --ledger-rules:
+    repeating-linear-gradient(180deg,
+      rgba(18, 18, 15, 0) 0 12px,           /* 12px of paper first, so no hairline is clipped by the tile's own edge */
+      rgba(18, 18, 15, .13) 12px 13px,      /* the ruling: one hairline of ink at 13% — present, never a tint */
+      rgba(18, 18, 15, 0) 13px 24px),       /* then 11px of bare paper: 24px row pitch, the pitch of a ledger leaf */
+    linear-gradient(#f6f6f4, #f6f6f4);      /* the leaf the rulings are printed on: flat paper, two equal stops */
+
+  --ledger-total-rule:
+    linear-gradient(180deg,
+      transparent 0 calc(50% - 4px),
+      #12120f calc(50% - 4px) calc(50% - 3px),      /* the rule: 1px of ink */
+      transparent calc(50% - 3px) calc(50% + 1px),  /* the air: 4px of paper */
+      #12120f calc(50% + 1px) calc(50% + 4px),      /* the total: 3px of ink — the one place ink runs heavy */
+      transparent calc(50% + 4px)),
+    linear-gradient(#f6f6f4, #f6f6f4);      /* paper, so the mark reads on the tile's own inset tone */
+}
