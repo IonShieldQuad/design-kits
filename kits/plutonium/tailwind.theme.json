@@ -1,0 +1,90 @@
+{
+  "theme": {
+    "extend": {
+      "colors": {
+        "primary": "#ff7a18",
+        "primary-hover": "#ff9440",
+        "primary-ink": "#16070c",
+        "primary-text": "#ffa24f",
+        "secondary": "#3e8bff",
+        "tertiary": "#2b1108",
+        "neutral": "#070608",
+        "surface": "#0b090c",
+        "surface-2": "#100d11",
+        "text": "#f4ede6",
+        "text-muted": "#c3b9b2",
+        "text-dim": "#a99e9a",
+        "success": "#55d6a0",
+        "warning": "#ffd24a",
+        "error": "#ff5c7a",
+        "info": "#6fb0ff"
+      },
+      "fontFamily": {
+        "display": [
+          "Chakra Petch"
+        ],
+        "heading": [
+          "Chakra Petch"
+        ],
+        "body": [
+          "Chakra Petch"
+        ],
+        "label": [
+          "JetBrains Mono"
+        ],
+        "mono": [
+          "JetBrains Mono"
+        ]
+      },
+      "fontSize": {
+        "display": [
+          "2.9rem",
+          {
+            "letterSpacing": "0.004em",
+            "fontWeight": "700"
+          }
+        ],
+        "heading": [
+          "1.3rem",
+          {
+            "letterSpacing": "0.004em",
+            "fontWeight": "600"
+          }
+        ],
+        "body": [
+          "0.95rem",
+          {
+            "fontWeight": "400"
+          }
+        ],
+        "label": [
+          "0.75rem",
+          {
+            "letterSpacing": "0.14em",
+            "fontWeight": "600"
+          }
+        ],
+        "mono": [
+          "0.8rem",
+          {
+            "fontWeight": "400"
+          }
+        ]
+      },
+      "borderRadius": {
+        "none": "0px",
+        "sm": "0px",
+        "md": "0px",
+        "lg": "0px",
+        "pill": "2px"
+      },
+      "spacing": {
+        "xs": "4px",
+        "sm": "8px",
+        "md": "16px",
+        "lg": "24px",
+        "xl": "40px"
+      }
+    }
+  }
+}

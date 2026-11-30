@@ -1,7 +1,7 @@
 {
   "generated_by": "tools/build.py",
   "contract_version": 1,
-  "kit_count": 45,
+  "kit_count": 46,
   "required_tokens": [
     "--bg",
     "--bg-2",
@@ -2747,11 +2747,74 @@
       "warnings": []
     },
     {
+      "slug": "plutonium",
+      "name": "Plutonium",
+      "tagline": "Decay heat and Cherenkov light — molten orange seams on black steel, a cold blue haze behind",
+      "description": "A new place in the Li//OS family — molten orange seams and Cherenkov-blue haze on black steel, 18px chamfers, one hot edge per plate, no glass.",
+      "index": "42",
+      "order": 232,
+      "mode": "dark",
+      "tags": [
+        "dark",
+        "future",
+        "technical",
+        "bold",
+        "precise",
+        "dashboard",
+        "tool"
+      ],
+      "facets": {
+        "tone": [
+          "dark"
+        ],
+        "era": [
+          "future"
+        ],
+        "mood": [
+          "technical",
+          "bold",
+          "precise"
+        ],
+        "use": [
+          "dashboard",
+          "tool"
+        ]
+      },
+      "fonts": "Chakra Petch · JetBrains Mono",
+      "source": "original — a new place in the user's Li//OS family, written in the family's grammar (1px frame, opaque face, 9% sheen, 157° fall, one chamfer, one accent edge); construction baseline is this library's azure-technologies, restraint pole is viridian-fields",
+      "colors": {
+        "primary": "#FF7A18",
+        "primary-hover": "#FF9440",
+        "primary-ink": "#16070C",
+        "primary-text": "#FFA24F",
+        "secondary": "#3E8BFF",
+        "tertiary": "#2B1108",
+        "neutral": "#070608",
+        "surface": "#0B090C",
+        "surface-2": "#100D11",
+        "text": "#F4EDE6",
+        "text-muted": "#C3B9B2",
+        "text-dim": "#A99E9A",
+        "success": "#55D6A0",
+        "warning": "#FFD24A",
+        "error": "#FF5C7A",
+        "info": "#6FB0FF"
+      },
+      "files": {
+        "design": "kits/plutonium/DESIGN.md",
+        "design_html": "kits/plutonium/DESIGN.html",
+        "tokens": "kits/plutonium/tokens.css",
+        "lab": "kits/plutonium/index.html",
+        "readme": "kits/plutonium/README.md"
+      },
+      "warnings": []
+    },
+    {
       "slug": "ledger",
       "name": "Ledger",
       "tagline": "Ink on paper — hairlines, small type, no colour",
       "description": "A printed stock document — ink on paper, hairline rules, small tight type, zero radius, and no colour on the page.",
-      "index": "42",
+      "index": "43",
       "order": 235,
       "mode": "light",
       "tags": [
@@ -2807,7 +2870,7 @@
       "name": "Standard",
       "tagline": "The default product look, done carefully",
       "description": "The default product look, done carefully — gray-50 ground, white cards, one hairline, 6-12px radii, one blue, and two almost-invisible shadows.",
-      "index": "43",
+      "index": "44",
       "order": 240,
       "mode": "light",
       "tags": [
@@ -2870,7 +2933,7 @@
       "name": "Keynote",
       "tagline": "A black stage with small white type",
       "description": "A launch-event stage — near-black falloff ground, small white type, generous margins, one thin amber rule, and a white action button with a near-black label. No glow, no blur, no chamfer, no texture.",
-      "index": "44",
+      "index": "45",
       "order": 245,
       "mode": "dark",
       "tags": [
@@ -2937,7 +3000,7 @@
       "name": "Letterhead",
       "tagline": "Bone paper, serif display, one oxblood accent",
       "description": "Bone paper, a serif display voice at 600, hairline rules and one oxblood — the kit for proposals, reports and anything a firm signs.",
-      "index": "45",
+      "index": "46",
       "order": 250,
       "mode": "light",
       "tags": [

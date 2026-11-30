@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plutonium — design spec</title>
+<meta name="description" content="Normative design tokens and rationale for the Plutonium kit.">
+<link rel="icon" href="../../templates/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../templates/gallery.css">
+<style>
+  .spec-wrap { max-width: 78ch; margin: 0 auto; padding: 2rem 1.25rem 5rem; }
+  .spec-top { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap;
+              font-family: var(--font-mono, ui-monospace, monospace); font-size: .74rem; }
+  .spec-top a { color: var(--muted, #98a2b3); text-decoration: none; }
+  .spec-top a:hover { color: var(--fg, #e9edf5); }
+  .spec-h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 1.1rem 0 .35rem; letter-spacing: -.01em; }
+  .spec-sub { color: var(--muted, #98a2b3); margin: 0 0 2rem; }
+  .spec-body h2 { margin: 2.4rem 0 .7rem; font-size: 1.18rem; }
+  .spec-body h3 { margin: 1.8rem 0 .5rem; font-size: 1.02rem; }
+  .spec-body p, .spec-body li { line-height: 1.65; }
+  .spec-body code { font-family: var(--font-mono, ui-monospace, monospace); font-size: .86em;
+                    background: rgba(127,127,127,.16); padding: .1em .35em; border-radius: 4px; }
+  .spec-body pre { background: rgba(127,127,127,.12); padding: .9rem 1rem; border-radius: 8px;
+                   overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .spec-body pre code { background: none; padding: 0; font-size: .84em; }
+  .spec-body table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .9rem; }
+  .spec-body th, .spec-body td { text-align: left; padding: .45rem .6rem;
+                                 border-bottom: 1px solid rgba(127,127,127,.28); vertical-align: top; }
+  .spec-body th { font-weight: 600; }
+  .spec-fm { margin: 0 0 2rem; }
+  .spec-note { color: var(--muted, #98a2b3); font-size: .88rem; }
+  .spec-foot { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid rgba(127,127,127,.28);
+               color: var(--muted, #98a2b3); font-size: .82rem; }
+</style>
+</head>
+<body>
+<div class="spec-wrap">
+  <nav class="spec-top">
+    <a href="../../index.html">← all themes</a>
+    <span>·</span>
+    <a href="index.html">live lab</a>
+    <span>·</span>
+    <a href="tokens.css">tokens.css</a>
+    <span>·</span>
+    <a href="DESIGN.md">raw markdown</a>
+  </nav>
+  <h1 class="spec-h1">Plutonium</h1>
+  <p class="spec-sub">Decay heat and Cherenkov light — molten orange seams on black steel, a cold blue haze behind</p>
+  <article class="spec-body">
+<section class="spec-fm"><h2>Front matter &mdash; the normative values</h2><p class="spec-note">This block is the machine-readable half of the spec: another agent can read these token names and values directly.</p><pre><code>version: alpha
+name: Plutonium
+description: A new place in the Li//OS family — molten orange seams and Cherenkov-blue haze on black steel, 18px chamfers, one hot edge per plate, no glass.
+colors:
+  primary: &quot;#FF7A18&quot;
+  primary-hover: &quot;#FF9440&quot;
+  primary-ink: &quot;#16070C&quot;
+  primary-text: &quot;#FFA24F&quot;
+  secondary: &quot;#3E8BFF&quot;
+  tertiary: &quot;#2B1108&quot;
+  neutral: &quot;#070608&quot;
+  surface: &quot;#0B090C&quot;
+  surface-2: &quot;#100D11&quot;
+  text: &quot;#F4EDE6&quot;
+  text-muted: &quot;#C3B9B2&quot;
+  text-dim: &quot;#A99E9A&quot;
+  success: &quot;#55D6A0&quot;
+  warning: &quot;#FFD24A&quot;
+  error: &quot;#FF5C7A&quot;
+  info: &quot;#6FB0FF&quot;
+typography:
+  display:
+    fontFamily: Chakra Petch
+    fontSize: 2.9rem
+    fontWeight: 700
+    lineHeight: 1.08
+    letterSpacing: &quot;0.004em&quot;
+  heading:
+    fontFamily: Chakra Petch
+    fontSize: 1.3rem
+    fontWeight: 600
+    lineHeight: 1.2
+    letterSpacing: &quot;0.004em&quot;
+  body:
+    fontFamily: Chakra Petch
+    fontSize: 0.95rem
+    fontWeight: 400
+    lineHeight: 1.55
+  label:
+    fontFamily: JetBrains Mono
+    fontSize: 0.75rem
+    fontWeight: 600
+    lineHeight: 1
+    letterSpacing: &quot;0.14em&quot;
+  mono:
+    fontFamily: JetBrains Mono
+    fontSize: 0.8rem
+    fontWeight: 400
+    lineHeight: 1.6
+rounded:
+  none: 0px
+  sm: 0px
+  md: 0px
+  lg: 0px
+  pill: 2px
+spacing:
+  xs: 4px
+  sm: 8px
+  md: 16px
+  lg: 24px
+  xl: 40px
+components:
+  button-primary:
+    backgroundColor: &quot;{colors.primary}&quot;
+    textColor: &quot;{colors.primary-ink}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: 16px
+  button-primary-hover:
+    backgroundColor: &quot;{colors.primary-hover}&quot;
+    textColor: &quot;{colors.primary-ink}&quot;
+    rounded: &quot;{rounded.md}&quot;
+  button-secondary:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.primary-text}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: 16px
+  button-secondary-hover:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.primary-text}&quot;
+    rounded: &quot;{rounded.md}&quot;
+  button-danger:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.error}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: 16px
+  card:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.text}&quot;
+    rounded: &quot;{rounded.lg}&quot;
+    padding: 18px
+  card-elevated:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.text}&quot;
+    typography: &quot;{typography.body}&quot;
+    rounded: &quot;{rounded.md}&quot;
+  card-title:
+    textColor: &quot;{colors.text}&quot;
+    typography: &quot;{typography.heading}&quot;
+  card-body:
+    textColor: &quot;{colors.text-muted}&quot;
+    typography: &quot;{typography.body}&quot;
+  card-media:
+    backgroundColor: &quot;{colors.secondary}&quot;
+    rounded: &quot;{rounded.md}&quot;
+  input:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.text}&quot;
+    typography: &quot;{typography.body}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: 10px
+  badge:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.text-muted}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+    padding: 4px
+  badge-accent:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.primary-text}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+  badge-success:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.success}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+  badge-warning:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.warning}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+  badge-danger:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.error}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.pill}&quot;
+  alert-info:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.info}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: 12px
+  alert-error:
+    backgroundColor: &quot;{colors.surface-2}&quot;
+    textColor: &quot;{colors.error}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: 12px
+  nav:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.text-muted}&quot;
+    rounded: &quot;{rounded.md}&quot;
+    padding: 8px
+  nav-item-active:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.primary-text}&quot;
+    typography: &quot;{typography.label}&quot;
+    rounded: &quot;{rounded.sm}&quot;
+  table-header:
+    backgroundColor: &quot;{colors.surface}&quot;
+    textColor: &quot;{colors.text-dim}&quot;
+    typography: &quot;{typography.label}&quot;
+  link:
+    backgroundColor: &quot;{colors.neutral}&quot;
+    textColor: &quot;{colors.primary-text}&quot;</code></pre></section>
+<h3 id="overview">Overview</h3>
+<p>Plutonium is a new place in the Li//OS family — not a port of an existing one. It is one object seen twice: a hot body in containment, and the blue light it throws into the water around it. The frame is black steel; the seams glow orange; the room behind the plate is Cherenkov blue.</p>
+<p>The whole kit is one rule about where each hue is allowed to live, and the rule is what keeps it from being generic sci-fi:</p>
+<ul><li><strong>Heat is inside the frame.</strong> Orange is edges, the one filled control, the identity line under every card. It is never a field, never a large fill, never a background.</li><li><strong>Radiation is outside it.</strong> Blue is the ground's far field, the ring in the water, the media cone, gradient stops and the info state. It is never an action and never a label on a plate.</li><li><strong>Black is the containment.</strong> 60–75% of every frame, and the card face is deliberately almost neutral (<code>#0B090C</code>): a tinted face would leave the orange nothing to be.</li></ul>
+<p>The construction is the family's own, unchanged: 1px frame, opaque face, a 9% sheen band with a 1px specular lip, a 9% bottom occlusion, a 157° face fall, one accent edge per plate, no glass. Depth is occlusion, not elevation; the chamfer is the only corner treatment; the type is the OS.</p>
+<h3 id="colors">Colors</h3>
+<ul><li><strong>Primary (#FF7A18)</strong> — the molten seam. The only filled control in the kit, the identity edge under every card (as a gradient, hot in the middle and cooling at both ends), and <code>--border-strong</code> at 60%. It is a mid-luminance fill (L≈0.33), so its label is dark ink, <code>#16070C</code>, at 7.5:1.</li><li><strong>Primary-hover (#FF9440)</strong> — one step lighter; the label stays dark.</li><li><strong>Primary-text (#FFA24F)</strong> — <code>--accent-ink</code>: heat as text. The eyebrow, links, active nav, secondary-button labels and badge labels. The fill itself clears 7.5:1 on a flat face, but it is a <em>fill</em>; a colour that works as a button fill does not automatically work on 12px type, and this is the solved value (9.8:1 on the measured card face, 8.4:1 on its own <code>--accent-soft</code> tint composited over the face).</li><li><strong>Secondary (#3E8BFF)</strong> — Cherenkov. The ground's far field, the media cone, chart series and the info state. Never a second call to action.</li><li><strong>Tertiary (#2B1108)</strong> — the warm ember field in the ground. A light source value, not a UI fill.</li><li><strong>Neutral (#070608)</strong> — the page floor, ramping to a colder <code>#050409</code> at the bottom edge.</li><li><strong>Surface (#0B090C) / surface-2 (#100D11)</strong> — the card face and the nested tier. The card is the face plus the material's seven translucent layers; the nested tier is the panel plus a 6% sheen and a 3.5% tint.</li><li><strong>Text (#F4EDE6) / text-muted (#C3B9B2) / text-dim (#A99E9A)</strong> — a warm ink ramp, because the page is lit by a fire and read in a cold room. Graded against the composited pane, not against a solid; the table is in <code>README.md</code>.</li><li><strong>Success / warning / error / info</strong> — mint <code>#55D6A0</code>, yellow <code>#FFD24A</code>, rose <code>#FF5C7A</code>, Cherenkov <code>#6FB0FF</code>. The pair that needs the argument is warning against the orange accent: both are warm, so warning is kept <em>yellow</em> and clearly lighter (L .68 against .33, a 34° hue gap) and error is the only rose in the kit, 350°.</li></ul>
+<p>Three values are in <code>tokens.css</code> and absent from the map above because the component schema has no property for them: <code>--border: rgba(255,255,255,.13)</code> (the frame hairline — white, never orange, or a page of frames reads as a wireframe), <code>--accent-soft: rgba(255,122,24,.14)</code> (nav selection, badges, secondary hover) and <code>--overlay: rgba(4,3,6,.74)</code>.</p>
+<h3 id="typography">Typography</h3>
+<p>The family ships exactly two faces and shares them across all seven places, deliberately: these are places inside one operating system, and the type <em>is</em> the OS. A separate face here would buy a difference the palette already pays for and would break the one thing that makes the set a set.</p>
+<ul><li><strong>Chakra Petch</strong> — display and body. Squared, technical, slightly condensed. It holds a 2.9rem heading and a 0.95rem paragraph without either reading as borrowed. Tracking is <code>.004em</code>: the face is drawn tight, and positive tracking opens it, where a neutral grotesque would need negative.</li><li><strong>JetBrains Mono</strong> — every label, badge, table header, code block and eyebrow, uppercase at <code>.14em</code>. If a string is a fact rather than a sentence, it is mono.</li></ul>
+<p>Display weight is 700, headings 600, body 400. The 12px label floor is asserted by the harness.</p>
+<h3 id="layout">Layout</h3>
+<p>A single column at <code>min(1040px, 100% - 2.5rem)</code>; cards in an auto-fit grid at a 230px minimum, collapsing to one column below ~640px. Section padding is 2.25rem with 0.65–1rem internal gaps: the page reads as plated modules bolted to a board, not as a document.</p>
+<p>The ground is <em>large-celled</em> on purpose — a 120px ruling and a 4px machined grain, with the two light fields at 55–84% of the frame. The components carry the motif; the ground carries the room. Equal weight between the two makes the whole page one busy field, and every card then reads as texture inside texture.</p>
+<p>Every scene size is a percentage, never a pixel: the gallery renders <code>--bg</code> into a ~118px tile and a px-anchored field shows it the top edge of the page instead of the scene.</p>
+<h3 id="elevation-depth">Elevation &amp; Depth</h3>
+<p>There is no elevation model, only a light model, and it is the layer order inside <code>--plutonium-pane</code>:</p>
+<pre><code>sheen &gt; occlusion &gt; heat wash &gt; cold bloom &gt; molten edge &gt; tint &gt; face fall &gt; face</code></pre>
+<p>Why that order:</p>
+<ul><li><strong>Sheen above everything.</strong> It is light arriving on the plate; nothing on the plate tints it.</li><li><strong>Occlusion above the wash.</strong> The bottom 9% goes out of the light, so the heat rising from the molten edge must dim there — a full-strength wash under the occlusion reads as a rendering fault.</li><li><strong>The molten edge above the face, below the occlusion.</strong> 1px of orange at the bottom, hot in the middle and cooling at both ends. It is the one place a plate is allowed to be brighter than its frame.</li><li><strong>The tint above the fall.</strong> The fall is the face's own shading; the 3% orange tint is the place's colour sitting <em>on</em> that face, so it takes the shading rather than replacing it.</li></ul>
+<p><code>--shadow-1</code> and <code>--shadow-2</code> are the family's drop-shadows as <code>box-shadow</code>, but a clipped plate drops its shadow along the silhouette, so on cards they are effectively absent — the documented cost of the chamfer. The frame ring is what replaces them. <code>--glow</code> exists exactly once: <code>0 0 14px rgba(255,122,24,.38)</code> on the primary action, which is heat escaping a filled control. <code>--blur: none</code> and every surface is opaque; glass is forbidden in this family.</p>
+<h3 id="shapes">Shapes</h3>
+<p><strong>Nothing is round.</strong> Radii are 0 across the scale, <code>--radius-pill</code> is 2px (not 0, so a badge's fill does not clip its own glyphs), <code>--check-radius</code> is 2px, and <code>--check-appearance: none</code> squares the native checkbox, which otherwise ignores <code>border-radius</code> and renders as the only circle on the page.</p>
+<p>One chamfer everywhere, one step heavier than the family's 16px because this place is a heavier object:</p>
+<pre><code>--cut: 18px;
+--clip: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)),
+                calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut));</code></pre>
+<p>The small-control tier takes <code>--cut-sm: 7px</code>, so a 27px badge keeps the family geometry without its label riding the diagonal.</p>
+<p>Two consequences, documented rather than worked around: the border is cut along the diagonal (the generated <code>--frame-ring</code> paints the frame instead), and <code>outline</code> is cut too, so <code>--focus-inset: 2px</code> paints the keyboard ring inside the silhouette.</p>
+<h3 id="components">Components</h3>
+<ul><li><strong>button-primary</strong> — the only filled control. <code>#FF7A18</code> plate, <code>#16070C</code> label, 600 mono at <code>.14em</code>, the 18px chamfer, and the kit's one 14px glow. One per screen.</li><li><strong>button-primary-hover</strong> — <code>#FF9440</code>; the label stays dark ink (7.5:1 → 9.1:1).</li><li><strong>button-secondary</strong> — no fill of its own, <code>--accent-ink</code> label, rim at 45% of the accent; hover takes <code>--accent-soft</code>.</li><li><strong>card</strong> — the plate: opaque <code>#0B090C</code>, 6% sheen, 9% occlusion, the heat wash rising from the bottom edge, the cold bloom in the top-right corner, and the molten identity edge. The 1px frame is the ring, not a border.</li><li><strong>card-elevated</strong> — <code>--surface-2</code>: no molten edge, no wash, 6% sheen and a 3.5% tint. On a 2.5rem control the card's material is a stripe, not material.</li><li><strong>card-media</strong> — the Cherenkov cone (<code>--plutonium-cherenkov</code>), the theme's second hue in the one place a plate is allowed to be a picture.</li><li><strong>input</strong> — <code>--surface-2</code> fill, 1px <code>--border</code>, chamfered, <code>--input-inset</code> recess; focus is the accent border plus the inset ring.</li><li><strong>badge</strong> — mono, uppercase, 2px radius, <code>--clip-sm</code>. <code>badge-accent</code> is <code>--accent-ink</code> on <code>--accent-soft</code>.</li><li><strong>nav</strong> — the pane material, so the bar is the same plate as the cards; the current item is <code>--accent-soft</code> with <code>--accent-ink</code>.</li></ul>
+<h3 id="do-s-and-don-ts">Do's and Don'ts</h3>
+<ul><li><strong>Do</strong> keep heat inside the frame and radiation outside it. That split is the kit; swapping it turns a place into a palette.</li><li><strong>Do</strong> keep the frame at 1px and white at 13%. A page of orange frames is a wireframe; one hot edge per plate is a hot object.</li><li><strong>Do</strong> keep the card face near-neutral. A 5%+ orange tint over the whole face is a card that has abandoned the theme's premise — the accent has nothing left to be.</li><li><strong>Do</strong> use <code>--accent-ink</code>, never <code>--accent</code>, for text. The fill is a fill.</li><li><strong>Don't</strong> add a second filled button or make the Cherenkov blue actionable. Blue is the room.</li><li><strong>Don't</strong> raise the machined grain above 2%. On a near-black ground a 3–5% white stripe is banding, not texture; the pitch is fine (4px) for that reason.</li><li><strong>Don't</strong> widen the glow. It is heat escaping one control; a halo on every plate makes it a neon kit, and the family already has one of those.</li></ul>
+  </article>
+  <p class="spec-foot">
+    Generated from <code>DESIGN.md</code> by <code>tools/build.py</code> — edit the markdown, not
+    this page. Contract: <a href="../../docs/KIT-SPEC.html">KIT-SPEC</a>.
+  </p>
+</div>
+</body>
+</html>

@@ -1,0 +1,294 @@
+/* ============================================================================
+   design-kits · plutonium                                            contract v1
+   ----------------------------------------------------------------------------
+   DECAY HEAT MEETS CHERENKOV LIGHT — A BLACK STEEL PLATE WITH A MOLTEN EDGE
+   AND A COLD BLUE HAZE BEHIND IT.
+
+   A new place in the Li//OS family, not a port: everything below is written in
+   the family's own grammar (1px frame, opaque face, 9% sheen band, 9% bottom
+   occlusion, 157° face fall, one accent edge per plate, no glass) and the
+   grammar is the only thing shared with its six siblings. The palette is
+   original and it is built on ONE tension, stated once so the rest of the file
+   can be read as that tension being paid for:
+
+     ORANGE  #FF7A18  is HEAT. It is emitted, it is the action, and it is
+                      always a thin line or a filled control — never a field.
+                      A hot body in a thin atmosphere glows at its seams.
+     BLUE    #3E8BFF  is RADIATION. It is never an action and never a label
+                      colour on a plate. It is the light around the object:
+                      the ground's far field, the media cone, the second
+                      gradient stop, the info state.
+     BLACK   #070608  is the containment. 60–75% of every frame, and the card
+                      face is nearly neutral — a tinted face would make the
+                      orange have nothing left to be.
+
+   WHY THAT SPLIT AND NOT "ORANGE + BLUE ACCENTS". Two saturated hues of equal
+   weight read as a rainbow, and this place is one object. The rule that keeps
+   it a place: heat is *inside* the frame (edges, fills, the identity line) and
+   radiation is *outside* it (ground fields, media, one 1px ring). Swapping them
+   is the one edit that makes this kit read as generic sci-fi.
+
+   PROVENANCE — original. Built against the family brief in
+   prototypes/v9-lilythium and the ported siblings in this library
+   (azure-technologies is the construction baseline, mainframe-access the
+   emissive-on-black exception, viridian-fields the restraint pole). No values
+   copied from a rendered page; the measured tables are in README.md.
+
+   THE GROUND IS A SCENE, NOT A COLOUR. A warm ember field low-left, a cold
+   Cherenkov field high-right, one thin ring in the water, a vignette above the
+   texture rather than under it, the 120px technical ruling, and the ramp to a
+   colder floor. Every size is a percentage: the gallery renders --bg into a
+   ~118px tile and a px-anchored field shows it the top edge only.
+   ========================================================================== */
+:root{
+  /* ------------------------------------------------------------- surfaces *
+     Layer order is the light model and is NOT negotiable:
+     sheen > occlusion > heat wash > cold bloom > molten edge > tint > fall > face.
+     A wash placed under the tint is invisible; the identity edge sits above the
+     face and below the occlusion, because the occlusion is what a plate goes
+     out of. */
+  --plutonium-face:    #0B090C;   /* the card's own near-neutral black — NOT tinted */
+  --plutonium-panel:   #100D11;   /* one step up: inputs, badges, alerts, code */
+  --plutonium-ground:  #070608;   /* the floor of the scene */
+  --plutonium-hot:     #2B1108;   /* the ember field — a light source, not a fill */
+  --plutonium-cold:    #0A1C3C;   /* the Cherenkov field — also a light source */
+
+  --plutonium-field:
+    /* 1. the two lights, first because they paint on top. The ember is a POOL
+          in the corner, not a wash: at .17 over a 70%-wide field it vanished
+          completely in the 118px gallery tile, which is the one place most
+          people will ever judge the ground. */
+    radial-gradient(58% 46% at 12% 100%, rgba(255,122,24,.30) 0%, rgba(255,122,24,0) 62%),
+    radial-gradient(70% 46% at 30% 104%, rgba(255,122,24,.10) 0%, rgba(255,122,24,0) 58%),
+    radial-gradient(84% 58% at 84% 12%, rgba(62,139,255,.20) 0%, rgba(62,139,255,0) 66%),
+    radial-gradient(70% 46% at 86% 8%,  rgba(10,28,60,.90)  0%, rgba(10,28,60,0)  70%),
+    /* 2. the ring in the water — one 1px ellipse, nothing else in the kit arcs */
+    radial-gradient(40% 32% at 82% 20%, transparent 0 62%,
+                                           rgba(62,139,255,.26) 63%,
+                                           rgba(62,139,255,.26) 64%,
+                                           transparent 66%),
+    /* 3. the vignette sits ABOVE the ruling, or the ruling keeps its value into
+          the corners and the ground reads as wallpaper */
+    radial-gradient(120% 100% at 50% 42%, transparent 0 52%, rgba(0,0,0,.62) 100%),
+    /* 4. the desk's 120px technical ruling — large-celled on purpose */
+    repeating-linear-gradient(90deg, rgba(255,255,255,.026) 0 1px, transparent 1px 120px),
+    repeating-linear-gradient(0deg,  rgba(255,255,255,.022) 0 1px, transparent 1px 120px),
+    /* 5. machined grain: 1px rows at a 4px pitch. Fine pitch, not banding */
+    repeating-linear-gradient(0deg, rgba(255,255,255,.020) 0 1px, transparent 1px 4px),
+    /* 6. the ramp */
+    linear-gradient(180deg, var(--plutonium-ground) 0%, #050409 100%);
+  --bg:            var(--plutonium-field);
+  --bg-2:          #0C0A10;   /* masthead stop / solid stand-in */
+  --overlay:       rgba(4, 3, 6, .74);
+
+  /* THE CARD — a plate, not a fill. The molten identity edge is a GRADIENT,
+     not a solid: a weld seam is hot in its middle and cooling at both ends, and
+     a uniform orange rule is what turns this into a coloured border. */
+  --plutonium-pane:
+    linear-gradient(180deg, rgba(255,255,255,.26) 0 1px,
+                            rgba(255,255,255,.14) 1px,
+                            rgba(255,255,255,.045) 34%,
+                            rgba(255,255,255,0) 100%) 0 0/100% 9% no-repeat,
+    /* THE MOLTEN SEAM SITS ABOVE THE OCCLUSION. It is the hottest thing on the
+       plate; the first pass put it under the 9% occlusion band, which dimmed it
+       by half and the edge stopped reading at all. */
+    linear-gradient(90deg, transparent 0%,
+                            rgba(255,122,24,.42) 7%,
+                            rgba(255,201,138,1) 45%,
+                            rgba(255,122,24,.92) 58%,
+                            rgba(255,122,24,.42) 93%,
+                            transparent 98%) 0 100%/100% 1px no-repeat,
+    linear-gradient(0deg,   rgba(0,0,0,.46) 0,
+                            rgba(0,0,0,.14) 38%,
+                            rgba(0,0,0,0) 100%) 0 100%/100% 9% no-repeat,
+    /* the heat is a FLOOR, not a face tint: a tight pool at the bottom edge.
+       A 120%-wide wash covered the whole plate and read as a brown card. */
+    radial-gradient(92% 52% at 50% 108%, rgba(255,122,24,.14) 0%, rgba(255,122,24,0) 64%),
+    radial-gradient(64% 64% at 94% -10%,  rgba(62,139,255,.09)  0%, rgba(62,139,255,0)  72%),
+    linear-gradient(rgba(255,122,24,.025), rgba(255,122,24,.025)),
+    linear-gradient(157deg, rgba(255,255,255,.11) 0%,
+                            rgba(255,255,255,0) 44%,
+                            rgba(0,0,0,.22) 78%,
+                            rgba(0,0,0,.50) 100%),
+    var(--plutonium-face);
+  --surface:       var(--plutonium-pane);
+
+  /* THE NESTED TIER — inputs, badges, alerts, code blocks, card-elevated. It
+     drops the molten edge and the heat wash: a weld seam on a 2.5rem control is
+     a stripe, not material. Shallow sheen, half the tint, the panel step. */
+  --surface-2:
+    linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,0) 60%),
+    linear-gradient(rgba(255,122,24,.035), rgba(255,122,24,.035)),
+    var(--plutonium-panel);
+
+  /* ----------------------------------------------------------------- text *
+     Warm off-white, not the family's cool ink: the page is lit by a fire and
+     read in a cold room, so the ink takes the fire's side. Graded against the
+     card's MEASURED face — median luminance 13/255 on the rendered 336x280
+     card, i.e. a #0D0D0D proxy — not against the declared face alone. The 9%
+     sheen band is a light source, not an ink ground; only --text is ever placed
+     in it (see README, "Contrast"). */
+  --text:          #F4EDE6;   /* 16.8:1 on the measured face · 17.1:1 flat */
+  --text-muted:    #C3B9B2;   /* 10.1:1 on the measured face · 10.3:1 flat */
+  --text-dim:      #A99E9A;   /*  7.5:1 on the measured face ·  7.6:1 flat */
+  --text-invert:   #16070C;   /*  7.5:1 on --accent — dark ink on a hot fill */
+
+  /* ---------------------------------------------------------------- brand *
+     ONE action, ONE counterpoint. Heat fills; radiation never does. */
+  --accent:        #FF7A18;   /* the molten seam, the only filled control */
+  --accent-hover:  #FF9440;   /* the fill LIGHTENS on hover; the ink stays dark */
+  --accent-ink:    #FFA24F;   /* heat AS TEXT — the eyebrow, links, active nav.
+                                 The fill itself is 7.6:1 on a flat face but it
+                                 is a fill; this is the solved text value. */
+  --accent-ink-hover: #FFB471;
+  --accent-2:      #3E8BFF;   /* Cherenkov. Gradients, media, charts, info.
+                                 Never a label, never a second call to action. */
+  --accent-soft:   rgba(255, 122, 24, .14);
+
+  /* --------------------------------------------------------------- status *
+     The pair to watch is --warn against the orange accent: both are warm, so
+     --warn is kept YELLOW and clearly lighter (L .68 vs .33; 34° hue gap) and
+     --danger is the only rose in the kit. A state chip must never be mistaken
+     for the action, and an action must never be read as a warning. */
+  --ok:            #55D6A0;   /* 10.9:1 on the face */
+  --warn:          #FFD24A;   /* 13.8:1 — yellow, not amber */
+  --danger:        #FF5C7A;   /*  6.7:1 — rose, 350°, the one cool-warm alarm */
+  --info:          #6FB0FF;   /*  8.8:1 — the Cherenkov blue lifted to text */
+
+  /* ---------------------------------------------------------------- lines *
+     1px is not negotiable in this family. The frame is white at 13%; the
+     emphasised line is the molten accent at 60%. The frame is deliberately
+     NOT orange: a page of orange frames is a wireframe; a page of white
+     hairlines with one hot edge per plate is a hot object. */
+  --border:        rgba(255, 255, 255, .13);
+  --border-strong: rgba(255, 122, 24, .60);
+  --border-w:      1px;
+  --focus-ring:    #FFA24F;
+
+  /* ---------------------------------------------------------------- shape *
+     The family's chamfer, one step larger than azure's 16px: this place is a
+     heavier object (18px on plates, 7px on the small-control tier so a badge's
+     label never rides the diagonal). Radii are 0; --radius-pill is 2px so a
+     badge's fill does not clip its own glyphs. */
+  --radius-sm:     0px;
+  --radius-md:     0px;
+  --radius-lg:     0px;
+  --radius-pill:   2px;
+  --cut:           18px;
+  --clip:          polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut));
+  --cut-sm:        7px;
+  --clip-sm:       polygon(var(--cut-sm) 0, 100% 0, 100% calc(100% - var(--cut-sm)), calc(100% - var(--cut-sm)) 100%, 0 100%, 0 var(--cut-sm));
+
+  /* ----------------------------------------------------------------- type *
+     The family's pairing, shared by all seven places on purpose: these are
+     places inside one OS and the type is the OS. Chakra Petch (squared,
+     technical) for display and body; JetBrains Mono for anything that is a
+     fact rather than a sentence. A separate face here would break the set to
+     buy a difference the palette already pays for. */
+  --font-display:  "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+  --font-body:     "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+  --font-mono:     "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+  --tracking-caps: .14em;
+  --tracking-display: .004em;
+
+  /* ---------------------------------------------------------------- depth *
+     Depth is occlusion, not elevation — a clipped plate drops its shadow along
+     the silhouette anyway. --glow is heat escaping the one filled control: one
+     14px orange bloom, nowhere else. --blur: none; glass is forbidden here,
+     and a blurred opaque card is only a repaint cost. */
+  --shadow-1:      0 6px 16px rgba(0, 0, 0, .55);
+  --shadow-2:      0 10px 26px rgba(0, 0, 0, .60);
+  --glow:          0 0 14px rgba(255, 122, 24, .38);
+  --blur:          none;
+
+  /* --------------------------------------------------------------- motion *
+     Linear, 180ms — the family's timing. A hot plate does not ease. */
+  --dur:           .18s;
+  --ease:          linear;
+
+  /* ======================================================== opt-in hooks === */
+  --focus-inset:   2px;       /* clip-path eats `outline`; ring inside the silhouette */
+  --check-appearance: none;   /* native checkbox ignores border-radius */
+  --check-radius:  2px;
+  --check-bg:      var(--surface-2);
+  --check-border:  var(--border-w) solid var(--border);
+  --check-checked: var(--accent);
+  --check-radius:  2px;
+  --btn-shadow:    0 1px 0 rgba(0, 0, 0, .40);
+  --btn-shadow-active: inset 0 1px 2px rgba(0, 0, 0, .55);
+  --input-inset:   inset 0 1px 2px rgba(0, 0, 0, .50),
+                   inset 0 0 0 1px rgba(255, 255, 255, .045);
+  --bar-shadow:    inset 0 1px 0 rgba(255, 255, 255, .03);
+  /* the current nav item is a plate riding in the channel, not a painted block */
+  --bar-item-shadow: inset 0 1px 0 rgba(255, 255, 255, .07), 0 1px 0 rgba(0, 0, 0, .45);
+  --bar-item-pad:  10px;
+  --toggle-shadow: inset 0 1px 2px rgba(0, 0, 0, .50);
+  --toggle-knob-shadow: 0 1px 2px rgba(0, 0, 0, .55);
+  /* progress and avatar: heat ramping into the accent. It cannot go lighter
+     than the accent, or --text-invert fails on the avatar. */
+  --fill-bg:       linear-gradient(90deg, rgba(255, 122, 24, .22), var(--accent));
+  /* the masthead is the two lights of the scene, not an accent bloom */
+  --wash:          radial-gradient(120% 140% at 12% 0%, rgba(43, 17, 8, .90) 0%, rgba(43, 17, 8, 0) 62%),
+                   radial-gradient(120% 140% at 92% -10%, rgba(10, 28, 60, .85) 0%, rgba(10, 28, 60, 0) 64%);
+
+  /* ==================================================================== *
+     THE MOTIFS — three tokens, three different devices, because two motifs
+     that use the same trick are one motif. Read at 168 x 72 on the nested
+     tier: a value ramp, a drawn cone, a repeating structure.
+
+     1. MOLTEN — heat in a bar of steel. A white-hot core with cooling ends,
+        machined striations over it and a shallow bloom above the bar. It is
+        the only SMOOTH gradient in the kit and it earns that: metal at
+        temperature has no hard edges.
+     ==================================================================== */
+  --plutonium-molten:
+    radial-gradient(52% 92% at 50% 46%, rgba(255,214,160,.55) 0%, rgba(255,214,160,0) 70%),
+    linear-gradient(180deg, rgba(0,0,0,.58) 0%, rgba(0,0,0,0) 20%,
+                            rgba(0,0,0,0) 80%, rgba(0,0,0,.62) 100%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,.055) 0 1px, transparent 1px 7px),
+    linear-gradient(90deg, #1A0705 0%, #4A1206 10%, #B93A0B 28%,
+                            #FF7A18 42%, #FFD1A0 50%,
+                            #FF7A18 58%, #B93A0B 72%, #4A1206 90%, #1A0705 100%);
+
+  /* 2. CHERENKOV — the cone. Rays are a REPEATING-CONIC from an apex below the
+        tile, so they fan upward and converge off-frame, then a deep field
+        behind them and a bright source at the apex. Structure first, haze
+        second; a soft radial alone would just be a blue blob. */
+  --plutonium-cherenkov:
+    repeating-conic-gradient(from 208deg at 50% 112%,
+                             rgba(130,185,255,.34) 0deg 1.4deg,
+                             rgba(62,139,255,.12) 1.4deg 2.6deg,
+                             transparent 2.6deg 7deg),
+    radial-gradient(58% 74% at 50% 104%, rgba(190,225,255,.60) 0%, rgba(62,139,255,.34) 32%, rgba(10,28,60,0) 72%),
+    linear-gradient(180deg, #050A16 0%, #071227 62%, #0A1C3C 100%);
+
+  /* 3. PELLET — the fuel itself. A rod cutaway: cladding edges (dark, each with
+        a 1px hot inner rim), cylindrical shading across the stack, and pellets
+        at an 18px pitch — dark interface, 1px lit shoulder, body, dark seat.
+        The first pass used a 9px pitch with no gap and read as a ribbed pipe;
+        a pellet has to be a SHORT CYLINDER with an occlusion under it. */
+  --plutonium-pellet:
+    linear-gradient(90deg, #050405 0 6px,
+                            rgba(255,140,70,.38) 6px 7px,
+                            transparent 7px calc(100% - 7px),
+                            rgba(255,140,70,.38) calc(100% - 7px) calc(100% - 6px),
+                            #050405 calc(100% - 6px) 100%),
+    linear-gradient(90deg, rgba(0,0,0,.74) 0%, rgba(0,0,0,0) 20%,
+                            rgba(255,255,255,.05) 42%, rgba(255,255,255,.13) 50%,
+                            rgba(255,255,255,.04) 58%, rgba(0,0,0,0) 80%, rgba(0,0,0,.76) 100%),
+    repeating-linear-gradient(0deg, #050404 0 3px,
+                                   rgba(255,226,196,.20) 3px 4px,
+                                   #2C2A28 4px 6px,
+                                   #232120 6px 15px,
+                                   #141212 15px 18px),
+    #120D0C;
+
+  /* the card's media panel is the CONE — the theme's second hue, in the one
+     place a plate is allowed to be a picture */
+  --media-bg:      var(--plutonium-cherenkov);
+  --media-op:      1;
+
+  /* kept addressable: the accent at the alpha the molten edge uses */
+  --plutonium-identity: rgba(255, 122, 24, .55);
+  --plutonium-specular: #FFE3C4;
+}

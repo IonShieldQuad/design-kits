@@ -1,0 +1,27 @@
+{
+  "name": "Plutonium",
+  "tagline": "Decay heat and Cherenkov light — molten orange seams on black steel, a cold blue haze behind",
+  "use_when": "reactor and hazard consoles, industrial telemetry, sci-fi core and fuel interfaces, anything that should feel like heat and radiation held inside one black plate",
+  "signature": [
+    "--plutonium-molten",
+    "--plutonium-cherenkov",
+    "--plutonium-pellet"
+  ],
+  "order": 232,
+  "fonts_url": "https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap",
+  "fonts_label": "Chakra Petch · JetBrains Mono",
+  "mode": "dark",
+  "source": "original — a new place in the user's Li//OS family, written in the family's grammar (1px frame, opaque face, 9% sheen, 157° fall, one chamfer, one accent edge); construction baseline is this library's azure-technologies, restraint pole is viridian-fields",
+  "tags": {
+    "era": "future",
+    "mood": [
+      "technical",
+      "bold",
+      "precise"
+    ],
+    "use": [
+      "dashboard",
+      "tool"
+    ]
+  }
+}
